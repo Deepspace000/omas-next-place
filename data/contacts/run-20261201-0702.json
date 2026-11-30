@@ -1,0 +1,173 @@
+{
+  "agencies": [
+    {
+      "name": "Ray White North Lakes",
+      "website": "https://www.raywhite.com/office/northlakes3.qld",
+      "rentalsEmail": "northlakesqld.leasing@raywhite.com",
+      "generalEmail": "",
+      "phone": "(07) 3482 3501",
+      "address": "1/13 Discovery Drive, North Lakes QLD 4509",
+      "source": "https://www.raywhite.com/ying-zheng/real-estate-agent/nm201705121113"
+    },
+    {
+      "name": "Image Realty Springwood",
+      "website": "https://imagerealty.com.au",
+      "rentalsEmail": "",
+      "generalEmail": "glenn@imagerealty.com.au",
+      "phone": "1300 031 261",
+      "address": "16-18 Cinderella Drive, Springwood QLD 4127",
+      "source": "https://imagerealty.com.au/manage/"
+    },
+    {
+      "name": "Harcourts Solutions - Windsor",
+      "website": "https://www.harcourtssolutions.com.au",
+      "rentalsEmail": "rentals@harcourtssolutions.com.au",
+      "generalEmail": "windsor@harcourtssolutions.com.au",
+      "phone": "(07) 3505 4444",
+      "address": "142 Newmarket Road, Windsor QLD 4030",
+      "source": "https://www.harcourtssolutions.com.au/contact"
+    },
+    {
+      "name": "Clark Real Estate",
+      "website": "https://www.clarkrealty.com.au",
+      "rentalsEmail": "",
+      "generalEmail": "reception@clarkrealty.com.au",
+      "phone": "(07) 3256 1600",
+      "address": "433 Lutwyche Road, Lutwyche QLD 4030",
+      "source": "https://www.clarkrealty.com.au/contact/"
+    }
+  ],
+  "listings": [
+    {
+      "id": "rent-6409732",
+      "contacts": [
+        {
+          "name": "Ray White North Lakes leasing",
+          "role": "Leasing team",
+          "email": "northlakesqld.leasing@raywhite.com",
+          "phone": "(07) 3482 3501",
+          "source": "https://www.raywhite.com/ying-zheng/real-estate-agent/nm201705121113"
+        },
+        {
+          "name": "Burpengary East Leasing Team",
+          "role": "Ad's contact",
+          "email": "",
+          "phone": "(07) 3482 3501",
+          "source": "rent.com.au ad"
+        }
+      ],
+      "enquiryForm": "",
+      "otherAds": [],
+      "extraDetails": "",
+      "notes": "Leasing email is the North Lakes office leasing address, published on a Ray White leasing manager's page. No listing found on the agency site."
+    },
+    {
+      "id": "rent-6551602",
+      "contacts": [
+        {
+          "name": "Ray White North Lakes leasing",
+          "role": "Leasing team",
+          "email": "northlakesqld.leasing@raywhite.com",
+          "phone": "(07) 3482 3501",
+          "source": "https://www.raywhite.com/ying-zheng/real-estate-agent/nm201705121113"
+        },
+        {
+          "name": "North Lakes Team",
+          "role": "Ad's contact",
+          "email": "",
+          "phone": "(07) 3482 3501",
+          "source": "rent.com.au ad"
+        }
+      ],
+      "enquiryForm": "",
+      "otherAds": [],
+      "extraDetails": "",
+      "notes": "Leasing email is the North Lakes office leasing address, published on a Ray White leasing manager's page. No listing found on the agency site."
+    },
+    {
+      "id": "rent-4770490",
+      "contacts": [
+        {
+          "name": "Image Realty client services",
+          "role": "Agency (Brisbane client services)",
+          "email": "glenn@imagerealty.com.au",
+          "phone": "1300 031 261",
+          "source": "https://imagerealty.com.au/manage/"
+        },
+        {
+          "name": "Dennis Popa",
+          "role": "Ad's agent",
+          "email": "",
+          "phone": "0415 822 158",
+          "source": "rent.com.au ad"
+        }
+      ],
+      "enquiryForm": "https://imagerealty.com.au/contact/",
+      "otherAds": [],
+      "extraDetails": "",
+      "notes": "No rentals email published. This is the client services address on their property management page. The ad says to apply at https://www.2apply.com.au/Agency/ImageRealtySpringwood."
+    },
+    {
+      "id": "rent-6553770",
+      "contacts": [
+        {
+          "name": "Harcourts Solutions rentals",
+          "role": "Rentals team",
+          "email": "rentals@harcourtssolutions.com.au",
+          "phone": "(07) 3505 4444",
+          "source": "https://www.harcourtssolutions.com.au/contact"
+        },
+        {
+          "name": "Lisa Newbon",
+          "role": "Ad's agent",
+          "email": "",
+          "phone": "(07) 3505 4444",
+          "source": "rent.com.au ad"
+        }
+      ],
+      "enquiryForm": "",
+      "otherAds": [],
+      "extraDetails": "",
+      "notes": "No email found for Lisa Newbon."
+    },
+    {
+      "id": "rent-6210683",
+      "contacts": [
+        {
+          "name": "Clark Real Estate reception",
+          "role": "Office",
+          "email": "reception@clarkrealty.com.au",
+          "phone": "(07) 3256 1600",
+          "source": "https://www.clarkrealty.com.au/contact/"
+        },
+        {
+          "name": "Property Management Team",
+          "role": "Ad's contact",
+          "email": "",
+          "phone": "(07) 3256 1600",
+          "source": "rent.com.au ad"
+        }
+      ],
+      "enquiryForm": "https://www.clarkrealty.com.au/contact/",
+      "otherAds": [],
+      "extraDetails": "",
+      "notes": "rentals@clarkrealty.com.au appeared only in a search snippet of their application form (page now gone), so it is not used."
+    },
+    {
+      "id": "rent-6556836",
+      "contacts": [
+        {
+          "name": "Angela Bryer",
+          "role": "Ad's agent",
+          "email": "angela.rentals@gogecko.com.au",
+          "phone": "0409 820 705",
+          "source": "https://www.gogecko.com.au/meet-the-team/angela-bryer/"
+        }
+      ],
+      "enquiryForm": "",
+      "otherAds": [],
+      "extraDetails": "",
+      "notes": "Same agent and email as an earlier Go Gecko find."
+    }
+  ]
+}

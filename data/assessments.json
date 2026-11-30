@@ -460,5 +460,139 @@
  "rent-5848978": {
   "verdict": "no",
   "reason": "The ad says it is not suitable for pets"
+ },
+ "rent-6409732": {
+  "verdict": "maybe",
+  "kind": "1-bedroom unit",
+  "summary": "1-bedroom unit in a quiet complex in Woody Point, with a carport and shared laundry. Short walk to the waterfront. Available 17 December.",
+  "cat": {
+   "state": "ask",
+   "note": "The ad doesn't say. Ask."
+  },
+  "stairs": {
+   "state": "ask",
+   "note": "The ad doesn't say which floor. Ask."
+  },
+  "shops": {
+   "state": "far",
+   "note": "Not walkable. The ad says cafes, shops and public transport are close."
+  }
+ },
+ "rent-6551602": {
+  "verdict": "maybe",
+  "kind": "1-bedroom house",
+  "summary": "Small 1-bedroom home in Kallangur with internal laundry, separate garage, air conditioning and a fenced low-maintenance courtyard. Available 6 January.",
+  "cat": {
+   "state": "ask",
+   "note": "The ad doesn't say. Ask."
+  },
+  "stairs": {
+   "state": "ask",
+   "note": "The ad doesn't say if it is single level. It has its own fenced courtyard. Ask."
+  },
+  "shops": {
+   "state": "far",
+   "note": "Not walkable. The ad says shops and public transport are within reach."
+  }
+ },
+ "rent-4770490": {
+  "verdict": "maybe",
+  "kind": "1-bedroom duplex",
+  "summary": "1-bedroom duplex in Kallangur with a fenced courtyard, carport and air conditioning. Rent is $420 until 12 April 2027, then $450 for a further 12 months.",
+  "cat": {
+   "state": "ask",
+   "note": "The ad doesn't say. Ask."
+  },
+  "stairs": {
+   "state": "ask",
+   "note": "The ad doesn't say if it is single level. It has its own courtyard. Ask."
+  },
+  "shops": {
+   "state": "far",
+   "note": "Not walkable. The ad says shops and public transport are close."
+  }
+ },
+ "rent-6159485": {
+  "verdict": "no",
+  "reason": "Single occupancy micro apartment. The ad says no pets."
+ },
+ "rent-6107317": {
+  "verdict": "no",
+  "reason": "Single occupancy micro apartment. The ad says no pets."
+ },
+ "rent-6558030": {
+  "verdict": "no",
+  "reason": "Single occupancy micro apartment. The ad says no pets."
+ },
+ "rent-6153667": {
+  "verdict": "no",
+  "reason": "Single occupancy micro apartment. The ad says no pets."
+ },
+ "rent-5962205": {
+  "verdict": "no",
+  "reason": "Single occupancy micro apartment. The ad says no pets."
+ },
+ "rent-6552278": {
+  "verdict": "no",
+  "reason": "Single occupancy studio. The ad says the building is not suitable for pets."
+ },
+ "rent-5995076": {
+  "verdict": "no",
+  "reason": "Single occupancy studio. The ad says the building is not suitable for pets."
+ },
+ "rent-6558229": {
+  "verdict": "no",
+  "reason": "A room in a shared house with a communal kitchen and laundry."
+ },
+ "rent-6553770": {
+  "verdict": "maybe",
+  "kind": "studio",
+  "summary": "Studio unit with its own bathroom, in an established residential property in Nundah. Water is included. No car space.",
+  "cat": {
+   "state": "ask",
+   "note": "The ad doesn't say. Ask."
+  },
+  "stairs": {
+   "state": "ask",
+   "note": "The ad doesn't say which floor. Ask."
+  },
+  "shops": {
+   "state": "close",
+   "note": "Walkable. Nundah Village shops, the train station and buses are nearby."
+  }
+ },
+ "rent-6210683": {
+  "verdict": "maybe",
+  "kind": "1-bedroom granny flat",
+  "summary": "Self-contained 1-bedroom granny flat underneath a house in Virginia. Electricity, water and internet are included. The backyard is shared with the people living upstairs. Available 19 December.",
+  "cat": {
+   "state": "ask",
+   "note": "The ad doesn't say. Ask."
+  },
+  "stairs": {
+   "state": "ask",
+   "note": "The flat is underneath the main house, so it is probably at ground level. Ask about steps."
+  },
+  "shops": {
+   "state": "close",
+   "note": "Walkable. The ad says local shops, buses and Virginia train station are close."
+  }
+ },
+ "rent-6556836": {
+  "verdict": "maybe",
+  "kind": "1-bedroom unit",
+  "summary": "Renovated 1-bedroom unit in a quiet complex for people aged 50 and over, in Chermside. It has a fridge and microwave but no oven or cooktop. Internal laundry with washing machine. Available 4 December.",
+  "cat": {
+   "state": "ask",
+   "note": "The ad doesn't say. Ask."
+  },
+  "stairs": {
+   "state": "ask",
+   "note": "The ad doesn't say which floor. It mentions an accessible ensuite. Ask."
+  },
+  "shops": {
+   "state": "close",
+   "note": "Walkable. Chermside Shopping Centre, the library and the bus hub are a few minutes' walk."
+  }
  }
 }
