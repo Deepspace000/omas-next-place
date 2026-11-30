@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T11:55:18+10:00",
+ "generatedAt": "2026-12-01T07:02:29+10:00",
  "lastSearch": {
   "at": "2026-11-30T11:55:18+10:00",
   "found": 34,
@@ -106,7 +106,7 @@
   "searchButtonAt": "2026-10-19T14:02:59+10:00"
  },
  "claude": {
-  "lastReviewAt": "2026-11-22T10:10:30+10:00",
+  "lastReviewAt": "2026-12-01T07:02:11+10:00",
   "emailRetryAt": "2026-11-22T10:10:30+10:00"
  },
  "listings": [
@@ -634,28 +634,36 @@
    "firstSeenAt": "2026-11-30T11:55:18+10:00",
    "lastSeenAt": "2026-11-30T11:55:18+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "maybe",
-   "summary": "Claude hasn't read this ad yet. The ad's headline: \"1-Bedroom Unit in Prime Location\"",
+   "summary": "1-bedroom unit in a quiet complex in Woody Point, with a carport and shared laundry. Short walk to the waterfront. Available 17 December.",
    "kind": "1-bedroom unit",
    "cat": {
     "state": "ask",
-    "note": "The ad doesn't say. Ask about her cat."
+    "note": "The ad doesn't say. Ask."
    },
    "stairs": {
     "state": "ask",
-    "note": "The ad doesn't say. Ask."
+    "note": "The ad doesn't say which floor. Ask."
    },
    "shops": {
     "state": "far",
-    "note": "Not walkable: most errands need a car or bus."
+    "note": "Not walkable. The ad says cafes, shops and public transport are close."
    },
    "agency": "Ray White - North Lakes",
    "contacts": [
     {
+     "name": "Ray White North Lakes leasing",
+     "role": "Leasing team",
+     "email": "northlakesqld.leasing@raywhite.com",
+     "phone": "(07) 3482 3501",
+     "source": "https://www.raywhite.com/ying-zheng/real-estate-agent/nm201705121113",
+     "team": true
+    },
+    {
      "name": "Burpengary East Leasing Team",
-     "role": "Agent on the ad",
-     "email": null,
+     "role": "Ad's contact",
+     "email": "",
      "phone": "(07) 3482 3501",
      "source": "rent.com.au ad",
      "team": true
@@ -873,28 +881,36 @@
    "firstSeenAt": "2026-11-23T17:26:35+10:00",
    "lastSeenAt": "2026-11-30T11:55:18+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "maybe",
-   "summary": "Claude hasn't read this ad yet. The ad's headline: \"Low-Maintenance Living in a Convenient Location\"",
-   "kind": "1-bedroom place",
+   "summary": "Small 1-bedroom home in Kallangur with internal laundry, separate garage, air conditioning and a fenced low-maintenance courtyard. Available 6 January.",
+   "kind": "1-bedroom house",
    "cat": {
-    "state": "ask",
-    "note": "The ad doesn't say. Ask about her cat."
-   },
-   "stairs": {
     "state": "ask",
     "note": "The ad doesn't say. Ask."
    },
+   "stairs": {
+    "state": "ask",
+    "note": "The ad doesn't say if it is single level. It has its own fenced courtyard. Ask."
+   },
    "shops": {
     "state": "far",
-    "note": "Not walkable: most errands need a car or bus."
+    "note": "Not walkable. The ad says shops and public transport are within reach."
    },
    "agency": "Ray White - North Lakes",
    "contacts": [
     {
+     "name": "Ray White North Lakes leasing",
+     "role": "Leasing team",
+     "email": "northlakesqld.leasing@raywhite.com",
+     "phone": "(07) 3482 3501",
+     "source": "https://www.raywhite.com/ying-zheng/real-estate-agent/nm201705121113",
+     "team": true
+    },
+    {
      "name": "North Lakes Team",
-     "role": "Agent on the ad",
-     "email": null,
+     "role": "Ad's contact",
+     "email": "",
      "phone": "(07) 3482 3501",
      "source": "rent.com.au ad",
      "team": true
@@ -1043,33 +1059,42 @@
    "firstSeenAt": "2026-11-24T14:43:29+10:00",
    "lastSeenAt": "2026-11-30T11:55:18+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "maybe",
-   "summary": "Claude hasn't read this ad yet. The ad's headline: \"MUST SEE, 1 BEDROOM UNIT WITH AIR CONDITIONING & LOW MAINTENANCE COURT YARD!\"",
-   "kind": "1-bedroom unit",
+   "summary": "1-bedroom duplex in Kallangur with a fenced courtyard, carport and air conditioning. Rent is $420 until 12 April 2027, then $450 for a further 12 months.",
+   "kind": "1-bedroom duplex",
    "cat": {
-    "state": "ask",
-    "note": "The ad doesn't say. Ask about her cat."
-   },
-   "stairs": {
     "state": "ask",
     "note": "The ad doesn't say. Ask."
    },
+   "stairs": {
+    "state": "ask",
+    "note": "The ad doesn't say if it is single level. It has its own courtyard. Ask."
+   },
    "shops": {
     "state": "far",
-    "note": "Not walkable: most errands need a car or bus."
+    "note": "Not walkable. The ad says shops and public transport are close."
    },
    "agency": "Image Realty Springwood",
    "contacts": [
     {
+     "name": "Image Realty client services",
+     "role": "Agency (Brisbane client services)",
+     "email": "glenn@imagerealty.com.au",
+     "phone": "1300 031 261",
+     "source": "https://imagerealty.com.au/manage/",
+     "team": true
+    },
+    {
      "name": "Dennis Popa",
-     "role": "Agent on the ad",
-     "email": null,
+     "role": "Ad's agent",
+     "email": "",
      "phone": "0415 822 158",
      "source": "rent.com.au ad",
      "team": false
     }
    ],
+   "enquiryForm": "https://imagerealty.com.au/contact/",
    "otherAds": []
   },
   {
@@ -1507,9 +1532,9 @@
    "firstSeenAt": "2026-11-26T12:46:38+10:00",
    "lastSeenAt": "2026-11-30T11:55:18+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "no",
-   "reason": "The ad says no pets (not checked by Claude yet)",
+   "reason": "Single occupancy micro apartment. The ad says no pets.",
    "shops": {
     "state": "far",
     "note": "Not walkable: most errands need a car or bus."
@@ -2035,9 +2060,9 @@
    "firstSeenAt": "2026-11-25T13:31:38+10:00",
    "lastSeenAt": "2026-11-30T11:55:18+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "no",
-   "reason": "The ad says no pets (not checked by Claude yet)",
+   "reason": "Single occupancy micro apartment. The ad says no pets.",
    "shops": {
     "state": "close",
     "note": "Walkable."
@@ -2083,9 +2108,9 @@
    "firstSeenAt": "2026-11-28T04:55:04+10:00",
    "lastSeenAt": "2026-11-30T11:55:18+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "no",
-   "reason": "The ad says no pets (not checked by Claude yet)",
+   "reason": "Single occupancy micro apartment. The ad says no pets.",
    "shops": {
     "state": "far",
     "note": "Not walkable: most errands need a car or bus."
@@ -2826,38 +2851,38 @@
    "firstSeenAt": "2026-11-24T19:46:27+10:00",
    "lastSeenAt": "2026-11-30T11:55:18+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "maybe",
-   "summary": "Claude hasn't read this ad yet. The ad's headline: \"Convenient Studio Living in the Heart of Nundah!\"",
+   "summary": "Studio unit with its own bathroom, in an established residential property in Nundah. Water is included. No car space.",
    "kind": "studio",
    "cat": {
     "state": "ask",
-    "note": "The ad doesn't say. Ask about her cat."
+    "note": "The ad doesn't say. Ask."
    },
    "stairs": {
     "state": "ask",
-    "note": "The ad doesn't say. Ask."
+    "note": "The ad doesn't say which floor. Ask."
    },
    "shops": {
     "state": "close",
-    "note": "Walkable."
+    "note": "Walkable. Nundah Village shops, the train station and buses are nearby."
    },
    "agency": "Harcourts Solutions - WINDSOR",
    "contacts": [
     {
-     "name": "Lisa Newbon",
-     "role": "Agent on the ad",
-     "email": null,
-     "phone": "(07) 3505 4444",
-     "source": "rent.com.au ad",
-     "team": false
-    },
-    {
-     "name": "Harcourts Solutions - Windsor",
-     "role": "Agency rentals email (found earlier)",
+     "name": "Harcourts Solutions rentals",
+     "role": "Rentals team",
      "email": "rentals@harcourtssolutions.com.au",
      "phone": "(07) 3505 4444",
-     "source": "https://www.harcourtssolutions.com.au/contact/",
+     "source": "https://www.harcourtssolutions.com.au/contact",
+     "team": true
+    },
+    {
+     "name": "Lisa Newbon",
+     "role": "Ad's agent",
+     "email": "",
+     "phone": "(07) 3505 4444",
+     "source": "rent.com.au ad",
      "team": false
     }
    ],
@@ -3440,24 +3465,42 @@
    "firstSeenAt": "2026-11-26T12:46:38+10:00",
    "lastSeenAt": "2026-11-30T11:55:18+10:00",
    "gone": false,
-   "reviewed": false,
-   "verdict": "no",
-   "reason": "A room in a shared house (not checked by Claude yet)",
+   "reviewed": true,
+   "verdict": "maybe",
+   "summary": "Self-contained 1-bedroom granny flat underneath a house in Virginia. Electricity, water and internet are included. The backyard is shared with the people living upstairs. Available 19 December.",
+   "kind": "1-bedroom granny flat",
+   "cat": {
+    "state": "ask",
+    "note": "The ad doesn't say. Ask."
+   },
+   "stairs": {
+    "state": "ask",
+    "note": "The flat is underneath the main house, so it is probably at ground level. Ask about steps."
+   },
    "shops": {
     "state": "close",
-    "note": "Walkable."
+    "note": "Walkable. The ad says local shops, buses and Virginia train station are close."
    },
    "agency": "Clark Real Estate",
    "contacts": [
     {
+     "name": "Clark Real Estate reception",
+     "role": "Office",
+     "email": "reception@clarkrealty.com.au",
+     "phone": "(07) 3256 1600",
+     "source": "https://www.clarkrealty.com.au/contact/",
+     "team": false
+    },
+    {
      "name": "Property Management Team",
-     "role": "Agent on the ad",
-     "email": null,
+     "role": "Ad's contact",
+     "email": "",
      "phone": "(07) 3256 1600",
      "source": "rent.com.au ad",
      "team": true
     }
    ],
+   "enquiryForm": "https://www.clarkrealty.com.au/contact/",
    "otherAds": []
   },
   {
@@ -3480,37 +3523,29 @@
    "firstSeenAt": "2026-11-26T18:07:27+10:00",
    "lastSeenAt": "2026-11-30T11:55:18+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "maybe",
-   "summary": "Claude hasn't read this ad yet. The ad's headline: \"Neat as a Pin - Conveniently Located\"",
+   "summary": "Renovated 1-bedroom unit in a quiet complex for people aged 50 and over, in Chermside. It has a fridge and microwave but no oven or cooktop. Internal laundry with washing machine. Available 4 December.",
    "kind": "1-bedroom unit",
    "cat": {
     "state": "ask",
-    "note": "The ad doesn't say. Ask about her cat."
+    "note": "The ad doesn't say. Ask."
    },
    "stairs": {
     "state": "ask",
-    "note": "The ad doesn't say. Ask."
+    "note": "The ad doesn't say which floor. It mentions an accessible ensuite. Ask."
    },
    "shops": {
     "state": "close",
-    "note": "Walkable."
+    "note": "Walkable. Chermside Shopping Centre, the library and the bus hub are a few minutes' walk."
    },
    "agency": "Go Gecko Inner North",
    "contacts": [
     {
      "name": "Angela Bryer",
-     "role": "Agent on the ad",
-     "email": null,
-     "phone": "0409 820 705",
-     "source": "rent.com.au ad",
-     "team": false
-    },
-    {
-     "name": "Go Gecko Inner North",
-     "role": "Agency rentals email (found earlier)",
+     "role": "Ad's agent",
      "email": "angela.rentals@gogecko.com.au",
-     "phone": "(07) 3122 1323",
+     "phone": "0409 820 705",
      "source": "https://www.gogecko.com.au/meet-the-team/angela-bryer/",
      "team": false
     }
@@ -3884,18 +3919,9 @@
    "firstSeenAt": "2026-11-28T04:55:04+10:00",
    "lastSeenAt": "2026-11-30T11:55:18+10:00",
    "gone": false,
-   "reviewed": false,
-   "verdict": "maybe",
-   "summary": "Claude hasn't read this ad yet. The ad's headline: \"Modern Unit Available\"",
-   "kind": "1-bedroom unit",
-   "cat": {
-    "state": "ask",
-    "note": "The ad doesn't say. Ask about her cat."
-   },
-   "stairs": {
-    "state": "ask",
-    "note": "The ad doesn't say. Ask."
-   },
+   "reviewed": true,
+   "verdict": "no",
+   "reason": "A room in a shared house with a communal kitchen and laundry.",
    "shops": {
     "state": "close",
     "note": "Walkable."
@@ -4244,9 +4270,9 @@
    "firstSeenAt": "2026-11-23T10:46:13+10:00",
    "lastSeenAt": "2026-11-30T11:55:18+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "no",
-   "reason": "The ad says no pets (not checked by Claude yet)",
+   "reason": "Single occupancy micro apartment. The ad says no pets.",
    "shops": {
     "state": "far",
     "note": "Not walkable: most errands need a car or bus."
@@ -4873,9 +4899,9 @@
    "firstSeenAt": "2026-11-23T17:26:35+10:00",
    "lastSeenAt": "2026-11-30T11:55:18+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "no",
-   "reason": "The ad says no pets (not checked by Claude yet)",
+   "reason": "Single occupancy studio. The ad says the building is not suitable for pets.",
    "shops": {
     "state": "far",
     "note": "Not walkable: most errands need a car or bus."
@@ -4913,9 +4939,9 @@
    "firstSeenAt": "2026-11-23T17:26:35+10:00",
    "lastSeenAt": "2026-11-30T11:55:18+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "no",
-   "reason": "The ad says no pets (not checked by Claude yet)",
+   "reason": "Single occupancy micro apartment. The ad says no pets.",
    "shops": {
     "state": "close",
     "note": "Walkable."
@@ -4961,9 +4987,9 @@
    "firstSeenAt": "2026-11-30T11:55:18+10:00",
    "lastSeenAt": "2026-11-30T11:55:18+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "no",
-   "reason": "The ad says no pets (not checked by Claude yet)",
+   "reason": "Single occupancy studio. The ad says the building is not suitable for pets.",
    "shops": {
     "state": "far",
     "note": "Not walkable: most errands need a car or bus."
