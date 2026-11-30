@@ -1,8 +1,8 @@
 {
- "searchedAt": "2026-11-30T01:55+00:00",
+ "searchedAt": "2026-11-30T21:20+00:00",
  "maxRent": 430,
  "suburbsSearched": 48,
- "count": 34,
+ "count": 31,
  "problems": [],
  "listings": [
   {
@@ -489,7 +489,7 @@
    },
    "contactPerson": {
     "name": "Rental Department",
-    "phone": "+61738699999",
+    "phone": "(07) 3869 9999",
     "phoneAlt": "+61738699999"
    },
    "company": {
@@ -978,75 +978,6 @@
   },
   {
    "photos": [
-    "https://cdn.rent.com.au/photos/images/268938681/c2d26068e7fa82b4e222af50-Main-image_cead-ba58-c306-ddfe-9e1a-e421-350b-e0d0_20261109082224-1794966546-original.jpg?1794966546",
-    "https://cdn.rent.com.au/photos/images/268938686/88b6439427b8e09ceaafb3e8-kitchen_f925-3631-9695-2eb7-8ff3-b47e-10dd-e898_20261109082223-1794966550-original.jpg?1794966550",
-    "https://cdn.rent.com.au/photos/images/268938682/044bb2cf0c4ac20c682b6c20-Bathroom_204e-4441-64b7-f602-033c-ec89-d78b-adea_20261109082222-1794966547-original.jpg?1794966547"
-   ],
-   "id": "rent-6547352",
-   "source": "rent.com.au",
-   "url": "https://www.rent.com.au/property/593-sandgate-rd-clayfield-qld-4011-6547352",
-   "area": "Northern suburbs",
-   "address": "593 Sandgate Road",
-   "suburb": "Clayfield",
-   "postcode": "4011",
-   "type": "Other",
-   "beds": 1,
-   "baths": 1,
-   "cars": 0,
-   "price": 290,
-   "bond": 1160,
-   "available": "now",
-   "listedAt": "2026-11-18T09:49:04.000+08:00",
-   "petsListed": false,
-   "furnished": false,
-   "walkScore": 62,
-   "walkCategory": "somewhat_walkable",
-   "transitScore": 58,
-   "transitCategory": "good_transit",
-   "topFeatures": [
-    "Great public transport",
-    "Near shops",
-    "Close to CBD",
-    "I feel safe here"
-   ],
-   "inspections": [],
-   "lat": "-27.42311",
-   "lng": "153.051392",
-   "byline": "Furnished Private Lockable Room with Shared Amenities",
-   "description": "Welcome to 593 Sandgate Road, Clayfield, where we offer a comfortable and convenient living space that is perfect for students and young professionals. All rooms are furnished and inclusive of bills, including electricity, internet, and water, so you can enjoy a stress-free living experience.\n\nLocated in the heart of Clayfield, our property is just a stone's throw away from a wide range of local amenities, including cafes, restaurants, supermarkets, and shops. Public transport is easily accessible, with several bus stops located within a few minutes walk from the property. The location is ideal for students as we are within close proximity to several universities, including the University of Queensland, Queensland University of Technology, and Griffith University.\n\nOur property boasts a spacious and modern living area, with ample natural light that creates a warm and inviting atmosphere. The kitchen is equipped with all the necessary appliances, including a fridge, oven, and microwave, making it easy to cook and prepare meals. The property also features a communal laundry area that is available for all occupants to use, so you won't have to worry about finding a laundromat or sharing machines with others.\n\nIf you're looking for a convenient and affordable living space in the heart of Clayfield, then look no further than 593 Sandgate Road. With easy access to local amenities and universities, spacious living areas, and inclusive bills, this is the perfect opportunity to make your stay in Brisbane a memorable one.\n\nProperty Features:\n* Room 1 - $290pw lockable private furnished room with air con \n* Single Occupants only\n* Flexible lease options (6 - 12 months)\n* Your electricity, internet, and water are included within your weekly rental price. Electricity for air conditioning usage is not included in the rent and charged separately.\n* Furnished rooms with built-in robes and unlimited Wi-Fi included in the rent\n* Private lockable room with digital access\n* Shared amenities include kitchen, living, dining, laundry, powder room and bathroom\n* No pets in the rooming accommodation properties\n* Rooming Accommodation Agreement (Form R18)\n* House Rules\n* Shared cleaning responsibilities with cleaning roster\n\n*** Advertising images may vary with different rooms and common areas\n*** Please note this property is not suitable for pets or couples  single occupants only.\n\nAll approved applicants will be required to sign a Rooming Accommodation Agreement (Form R18) and adhere to House Rules which form part of the agreement. A copy of the House Rules will be provided to all potential residents during the application processing stage.\n\nApply through REA Ignite:\nREA Ignite is a smart, user-friendly platform that is used for submitting online rental applications. Click the red APPLY button on a property advertisement to seamlessly fill and submit your completed application directly to the respective agency or property manager. We process applications prior to viewings allowing for faster turnaround times in finalising your application.\n\nDisclaimer: We have taken reasonable steps to ensure the information in this advertisement is true and correct. However, we disclaim all liability for any errors, omissions, inaccuracies, or misstatements. We encourage prospective tenants to make their own enquiries to verify the information contained in this advertisement.\n\nDisclaimer: \n Karalis Real Estate Agents also offer a property management service. If youre considering renting your property,  are looking to buy or would like a free review of your current portfolio, please call our main office on (07) 3343 8000 ",
-   "flags": {
-    "stairs": [
-     "ing your application. Disclaimer: We have taken reasonable steps to ensure the information in this advertisement is true and"
-    ],
-    "pets": [
-     "itchen, living, dining, laundry, powder room and bathroom * No pets in the rooming accommodation properties * Rooming Accommoda"
-    ],
-    "shops": [
-     "ide range of local amenities, including cafes, restaurants, supermarkets, and shops. Public transport is easily accessible, with se",
-     "amenities, including cafes, restaurants, supermarkets, and shops. Public transport is easily accessible, with several bus st",
-     "cluding cafes, restaurants, supermarkets, and shops. Public transport is easily accessible, with several bus stops located within",
-     "shops. Public transport is easily accessible, with several bus stops located within a few minutes walk from the property."
-    ]
-   },
-   "contactPerson": {
-    "name": "Angelo Karalis",
-    "phone": "+61421242645",
-    "phoneAlt": "+61421242645"
-   },
-   "company": {
-    "name": "Karalis Real Estate",
-    "phone": null,
-    "email": null,
-    "address": "1389 Logan Road Mount Gravatt, QLD 4122",
-    "profileUrl": "https://www.rent.com.au/agents/12981/karalis-real-estate"
-   },
-   "feedAgentName": null,
-   "feedCompany": null,
-   "feedEmail": null,
-   "emailsInText": []
-  },
-  {
-   "photos": [
     "https://cdn.rent.com.au/photos/images/268324010/60ac410c067b8c202d81fbdf-b4e400ea-58f5-4010-84b5-5374a6ab9a2f-1792037966-original.jpeg?1792037966",
     "https://cdn.rent.com.au/photos/images/268324068/b9dd7b549166b332979d4e10-b4e400e7-0283-4fa9-8cae-9c79ed89c8f7-1792038255-original.jpg?1792038255",
     "https://cdn.rent.com.au/photos/images/268454238/d71fc3098448ddebc3bd1a3a-b4e400ea-5790-4366-a940-1f1f9176a405-1792717850-original.jpg?1792717850"
@@ -1299,71 +1230,6 @@
   },
   {
    "photos": [
-    "https://cdn.rent.com.au/photos/images/269045100/10f729199e4d18a4ccbe6ad5-230655969__1795495895-89131-02unit310cavendishstreetnundahqld4012-1795496462-original.jpg?1795496462",
-    "https://cdn.rent.com.au/photos/images/269045160/89103dd50a64d1c48b392fc4-230655942__1795495882-89068-03unit310cavendishstreetnundahqld4012-1795496490-original.jpg?1795496490",
-    "https://cdn.rent.com.au/photos/images/269045157/88a95f3e533306b9b4b38757-230655965__1795495892-101202-01unit310cavendishstreetnundahqld4012-1795496489-original.jpg?1795496489"
-   ],
-   "id": "rent-6553770",
-   "source": "rent.com.au",
-   "url": "https://www.rent.com.au/property/3-10-cavendish-st-nundah-qld-4012-6553770",
-   "area": "Northern suburbs",
-   "address": "3/10 Cavendish Street",
-   "suburb": "Nundah",
-   "postcode": "4012",
-   "type": "Studio",
-   "beds": 1,
-   "baths": 1,
-   "cars": 0,
-   "price": 380,
-   "bond": 1520,
-   "available": "now",
-   "listedAt": "2026-11-24T13:00:29.000+08:00",
-   "petsListed": false,
-   "furnished": false,
-   "walkScore": 79,
-   "walkCategory": "very_walkable",
-   "transitScore": 55,
-   "transitCategory": "good_transit",
-   "topFeatures": [
-    "Great public transport",
-    "Near shops",
-    "Cafes and restaurants",
-    "Friendly neighbourhood"
-   ],
-   "inspections": [],
-   "lat": "-27.396772",
-   "lng": "153.063423",
-   "byline": "Convenient Studio Living in the Heart of Nundah!",
-   "description": "Enjoy the convenience of inner-north living with this studio unit, ideally positioned in the popular suburb of Nundah. Offering an easy-care lifestyle in an established residential setting, this property is a great opportunity for those seeking a practical home with shopping, dining and public transport close by.\n\nWith a studio-style layout and private bathroom, this residence provides an affordable alternative to larger apartments without compromising on location. Enjoy the convenience of having Nundah Village, local cafs and everyday essentials nearby, with excellent transport connections making commuting a breeze.\n\nProperty Features:\n- Studio-style accommodation\n- Private bathroom\n- Low-maintenance unit living\n- Located within an established residential property\n- Convenient access to local shops, cafs and public transport\n- Water billing included in rental fee\n- Please note: No allocated car space is recorded for this unit\n\nLocation Highlights:\nPerfectly positioned in the vibrant suburb of Nundah, this property offers excellent access to everyday conveniences. Enjoy nearby Nundah Village, home to supermarkets, specialty stores, cafs and restaurants, along with easy access to Toombul's surrounding retail and dining options.\n\nNundah Train Station and local bus services provide convenient connections to Brisbane's CBD and surrounding suburbs. With Westfield Chermside, Brisbane Airport and major road networks also easily accessible, this location offers a fantastic balance of convenience and lifestyle.\n\nDon't miss your opportunity to secure this conveniently located studio unit. Register your inspection today!\n\nWant to register for the next available inspection time? Simply scroll to 'Inspections' and register, or send through your enquiry. We will reply with all available times and keep you updated on any changes. Registration is important to ensure you are notified of delays or cancellations.\n\nWhilst every care is taken in the preparation of this marketing, Harcourts Solutions will not be held liable for any errors or omissions. All interested parties should rely on their own enquiries to determine suitability, including utilities and internet availability.",
-   "flags": {
-    "shops": [
-     "a great opportunity for those seeking a practical home with shopping, dining and public transport close by. With a studio-s",
-     "e seeking a practical home with shopping, dining and public transport close by. With a studio-style layout and private bathroom,",
-     ", local cafs and everyday essentials nearby, with excellent transport connections making commuting a breeze. Property Features:",
-     "tablished residential property - Convenient access to local shops, cafs and public transport - Water billing included in rent",
-     "roperty - Convenient access to local shops, cafs and public transport - Water billing included in rental fee - Please note: No al",
-     "everyday conveniences. Enjoy nearby Nundah Village, home to supermarkets, specialty stores, cafs and restaurants, along with easy a"
-    ]
-   },
-   "contactPerson": {
-    "name": "Lisa Newbon",
-    "phone": "+61735054444",
-    "phoneAlt": "+61735054444"
-   },
-   "company": {
-    "name": "Harcourts Solutions - WINDSOR",
-    "phone": null,
-    "email": null,
-    "address": "528 South Pine Road Everton Park, QLD 4053",
-    "profileUrl": "https://www.rent.com.au/agents/12969/harcourts-solutions-windsor"
-   },
-   "feedAgentName": null,
-   "feedCompany": null,
-   "feedEmail": null,
-   "emailsInText": []
-  },
-  {
-   "photos": [
     "https://cdn.rent.com.au/photos/images/269000897/3db9cd0da3f8799f7c86cc69-a9a8293beefe37d939b50f2fff4c4ab7c2021c2b69d9d0066e1ce7db6d542324-1795249864-original.jpg?1795249864",
     "https://cdn.rent.com.au/photos/images/269000898/71112af1722f933e2fc94cfc-40605cf96c3c91dcfac858617c98f0b340945e04ca25dfdc1d72cb0e000a3d31-1795249871-original.jpg?1795249871",
     "https://cdn.rent.com.au/photos/images/269000900/b1c1ae96d9c251af38f96b08-9a688b110af9db3ff106e62cb39a110eed38975e07dda6637eaaa950e60db3fd-1795249872-original.jpg?1795249872"
@@ -1489,72 +1355,6 @@
     "email": null,
     "address": "111 Eagle St Brisbane, QLD 4000",
     "profileUrl": "https://www.rent.com.au/agents/33/the-onsite-manager"
-   },
-   "feedAgentName": null,
-   "feedCompany": null,
-   "feedEmail": null,
-   "emailsInText": []
-  },
-  {
-   "photos": [
-    "https://cdn.rent.com.au/photos/images/268073966/8265156a4ccc2ced5d301658-10057515_21681185_7_1790648657-1790649738-original.jpg?1790649738",
-    "https://cdn.rent.com.au/photos/images/268073644/c40b4582474073b34386975a-10057515_21681185_6_1790648653-1790649479-original.jpg?1790649479",
-    "https://cdn.rent.com.au/photos/images/268073970/a3b8254fa65bc2e556be04a6-10057515_21681185_8_1790648665-1790649739-original.jpg?1790649739"
-   ],
-   "id": "rent-6500883",
-   "source": "rent.com.au",
-   "url": "https://www.rent.com.au/property/1-103-kirby-rd-aspley-qld-4034-6500883",
-   "area": "Northern suburbs",
-   "address": "1/103 Kirby Road",
-   "suburb": "Aspley",
-   "postcode": "4034",
-   "type": "Studio",
-   "beds": 1,
-   "baths": 1,
-   "cars": 0,
-   "price": 400,
-   "bond": 1600,
-   "available": "now",
-   "listedAt": "2026-09-29T10:31:06.000+08:00",
-   "petsListed": false,
-   "furnished": true,
-   "walkScore": 66,
-   "walkCategory": "somewhat_walkable",
-   "transitScore": 46,
-   "transitCategory": "some_transit",
-   "topFeatures": [
-    "Near shops",
-    "Friendly neighbourhood",
-    "Great public transport",
-    "I feel safe here"
-   ],
-   "inspections": [],
-   "lat": "-27.364259",
-   "lng": "153.026377",
-   "byline": "BRAND NEW UNFURNISHED STUDIO UNIT - ONLY 1 REMAINS!",
-   "description": "Well designed, BRAND-NEW unfurnished studio units located in a very convenient Aspley location.\n\nPlease note Council and Fire Regulations allow single people ONLY to reside in these units (ie no couples, no children and the building is not suitable for pets)\n\nLocated downstairs at the front of the complex, with its own direct access via a private courtyard and private clothesline. Open-plan combined bedroom / living area, spacious built in wardrobe, oversized bathroom and roomy kitchenette. Fridge and plug-in single induction cooktop provided within studio.\n\nEquipped with both air conditioning plus a ceiling fan for your comfort.\n\nShared laundry with a washing machines provided and free to use. Street parking only available.\n\nNo going through the hassle of connecting utilities as power, water, electricity and NBN internet are all included in the rent.\n\nConveniently located right next to Robinson Road Shopping Village, minutes drive to Chermside Shopping Centre, Aspley Hypermarket and Zillmere Village, train and buses. Easy access to Sunshine Coast motorway and other major arterial highways.",
-   "flags": {
-    "stairs": [
-     "hildren and the building is not suitable for pets) Located downstairs at the front of the complex, with its own direct access via"
-    ],
-    "shops": [
-     "the rent. Conveniently located right next to Robinson Road Shopping Village, minutes drive to Chermside Shopping Centre, As",
-     "Robinson Road Shopping Village, minutes drive to Chermside Shopping Centre, Aspley Hypermarket and Zillmere Village, train",
-     "e Shopping Centre, Aspley Hypermarket and Zillmere Village, train and buses. Easy access to Sunshine Coast motorway and other",
-     "Centre, Aspley Hypermarket and Zillmere Village, train and buses. Easy access to Sunshine Coast motorway and other major art"
-    ]
-   },
-   "contactPerson": {
-    "name": "Hero Karalouka",
-    "phone": "+61439673884",
-    "phoneAlt": "+6131712230"
-   },
-   "company": {
-    "name": "QPSR Realty",
-    "phone": null,
-    "email": null,
-    "address": "Ground Floor 67 Lytton Road East Brisbane, QLD 4169",
-    "profileUrl": "https://www.rent.com.au/agents/8823/qpsr-realty"
    },
    "feedAgentName": null,
    "feedCompany": null,
@@ -1739,7 +1539,7 @@
    },
    "contactPerson": {
     "name": "Chelsey Wilson",
-    "phone": "+61432300666",
+    "phone": "0432 300 666",
     "phoneAlt": "+61432300666"
    },
    "company": {
