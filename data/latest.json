@@ -1,8 +1,8 @@
 {
- "searchedAt": "2026-11-29T16:56+00:00",
+ "searchedAt": "2026-11-30T01:55+00:00",
  "maxRent": 430,
  "suburbsSearched": 48,
- "count": 32,
+ "count": 34,
  "problems": [],
  "listings": [
   {
@@ -66,6 +66,69 @@
     "email": null,
     "address": "27 Stanley Road Camp Hill, QLD 4152",
     "profileUrl": "https://www.rent.com.au/agents/14723/upside-ave"
+   },
+   "feedAgentName": null,
+   "feedCompany": null,
+   "feedEmail": null,
+   "emailsInText": []
+  },
+  {
+   "photos": [
+    "https://cdn.rent.com.au/photos/images/269133105/9eeb2e8e63ba6c6580e64400-182502602__1795153872-Outside-1796002189-original.jpg?1796002189",
+    "https://cdn.rent.com.au/photos/images/266603563/2b974634090bf9bcd46383d8-183255978__1768864607-37407-image6-1781842006-original.jpeg?1781842006",
+    "https://cdn.rent.com.au/photos/images/266603559/95a467e7a3ffb9e20c97feb4-183255988__1768864613-24668-image3-1781842005-original.jpeg?1781842005"
+   ],
+   "id": "rent-6409732",
+   "source": "rent.com.au",
+   "url": "https://www.rent.com.au/property/3-122-king-st-woody-point-qld-4019-6409732",
+   "area": "Redcliffe Peninsula",
+   "address": "3/122 King Street",
+   "suburb": "Woody Point",
+   "postcode": "4019",
+   "type": "Unit",
+   "beds": 1,
+   "baths": 1,
+   "cars": 1,
+   "price": 400,
+   "bond": 1600,
+   "available": "17th December 2026",
+   "listedAt": "2026-11-30T09:29:36.000+08:00",
+   "petsListed": false,
+   "furnished": false,
+   "walkScore": 40,
+   "walkCategory": "car_dependent_1",
+   "transitScore": 21,
+   "transitCategory": "minimal_transit",
+   "topFeatures": [
+    "Friendly neighbourhood",
+    "Parks and recreation",
+    "I feel safe here",
+    "Cafes and restaurants"
+   ],
+   "inspections": [],
+   "lat": "-27.24918",
+   "lng": "153.097508",
+   "byline": "1-Bedroom Unit in Prime Location",
+   "description": "*** You must register in order to view this property ***\n\nNeat and low-maintenance, this well-located one-bedroom unit offers comfortable coastal living just moments from the waterfront, cafs, and public transport.\n\nProperty features:\n 1 spacious bedroom\n Open-plan living and dining area\n Air Conditioning\n Functional kitchen with ample storage\n Shared laundry facilities\n Short stroll to Woody Point waterfront\n Close to local cafs, restaurants, and shops\n Easy access to public transport\n 1 undercover carport\n Quiet complex in a convenient location\n\nEnjoy an easy lifestyle in the heart of Woody Point, close to shops, parks, and the foreshore.\n\nDon't miss out - schedule your inspection today!\n\nYou will receive an application code at the inspection to apply for the property. If you are not able to attend an inspection but want to apply for this property, please contact our office to find out further information.\n\nDisclaimer: While we have marketed this property to the best of our ability and knowledge, please note that the description and photos may vary. Prospective tenants are encouraged to inspect the property in person or contact our office for clarification before applying.",
+   "flags": {
+    "shops": [
+     "l living just moments from the waterfront, cafs, and public transport. Property features: 1 spacious bedroom Open-plan living",
+     "ody Point waterfront Close to local cafs, restaurants, and shops Easy access to public transport 1 undercover carport Qui",
+     "o local cafs, restaurants, and shops Easy access to public transport 1 undercover carport Quiet complex in a convenient locati",
+     "joy an easy lifestyle in the heart of Woody Point, close to shops, parks, and the foreshore. Don't miss out - schedule your"
+    ]
+   },
+   "contactPerson": {
+    "name": "Burpengary East Leasing Team",
+    "phone": "+61734823501",
+    "phoneAlt": "+61734823501"
+   },
+   "company": {
+    "name": "Ray White - North Lakes",
+    "phone": null,
+    "email": null,
+    "address": "3/13 Discovery Drive North Lakes, QLD 4509",
+    "profileUrl": "https://www.rent.com.au/agents/8942/ray-white-north-lakes"
    },
    "feedAgentName": null,
    "feedCompany": null,
@@ -236,7 +299,7 @@
    },
    "contactPerson": {
     "name": "Rob  Claridge",
-    "phone": "+61448191826",
+    "phone": "0448 191 826",
     "phoneAlt": "+61448191826"
    },
    "company": {
@@ -298,7 +361,7 @@
    },
    "contactPerson": {
     "name": "Rob  Claridge",
-    "phone": "+61448191826",
+    "phone": "0448 191 826",
     "phoneAlt": "+61448191826"
    },
    "company": {
@@ -623,7 +686,7 @@
    },
    "contactPerson": {
     "name": "Hero Karalouka",
-    "phone": "0439 673 884",
+    "phone": "+61439673884",
     "phoneAlt": "+6131712230"
    },
    "company": {
@@ -1253,7 +1316,7 @@
    "cars": 0,
    "price": 380,
    "bond": 1520,
-   "available": "30th November 2026",
+   "available": "now",
    "listedAt": "2026-11-24T13:00:29.000+08:00",
    "petsListed": false,
    "furnished": false,
@@ -1440,9 +1503,9 @@
    ],
    "id": "rent-6500883",
    "source": "rent.com.au",
-   "url": "https://www.rent.com.au/property/103-kirby-rd-aspley-qld-4034-6500883",
+   "url": "https://www.rent.com.au/property/1-103-kirby-rd-aspley-qld-4034-6500883",
    "area": "Northern suburbs",
-   "address": "103 Kirby Road",
+   "address": "1/103 Kirby Road",
    "suburb": "Aspley",
    "postcode": "4034",
    "type": "Studio",
@@ -1466,9 +1529,9 @@
     "I feel safe here"
    ],
    "inspections": [],
-   "lat": "-27.364241",
-   "lng": "153.026329",
-   "byline": "BRAND NEW UNFURNISHED STUDIO UNITS - ONLY 2 REMAIN!",
+   "lat": "-27.364259",
+   "lng": "153.026377",
+   "byline": "BRAND NEW UNFURNISHED STUDIO UNIT - ONLY 1 REMAINS!",
    "description": "Well designed, BRAND-NEW unfurnished studio units located in a very convenient Aspley location.\n\nPlease note Council and Fire Regulations allow single people ONLY to reside in these units (ie no couples, no children and the building is not suitable for pets)\n\nLocated downstairs at the front of the complex, with its own direct access via a private courtyard and private clothesline. Open-plan combined bedroom / living area, spacious built in wardrobe, oversized bathroom and roomy kitchenette. Fridge and plug-in single induction cooktop provided within studio.\n\nEquipped with both air conditioning plus a ceiling fan for your comfort.\n\nShared laundry with a washing machines provided and free to use. Street parking only available.\n\nNo going through the hassle of connecting utilities as power, water, electricity and NBN internet are all included in the rent.\n\nConveniently located right next to Robinson Road Shopping Village, minutes drive to Chermside Shopping Centre, Aspley Hypermarket and Zillmere Village, train and buses. Easy access to Sunshine Coast motorway and other major arterial highways.",
    "flags": {
     "stairs": [
@@ -1483,7 +1546,7 @@
    },
    "contactPerson": {
     "name": "Hero Karalouka",
-    "phone": "0439 673 884",
+    "phone": "+61439673884",
     "phoneAlt": "+6131712230"
    },
    "company": {
@@ -1883,6 +1946,69 @@
   },
   {
    "photos": [
+    "https://cdn.rent.com.au/photos/images/264197686/f9c777b255fb178757538013-10057515_21484002_12_1773627875-1773629222-original.jpg?1773629222",
+    "https://cdn.rent.com.au/photos/images/256101925/e0f40746cddb44c8c9c12797-10057515_21484002_15_1743384973-1743388343-original.jpg?1743388343",
+    "https://cdn.rent.com.au/photos/images/264197670/bf7628d798b18aacf192a53d-10057515_21484002_8_1773627862-1773629208-original.jpg?1773629208"
+   ],
+   "id": "rent-5995076",
+   "source": "rent.com.au",
+   "url": "https://www.rent.com.au/property/1-34-hellen-st-bald-hills-qld-4036-5995076",
+   "area": "Northern suburbs",
+   "address": "1/34 Hellen Street",
+   "suburb": "Bald Hills",
+   "postcode": "4036",
+   "type": "Studio",
+   "beds": 1,
+   "baths": 1,
+   "cars": 1,
+   "price": 430,
+   "bond": 1760,
+   "available": "17th December 2026",
+   "listedAt": "2026-11-29T07:00:35.000+08:00",
+   "petsListed": false,
+   "furnished": true,
+   "walkScore": 49,
+   "walkCategory": "car_dependent_1",
+   "transitScore": 35,
+   "transitCategory": "some_transit",
+   "topFeatures": [
+    "Friendly neighbourhood",
+    "Great public transport",
+    "I feel safe here",
+    "Parks and recreation"
+   ],
+   "inspections": [],
+   "lat": "-27.319109",
+   "lng": "153.008608",
+   "byline": "NEAR NEW STUDIO IN BALD HILLS",
+   "description": "Near new, well designed studio apartment in a brilliant location right in the heart of Bald Hills.\n**AVAILABLE FURNISHED OR UNFURNISHED**\n\nFrom the modern, contemporary fittings and colour schemes this studio unit is sure to please.\n\nPlease note Council and Fire Regulations allow single people ONLY to reside in these units (ie no couples, no children and the property is not suitable for pets)\n\nLocated at the front of the property, partially furnished, spacious and roomy in design with a separated living space. Fully air conditioned for your comfort, plus a ceiling fan, security screens, kitchenette, bathroom and separated bedroom with spacious built in robes.\n\nShared laundry with 2 washing machines, rent includes an off street parking space\n\nNo going through the hassle of connecting utilities as power, water, electricity and NBN internet are all included in the rent\n\nConveniently located within walking distance to bus stops, Bald Hills train station and Shopping Village. Short drive to Strathpine Plaza Shopping Plaza and easy access to Sunshine Coast motorway and other major arterial highways.\n\nBe Quick, book your inspection online today!",
+   "flags": {
+    "shops": [
+     "n the rent Conveniently located within walking distance to bus stops, Bald Hills train station and Shopping Village. Short",
+     "ly located within walking distance to bus stops, Bald Hills train station and Shopping Village. Short drive to Strathpine Pla",
+     "walking distance to bus stops, Bald Hills train station and Shopping Village. Short drive to Strathpine Plaza Shopping Plaza",
+     "ation and Shopping Village. Short drive to Strathpine Plaza Shopping Plaza and easy access to Sunshine Coast motorway and ot"
+    ]
+   },
+   "contactPerson": {
+    "name": "Hero Karalouka",
+    "phone": "+61439673884",
+    "phoneAlt": "+6131712230"
+   },
+   "company": {
+    "name": "QPSR Realty",
+    "phone": null,
+    "email": null,
+    "address": "Ground Floor 67 Lytton Road East Brisbane, QLD 4169",
+    "profileUrl": "https://www.rent.com.au/agents/8823/qpsr-realty"
+   },
+   "feedAgentName": null,
+   "feedCompany": null,
+   "feedEmail": null,
+   "emailsInText": []
+  },
+  {
+   "photos": [
     "https://cdn.rent.com.au/photos/images/269060031/61b737a71648b9c305764e00-10057515_21701553_31_1795569965-1795570402-original.jpg?1795570402",
     "https://cdn.rent.com.au/photos/images/269060081/492af04c83c60401425c4277-10057515_21701553_31_1795569978-1795570433-original.jpg?1795570433",
     "https://cdn.rent.com.au/photos/images/269060077/4b3c45b12263a6c4d8ed26ea-10057515_21701553_31_1795570003-1795570432-original.jpg?1795570432"
@@ -1917,8 +2043,8 @@
    "inspections": [],
    "lat": "-27.322558",
    "lng": "153.011991",
-   "byline": "BRAND NEW BALD HILLS STUDIOS",
-   "description": "Furnished $430 per week, unfurnished $420 per week\n\nDiscover a collection of brand-new, architecturally designed studio apartments located in a very convenient Bald Hills location. Offering a thoughtfully planned layout with open-plan living, modern finishes, and fully fenced courtyard.\n\nPlease note Council and Fire Regulations allow single people ONLY to reside in this unit (ie no couples, no children and the building is not suitable for pets)\n\n10 to choose from, all different shapes and sizes, your choice of fully furnished or unfurnished. Each with separated living spaces and feature air conditioning, ceiling fans, built-in storage, security screens, kitchenette, bathroom and bedroom with loads of closet space\n\nShared laundry facilities with 2 washing machines, designated parking spaces available for $15 per week\n\nPositioned for convenience, within walking distance of Bald Hills Train Station and local shops, with easy access to major arterial roads and Shopping Centres\n\nBook your inspection today and enjoy low-maintenance, modern living in a highly accessible location.",
+   "byline": "BRAND NEW BALD HILLS STUDIOS - FURNISHED & UNFURNISHED!",
+   "description": "Furnished $440 per week, unfurnished $430 per week\n\nDiscover a collection of brand-new, architecturally designed studio apartments located in a very convenient Bald Hills location. Offering a thoughtfully planned layout with open-plan living, modern finishes, and fully fenced courtyard.\n\nPlease note Council and Fire Regulations allow single people ONLY to reside in this unit (ie no couples, no children and the building is not suitable for pets)\n\n10 to choose from, all different shapes and sizes, your choice of fully furnished or unfurnished. Each with separated living spaces and feature air conditioning, ceiling fans, built-in storage, security screens, kitchenette, bathroom and bedroom with loads of closet space\n\nShared laundry facilities with 2 washing machines, designated parking space INCLUDED in rent.\n\nPositioned for convenience, within walking distance of Bald Hills Train Station and local shops, with easy access to major arterial roads and Shopping Centres\n\nBook your inspection today and enjoy low-maintenance, modern living in a highly accessible location.",
    "flags": {
     "shops": [
      "oned for convenience, within walking distance of Bald Hills Train Station and local shops, with easy access to major arterial",
@@ -1928,7 +2054,7 @@
    },
    "contactPerson": {
     "name": "Hero Karalouka",
-    "phone": "0439 673 884",
+    "phone": "+61439673884",
     "phoneAlt": "+6131712230"
    },
    "company": {
@@ -2062,7 +2188,7 @@
    },
    "contactPerson": {
     "name": "Hero Karalouka",
-    "phone": "0439 673 884",
+    "phone": "+61439673884",
     "phoneAlt": "+6131712230"
    },
    "company": {
