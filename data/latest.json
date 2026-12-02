@@ -1,8 +1,8 @@
 {
- "searchedAt": "2026-12-01T15:57+00:00",
+ "searchedAt": "2026-12-02T16:03+00:00",
  "maxRent": 430,
  "suburbsSearched": 48,
- "count": 31,
+ "count": 33,
  "problems": [],
  "listings": [
   {
@@ -360,7 +360,7 @@
    },
    "contactPerson": {
     "name": "Rob  Claridge",
-    "phone": "0448 191 826",
+    "phone": "+61448191826",
     "phoneAlt": "+61448191826"
    },
    "company": {
@@ -488,7 +488,7 @@
    },
    "contactPerson": {
     "name": "Rental Department",
-    "phone": "(07) 3869 9999",
+    "phone": "+61738699999",
     "phoneAlt": "+61738699999"
    },
    "company": {
@@ -1354,9 +1354,9 @@
   },
   {
    "photos": [
-    "https://cdn.rent.com.au/photos/images/269120164/8b4bd970ffb3c0e8a140d3e5-1-1795820416-original.jpg?1795820416",
-    "https://cdn.rent.com.au/photos/images/269120165/7dec581ba8975cc5ecde8fb2-2-1795820423-original.jpg?1795820423",
-    "https://cdn.rent.com.au/photos/images/269120171/1c7e3d467db1c853a6bad724-2-1795820426-original.jpg?1795820426"
+    "https://cdn.rent.com.au/photos/images/269179757/5aba404c139e718098f7281b-1-1796167523-original.jpg?1796167523",
+    "https://cdn.rent.com.au/photos/images/269179778/7ffe840a3b162d7db2cff664-2-1796167532-original.jpg?1796167532",
+    "https://cdn.rent.com.au/photos/images/269179783/f371d84dbfbf96812eeab610-3-1796167535-original.jpg?1796167535"
    ],
    "id": "rent-6532225",
    "source": "rent.com.au",
@@ -1479,6 +1479,72 @@
     "email": null,
     "address": "1471 Sandgate Rd Nundah, QLD 4012",
     "profileUrl": "https://www.rent.com.au/agents/2462/go-gecko-inner-north"
+   },
+   "feedAgentName": null,
+   "feedCompany": null,
+   "feedEmail": null,
+   "emailsInText": []
+  },
+  {
+   "photos": [
+    "https://cdn.rent.com.au/photos/images/269195041/fbb43061570aa8dcfedc017f-b0310ab9_2De684_2D87c7_2De522_2Dfd2586ac1caa-1796189382-original.png?1796189382",
+    "https://cdn.rent.com.au/photos/images/269195221/7086693deb396aaf7af33e8c-9b3c4fc4_2Df7ea_2Da3b5_2Daab6_2D07afd6df67a6-1796189696-original.png?1796189696",
+    "https://cdn.rent.com.au/photos/images/269195222/fd96467e45820c3e87c1fa1b-c2e3e5fb_2D27e6_2D6be2_2D535b_2D8f31a8ec2492-1796189697-original.png?1796189697"
+   ],
+   "id": "rent-6562829",
+   "source": "rent.com.au",
+   "url": "https://www.rent.com.au/property/8a-backford-st-chermside-west-qld-4032-6562829",
+   "area": "Northern suburbs",
+   "address": "8A Backford Street",
+   "suburb": "Chermside West",
+   "postcode": "4032",
+   "type": "House",
+   "beds": 1,
+   "baths": 1,
+   "cars": 0,
+   "price": 400,
+   "bond": 1600,
+   "available": "22nd January 2027",
+   "listedAt": "2026-12-02T13:26:36.000+08:00",
+   "petsListed": true,
+   "furnished": false,
+   "walkScore": 48,
+   "walkCategory": "car_dependent_1",
+   "transitScore": 41,
+   "transitCategory": "some_transit",
+   "topFeatures": [
+    "Friendly neighbourhood",
+    "Near shops",
+    "Parks and recreation",
+    "I feel safe here"
+   ],
+   "inspections": [],
+   "lat": "-27.385486",
+   "lng": "153.008323",
+   "byline": "Private, self-contained one-bedroom cottage in Chermside West!",
+   "description": "Seize the opportunity to secure this well-positioned, council-approved one-bedroom cottage in the sought-after suburb of Chermside West. Offering convenient side access to the rear of the property, this private residence is ideal for a single occupant or couple seeking comfortable, low-maintenance living with their own separate space.\n\nThe fully self-contained cottage offers a practical and comfortable layout, featuring an open-plan living and dining area, a well-appointed kitchen and a separate carpeted bedroom complete with a modern ensuite. A charming private front veranda provides an additional space to relax and enjoy the surroundings, adding to the appeal of this separate residence.\n\nSet on a generous 607m allotment, the property comprises two separate dwellings, with the cottage conveniently accessed via the right-hand side gate at the property. This provides a practical living arrangement with greater independence and privacy.\n\nProperty Features:\n- Private front veranda, ideal for relaxing outdoors\n- Open-plan living and dining area\n- Well-appointed kitchen with electric cooktop and oven\n- Separate carpeted bedroom with modern ensuite\n- Ceiling fans & air-conditioning available \n- Security screens & window coverings provided \n- Individually metered for water and electricity\n- Pet friendly property \n\nIdeally positioned in the sought-after suburb of Chermside West, the property offers convenient access to local schools, shopping centres, parks and essential amenities. Craigslea Primary and High Schools (approx. 12km), Huxtable Park and Raven Street Reserve (approx. 12km), Rode Road Shopping Centre (approx. 1km) and Westfield Chermside (approx. 2.5km) are all nearby. Prince Charles Hospital and St Vincent's Private Hospital are also within easy reach (approx. 2km), with Brisbane CBD approximately 11km away.\n\nPLEASE NOTE: if you do not register online, we cannot notify you of any time changes or cancellations to inspections.\n\nAll information contained herein is gathered from sources we consider to be reliable. However, we cannot guarantee or give any warranty about the information provided. Interested parties must solely rely on their own enquiries.",
+   "flags": {
+    "pets": [
+     "rovided - Individually metered for water and electricity - Pet friendly property Ideally positioned in the sought-after suburb of"
+    ],
+    "shops": [
+     "st, the property offers convenient access to local schools, shopping centres, parks and essential amenities. Craigslea Prima",
+     "ble Park and Raven Street Reserve (approx. 12km), Rode Road Shopping Centre (approx. 1km) and Westfield Chermside (approx. 2",
+     "ld Chermside (approx. 2.5km) are all nearby. Prince Charles Hospital and St Vincent's Private Hospital are also within easy reac",
+     "ll nearby. Prince Charles Hospital and St Vincent's Private Hospital are also within easy reach (approx. 2km), with Brisbane CBD"
+    ]
+   },
+   "contactPerson": {
+    "name": "LJH Aspley   Chermside",
+    "phone": "0732636022",
+    "phoneAlt": "0732636022"
+   },
+   "company": {
+    "name": "LJ Hooker Aspley|Chermside",
+    "phone": null,
+    "email": null,
+    "address": "Shop 5/1374 Gympie Road Aspley, QLD 4034",
+    "profileUrl": "https://www.rent.com.au/agents/369/lj-hooker-aspley-chermside"
    },
    "feedAgentName": null,
    "feedCompany": null,
@@ -1738,6 +1804,72 @@
     "email": null,
     "address": "Po Box 230 Waterford, QLD 4133",
     "profileUrl": "https://www.rent.com.au/agents/649/onsite-property"
+   },
+   "feedAgentName": null,
+   "feedCompany": null,
+   "feedEmail": null,
+   "emailsInText": []
+  },
+  {
+   "photos": [
+    "https://cdn.rent.com.au/photos/images/248012937/93ea990ec879bdb94f8b2992-05c226ab_2D7e38_2Db432_2D7595_2D854285ca5d5f-1707181979-original.jpg?1707181979",
+    "https://cdn.rent.com.au/photos/images/248012922/81c8e31ca8d222e3fe806a6f-cfdce733_2D14a3_2D6c99_2Def61_2D12fbb4f25bfe-1707181971-original.jpg?1707181971",
+    "https://cdn.rent.com.au/photos/images/248012936/f1a7faf329e1516b285e18cc-89828b3f_2Db609_2D554e_2D96a2_2D2c9b710a92d0-1707181979-original.jpg?1707181979"
+   ],
+   "id": "rent-5567296",
+   "source": "rent.com.au",
+   "url": "https://www.rent.com.au/property/2-20-floramy-st-boondall-qld-4034-5567296",
+   "area": "Northern suburbs",
+   "address": "2/20 Floramy Street",
+   "suburb": "Boondall",
+   "postcode": "4034",
+   "type": "Apartment",
+   "beds": 1,
+   "baths": 1,
+   "cars": 0,
+   "price": 420,
+   "bond": 1680,
+   "available": "23rd December 2026",
+   "listedAt": "2026-12-02T09:47:09.000+08:00",
+   "petsListed": false,
+   "furnished": true,
+   "walkScore": 55,
+   "walkCategory": "somewhat_walkable",
+   "transitScore": 37,
+   "transitCategory": "some_transit",
+   "topFeatures": [
+    "Friendly neighbourhood",
+    "Great public transport",
+    "Near shops",
+    "Parks and recreation"
+   ],
+   "inspections": [],
+   "lat": "-27.35574",
+   "lng": "153.060441",
+   "byline": "Near New Sole Occupancy Living includes Electricity/NBN/Water!",
+   "description": "WELCOME TO 2/20 Floramy Street In Boondall!\n\nSole Occupancy Living.\n\nACCOMMODATION:\n* Near New designer apartment \n* Fully furnished\n* Air conditioning and ceiling fan\n* Kitchenette\n* Bathroom\n* Bedroom with built in wardrobes\n* Digital wide-screen Smart TV\n* No Pets\n* No Smoking on Premises\n\nEVERYTHING INCLUDED:\n* Electricity, water, high speed wireless internet, ALL included in the rent.\n\nCOMMUNAL LIVING SPACE:\nFull kitchen & Laundry, including washing machines, vacuum, clotheslines etc\n\nIMPORTANT - SINGLE OCCUPANCY ONLY - NO COUPLES / FAMILIES DUE TO COUNCIL & FIRE SAFETY REGULATIONS\n\n* Bedroom linen and pillows not included - must supply own.\n* Photos indicative, layouts may vary.\n\nPerfectly located close to Boondall train station, bus stops and local shops. Short drive to Boondall Entertainment Centre, Toombul and Chermside Shopping Centres. Easy access to bike ways, Wetlands, Gateway M1 and all major arterial roads and amenities.\n\n*** TO REGISTER FOR AN INSPECTION, CLICK ON THE BOOK AN INSPECTION BUTTON BELOW IMPORTANT! *** YOU MUST REGISTER TO INSPECT THIS PROPERTY*** AN INSPECTION CODE WILL BE SENT ONCE THE PROPERTY HAS BEEN VIEWED THIS WILL BE REQUIRED BEFORE YOU WILL BE ABLE TO SUBMIT YOUR APPLICATION***\nBy registering your details using the method above, you will be INSTANTLY informed of any updates, changes, or cancellations for your property appointment. If no one registers for an inspection time, then that inspection MAY NOT PROCEED.\n\nSo DON'T MISS OUT book for an inspection time today!\n\nDisclaimer: Whilst every care is taken in the preparation of the information contained in this marketing, YSH Property Management will not be held liable for any errors in typing or information. All interested parties should rely upon their own enquiries in order to determine whether or not this information is in fact accurate.",
+   "flags": {
+    "pets": [
+     "om with built in wardrobes * Digital wide-screen Smart TV * No Pets * No Smoking on Premises EVERYTHING INCLUDED: * Electricit"
+    ],
+    "shops": [
+     "ive, layouts may vary. Perfectly located close to Boondall train station, bus stops and local shops. Short drive to Boondall",
+     "y vary. Perfectly located close to Boondall train station, bus stops and local shops. Short drive to Boondall Entertainmen",
+     "ocated close to Boondall train station, bus stops and local shops. Short drive to Boondall Entertainment Centre, Toombul and",
+     "ive to Boondall Entertainment Centre, Toombul and Chermside Shopping Centres. Easy access to bike ways, Wetlands, Gateway M1"
+    ]
+   },
+   "contactPerson": {
+    "name": "Indeea Mallett",
+    "phone": "+61497019777",
+    "phoneAlt": "+611300368658"
+   },
+   "company": {
+    "name": "YSH Property",
+    "phone": null,
+    "email": null,
+    "address": "P.O. Box 677 Annerley, QLD 4103",
+    "profileUrl": "https://www.rent.com.au/agents/13234/ysh-property"
    },
    "feedAgentName": null,
    "feedCompany": null,
