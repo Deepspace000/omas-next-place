@@ -1,5 +1,15 @@
 [
  {
+  "at": "2026-12-03T07:29:02+10:00",
+  "found": 33,
+  "new": [],
+  "gone": [],
+  "problems": [
+   "gordon-park-qld-4031: The read operation timed out"
+  ],
+  "trigger": "schedule"
+ },
+ {
   "at": "2026-12-03T02:03:02+10:00",
   "found": 33,
   "new": [
@@ -572,14 +582,6 @@
  },
  {
   "at": "2026-11-08T23:17:27+10:00",
-  "found": 29,
-  "new": [],
-  "gone": [],
-  "problems": [],
-  "trigger": "schedule"
- },
- {
-  "at": "2026-11-08T15:54:54+10:00",
   "found": 29,
   "new": [],
   "gone": [],

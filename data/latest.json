@@ -1,9 +1,11 @@
 {
- "searchedAt": "2026-12-02T16:03+00:00",
+ "searchedAt": "2026-12-02T21:29+00:00",
  "maxRent": 430,
  "suburbsSearched": 48,
  "count": 33,
- "problems": [],
+ "problems": [
+  "gordon-park-qld-4031: The read operation timed out"
+ ],
  "listings": [
   {
    "photos": [
