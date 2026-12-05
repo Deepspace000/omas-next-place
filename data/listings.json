@@ -601,7 +601,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "goneAt": "2026-09-29T15:39:37+10:00"
  },
  "rent-6394566": {
@@ -743,7 +743,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "goneAt": "2026-10-24T11:31:06+10:00"
  },
  "rent-6488119": {
@@ -1640,7 +1640,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-05T12:25:08+10:00"
+  "lastSeenAt": "2026-12-05T17:34:58+10:00"
  },
  "rent-6490939": {
   "raw": {
@@ -2411,7 +2411,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false,
   "goneAt": "2026-10-27T14:56:51+10:00"
  },
@@ -2479,7 +2479,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6511808": {
@@ -2812,7 +2812,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6471985": {
@@ -3019,7 +3019,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6515327": {
@@ -3516,9 +3516,9 @@
    ],
    "id": "rent-6511173",
    "source": "rent.com.au",
-   "url": "https://www.rent.com.au/property/262-barrett-st-bracken-ridge-qld-4017-6511173",
+   "url": "https://www.rent.com.au/property/2-262-barrett-st-bracken-ridge-qld-4017-6511173",
    "area": "Sandgate / Brighton",
-   "address": "262 Barrett Street",
+   "address": "2/262 Barrett Street",
    "suburb": "Bracken Ridge",
    "postcode": "4017",
    "type": "Studio",
@@ -3542,10 +3542,10 @@
     "Great public transport"
    ],
    "inspections": [],
-   "lat": "-27.319653",
-   "lng": "153.032077",
-   "byline": "FURNISHED STUDIO UNITS WITH A POOL - ONLY 2 REMAIN!",
-   "description": "ONLY 2 STUDIOS REMAIN - $400/week each!\n\nNew to the rental market are these freshly renovated studio units in a quiet, elevated Bracken Ridge location right next to Barrett Street Park.\n\nCouncil and Fire Regulations allow single people ONLY (no couples, no children, not suitable for pets)\n\nBoth studios are located upstairs, both different shapes and sizes and both have separated living areas from their bedroom.\n\nFully furnished with security screens, a ceiling fan, built in robes, kitchenette, bathroom and air conditioning\n\nAccess to swimming pool and great outdoor spaces for resident use.\n\nStreet parking only, it is a very quiet cul-de-sac.\n\nNo need to connect any services as water, electricity and internet are all included in the rent\n\nConveniently located with easy access to Bracken Ridge Shopping Village and Gawain Road Shopping Villages. Short walk to bus stops, short drive to Bald Hills and Carseldine Train Stations\n\nBe Quick Book your Inspection Online Today!!",
+   "lat": "-27.319654",
+   "lng": "153.032028",
+   "byline": "FURNISHED STUDIO UNITS WITH A POOL",
+   "description": "New to the rental market are these freshly renovated studio units in a quiet, elevated Bracken Ridge location right next to Barrett Street Park.\n\nCouncil and Fire Regulations allow single people ONLY (no couples, no children, not suitable for pets)\n\nBoth studios are located upstairs, both different shapes and sizes and both have separated living areas from their bedroom.\n\nFully furnished with security screens, a ceiling fan, built in robes, kitchenette, bathroom and air conditioning\n\nAccess to swimming pool and great outdoor spaces for resident use.\n\nStreet parking only, it is a very quiet cul-de-sac.\n\nNo need to connect any services as water, electricity and internet are all included in the rent\n\nConveniently located with easy access to Bracken Ridge Shopping Village and Gawain Road Shopping Villages. Short walk to bus stops, short drive to Bald Hills and Carseldine Train Stations\n\nBe Quick Book your Inspection Online Today!!",
    "flags": {
     "stairs": [
      "children, not suitable for pets) Both studios are located upstairs, both different shapes and sizes and both have separated li"
@@ -3574,7 +3574,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-5974533": {
@@ -4211,7 +4211,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6238683": {
@@ -4281,7 +4281,7 @@
    "feedEmail": "rentals@rentmyproperty.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-3465732": {
@@ -4420,7 +4420,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-5590918": {
@@ -4625,7 +4625,7 @@
    "feedEmail": "rentals@rentmyproperty.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6515037": {
@@ -4748,7 +4748,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-5054450": {
@@ -5089,7 +5089,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-4464501": {
@@ -5506,7 +5506,8 @@
    "emailsInText": []
   },
   "lastSeenAt": "2026-12-05T12:25:08+10:00",
-  "gone": false
+  "gone": true,
+  "goneAt": "2026-12-05T17:34:58+10:00"
  },
  "rent-6547352": {
   "firstSeenAt": "2026-11-18T17:16:51+10:00",
@@ -5645,7 +5646,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6550236": {
@@ -5713,7 +5714,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6549886": {
@@ -5854,7 +5855,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6551602": {
@@ -5920,7 +5921,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6552278": {
@@ -5987,7 +5988,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-5962205": {
@@ -6060,7 +6061,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-4770490": {
@@ -6126,7 +6127,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6553770": {
@@ -6344,7 +6345,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6210683": {
@@ -6416,7 +6417,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6556836": {
@@ -6483,7 +6484,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6558030": {
@@ -6557,7 +6558,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6558229": {
@@ -6626,7 +6627,7 @@
    "feedEmail": "chelsey@wilsonrealtyagents.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6409732": {
@@ -6694,7 +6695,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-5995076": {
@@ -6762,7 +6763,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6561417": {
@@ -6828,7 +6829,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6561538": {
@@ -6896,7 +6897,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6562829": {
@@ -6967,7 +6968,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-5567296": {
@@ -7038,7 +7039,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6240034": {
@@ -7111,7 +7112,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6563288": {
@@ -7180,7 +7181,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-5850994": {
@@ -7248,7 +7249,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  },
  "rent-6565948": {
@@ -7309,7 +7310,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-05T12:25:08+10:00",
+  "lastSeenAt": "2026-12-05T17:34:58+10:00",
   "gone": false
  }
 }
