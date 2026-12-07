@@ -601,7 +601,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "goneAt": "2026-09-29T15:39:37+10:00"
  },
  "rent-6394566": {
@@ -743,7 +743,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "goneAt": "2026-10-24T11:31:06+10:00"
  },
  "rent-6488119": {
@@ -1640,7 +1640,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-07T03:03:20+10:00"
+  "lastSeenAt": "2026-12-07T11:51:46+10:00"
  },
  "rent-6490939": {
   "raw": {
@@ -2411,7 +2411,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false,
   "goneAt": "2026-10-27T14:56:51+10:00"
  },
@@ -2479,7 +2479,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6511808": {
@@ -2812,7 +2812,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6471985": {
@@ -3004,7 +3004,7 @@
    },
    "contactPerson": {
     "name": "Pinnacle Properties Property  Manager",
-    "phone": "0423 571 883",
+    "phone": "+61423571883",
     "phoneAlt": "+61423571883"
    },
    "company": {
@@ -3019,7 +3019,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6515327": {
@@ -3511,8 +3511,8 @@
   "raw": {
    "photos": [
     "https://cdn.rent.com.au/photos/images/268246837/4c01b819b79c9733669512da-10057515_21683806_0_1791675639-1791678668-original.jpg?1791678668",
-    "https://cdn.rent.com.au/photos/images/268246863/f5472998338e1affedeee678-10057515_21683806_21_1791675689-1791678709-original.jpg?1791678709",
-    "https://cdn.rent.com.au/photos/images/268246838/ee42173fedb0950660c9e083-10057515_21683806_1_1791675639-1791678693-original.jpg?1791678693"
+    "https://cdn.rent.com.au/photos/images/268246856/a882bb2334494b4020dfe72c-10057515_21683806_30_1791675710-1791678705-original.jpg?1791678705",
+    "https://cdn.rent.com.au/photos/images/268246863/f5472998338e1affedeee678-10057515_21683806_21_1791675689-1791678709-original.jpg?1791678709"
    ],
    "id": "rent-6511173",
    "source": "rent.com.au",
@@ -3574,7 +3574,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-5974533": {
@@ -4211,7 +4211,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6238683": {
@@ -4281,7 +4281,7 @@
    "feedEmail": "rentals@rentmyproperty.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-3465732": {
@@ -4420,7 +4420,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-5590918": {
@@ -4625,7 +4625,7 @@
    "feedEmail": "rentals@rentmyproperty.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6515037": {
@@ -4748,7 +4748,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-5054450": {
@@ -5089,7 +5089,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-4464501": {
@@ -5646,7 +5646,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6550236": {
@@ -5714,7 +5714,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6549886": {
@@ -5855,7 +5855,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6551602": {
@@ -5922,7 +5922,8 @@
    "emailsInText": []
   },
   "lastSeenAt": "2026-12-07T03:03:20+10:00",
-  "gone": false
+  "gone": true,
+  "goneAt": "2026-12-07T11:51:46+10:00"
  },
  "rent-6552278": {
   "firstSeenAt": "2026-11-23T17:26:35+10:00",
@@ -5988,7 +5989,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-5962205": {
@@ -6061,7 +6062,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-4770490": {
@@ -6112,7 +6113,7 @@
    },
    "contactPerson": {
     "name": "Dennis Popa",
-    "phone": "+61415822158",
+    "phone": "0415 822 158",
     "phoneAlt": "+611300031261"
    },
    "company": {
@@ -6127,7 +6128,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6553770": {
@@ -6345,7 +6346,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6210683": {
@@ -6417,7 +6418,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6556836": {
@@ -6484,7 +6485,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6558030": {
@@ -6558,7 +6559,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6558229": {
@@ -6627,7 +6628,7 @@
    "feedEmail": "chelsey@wilsonrealtyagents.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6409732": {
@@ -6695,7 +6696,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-5995076": {
@@ -6763,7 +6764,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6561417": {
@@ -6829,7 +6830,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6561538": {
@@ -6870,7 +6871,7 @@
    "inspections": [],
    "lat": "-27.293509",
    "lng": "153.059794",
-   "byline": "NEAR NEW BEACHSIDE STUDIO - FURNISHED",
+   "byline": "NEAR NEW BEACHSIDE STUDIO - UNFURNISHED",
    "description": "Check out this near new, studio unit located in a quiet street within walking distance to the beach, local shops, cafes and restaurants right in the heart of Brighton.\n\nAs per Council and Fire Regulations these studios allow SINGLE people ONLY (no couples or children and the property is not suitable for pets) \n\nUnfurnished studio with a fenced private courtyard! Fully air conditioned plus ceiling fan, security screens, kitchenette, bathroom and lounge area, separated bedrooms with roomy built in robes\n\nRent includes a designated parking space. Shared laundry with 2 washing machines provided\n\nNo going through the hassle of connecting utilities as power, water, electricity and communal internet are all included in the rent. \n\nHandy to bus stops, easy access to Hornibrook Highway and Deagon Deviation, short drive to Sandgate Shopping Village and train station\n\nBe Quick Book your Inspection online today!!",
    "flags": {
     "shops": [
@@ -6897,7 +6898,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6562829": {
@@ -6968,7 +6969,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-5567296": {
@@ -7039,7 +7040,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6240034": {
@@ -7112,7 +7113,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6563288": {
@@ -7181,7 +7182,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-5850994": {
@@ -7249,7 +7250,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  },
  "rent-6565948": {
@@ -7310,7 +7311,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T03:03:20+10:00",
+  "lastSeenAt": "2026-12-07T11:51:46+10:00",
   "gone": false
  }
 }
