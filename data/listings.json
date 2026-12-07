@@ -584,7 +584,7 @@
    },
    "contactPerson": {
     "name": "Rental Department",
-    "phone": "+61738699999",
+    "phone": "(07) 3869 9999",
     "phoneAlt": "+61738699999"
    },
    "company": {
@@ -601,7 +601,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "goneAt": "2026-09-29T15:39:37+10:00"
  },
  "rent-6394566": {
@@ -743,7 +743,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "goneAt": "2026-10-24T11:31:06+10:00"
  },
  "rent-6488119": {
@@ -1640,7 +1640,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-07T11:51:46+10:00"
+  "lastSeenAt": "2026-12-07T17:56:23+10:00"
  },
  "rent-6490939": {
   "raw": {
@@ -2411,7 +2411,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false,
   "goneAt": "2026-10-27T14:56:51+10:00"
  },
@@ -2479,7 +2479,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6511808": {
@@ -2812,7 +2812,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6471985": {
@@ -3019,7 +3019,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6515327": {
@@ -3574,7 +3574,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-5974533": {
@@ -4142,9 +4142,9 @@
   "firstSeenAt": "2026-11-03T16:40:03+10:00",
   "raw": {
    "photos": [
-    "https://cdn.rent.com.au/photos/images/269215927/bc45d3467b451c2e564ef03e-1-1796270116-original.jpg?1796270116",
-    "https://cdn.rent.com.au/photos/images/269215932/ab58b3dd4d0b6db9b6f94403-2-1796270121-original.jpg?1796270121",
-    "https://cdn.rent.com.au/photos/images/269215934/40eec20734a30a71cd95dc27-2-1796270122-original.jpg?1796270122"
+    "https://cdn.rent.com.au/photos/images/269273371/59b5daa36a8a197475bf1fdf-1-1796624711-original.jpg?1796624711",
+    "https://cdn.rent.com.au/photos/images/269273374/640ad290c683c1a684029d5b-2-1796624712-original.jpg?1796624712",
+    "https://cdn.rent.com.au/photos/images/269273377/945f29abb64f3c090d726101-3-1796624713-original.jpg?1796624713"
    ],
    "id": "rent-6532225",
    "source": "rent.com.au",
@@ -4157,8 +4157,8 @@
    "beds": 1,
    "baths": 1,
    "cars": 0,
-   "price": 395,
-   "bond": 1580,
+   "price": 385,
+   "bond": 1540,
    "available": "now",
    "listedAt": "2026-11-03T14:10:22.000+08:00",
    "petsListed": false,
@@ -4177,7 +4177,7 @@
    "lat": "-27.435867",
    "lng": "153.032048",
    "byline": "Available Now-Furnished Studio-Utilities Included- WiFi Included",
-   "description": "To register for an inspection, go here: https://www.theonsitemanager.com.au/inspect/21205147\nTo apply for this listing go here: https://www.theonsitemanager.com.au/apply/21205147\n\nStudio apartment is conveniently located less than 3.5km to the Brisbane CBD and walking distance to Windsor Train station, Home Zone Centre, Schools and Hospital as well as a bus stop directly at the front door of the complex, cafe on ground floor for that convenient\n*Furnished\n*Ducted Air Conditioning and ceiling fan\n*42 inch TV\n*Microwave, Washing machine, Small Fridge\n*Single Bed with mattress, students desk\n*Rooftop relax area\n*CCTV, Secure lifts, Intercom, Secure building with fob access \n*WiFi and Electricity usage: included in rental \n# no pets\nPLEASE NOTE if you do not register we cannot notify you of any time changes or cancellations\nApplications are subject to inspection, please do not submit applications before inspecting the property. Please ensure applications are complete when submitting to ensure no delays in processing for you.\nWhile care has been taken in the preparation of these particulars no responsibility is accepted for the accuracy of the whole or any part and interested persons are advised to make their own enquiries and satisfy themselves in all respects.\n\n(Listing ID: 21205147 )",
+   "description": "To register for an inspection, go here: https://www.theonsitemanager.com.au/inspect/21205147\nTo apply for this listing go here: https://www.theonsitemanager.com.au/apply/21205147\n\nStudio apartment is conveniently located less than 3.5km to the Brisbane CBD and walking distance to Windsor Train station, Home Zone Centre, Schools and Hospital as well as a bus stop directly at the front door of the complex, cafe on ground floor for that convenient\n*Furnished\n*Ducted Air Conditioning and ceiling fan\n*42 inch TV\n*Microwave, Washing machine, Small Fridge\n*Single Bed with mattress, students desk\n*Rooftop relax area\n*CCTV, Secure lifts, Intercom, Secure building with fob access \n*WiFi and Electricity usage: included in rental \n# no pets , no water usage \nPLEASE NOTE if you do not register we cannot notify you of any time changes or cancellations\nApplications are subject to inspection, please do not submit applications before inspecting the property. Please ensure applications are complete when submitting to ensure no delays in processing for you.\nWhile care has been taken in the preparation of these particulars no responsibility is accepted for the accuracy of the whole or any part and interested persons are advised to make their own enquiries and satisfy themselves in all respects.\n\n(Listing ID: 21205147 )",
    "flags": {
     "ground": [
      "bus stop directly at the front door of the complex, cafe on ground floor for that convenient *Furnished *Ducted Air Conditioning and"
@@ -4186,7 +4186,7 @@
      "h mattress, students desk *Rooftop relax area *CCTV, Secure lifts, Intercom, Secure building with fob access *WiFi and Elect"
     ],
     "pets": [
-     "access *WiFi and Electricity usage: included in rental # no pets PLEASE NOTE if you do not register we cannot notify you of"
+     "access *WiFi and Electricity usage: included in rental # no pets , no water usage PLEASE NOTE if you do not register we can"
     ],
     "shops": [
      "n 3.5km to the Brisbane CBD and walking distance to Windsor Train station, Home Zone Centre, Schools and Hospital as well as",
@@ -4196,7 +4196,7 @@
    },
    "contactPerson": {
     "name": "Jeremy Szymanski",
-    "phone": "0418 856 487",
+    "phone": "+61418856487",
     "phoneAlt": "+61418856487"
    },
    "company": {
@@ -4211,7 +4211,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6238683": {
@@ -4281,7 +4281,7 @@
    "feedEmail": "rentals@rentmyproperty.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-3465732": {
@@ -4420,7 +4420,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-5590918": {
@@ -4625,7 +4625,7 @@
    "feedEmail": "rentals@rentmyproperty.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6515037": {
@@ -4748,7 +4748,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-5054450": {
@@ -5089,7 +5089,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-4464501": {
@@ -5603,8 +5603,8 @@
    "beds": 1,
    "baths": 1,
    "cars": 0,
-   "price": 300,
-   "bond": 1200,
+   "price": 285,
+   "bond": 1140,
    "available": "now",
    "listedAt": "2026-11-18T11:38:13.000+08:00",
    "petsListed": false,
@@ -5646,7 +5646,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6550236": {
@@ -5714,7 +5714,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6549886": {
@@ -5855,7 +5855,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6551602": {
@@ -5944,8 +5944,8 @@
    "beds": 1,
    "baths": 1,
    "cars": 0,
-   "price": 430,
-   "bond": 1720,
+   "price": 420,
+   "bond": 1680,
    "available": "now",
    "listedAt": "2026-11-23T13:31:42.000+08:00",
    "petsListed": false,
@@ -5964,7 +5964,7 @@
    "lat": "-27.322558",
    "lng": "153.011991",
    "byline": "BRAND NEW BALD HILLS STUDIOS - FURNISHED & UNFURNISHED!",
-   "description": "Furnished $440 per week, unfurnished $430 per week\n\nDiscover a collection of brand-new, architecturally designed studio apartments located in a very convenient Bald Hills location. Offering a thoughtfully planned layout with open-plan living, modern finishes, and fully fenced courtyard.\n\nPlease note Council and Fire Regulations allow single people ONLY to reside in this unit (ie no couples, no children and the building is not suitable for pets)\n\n10 to choose from, all different shapes and sizes, your choice of fully furnished or unfurnished. Each with separated living spaces and feature air conditioning, ceiling fans, built-in storage, security screens, kitchenette, bathroom and bedroom with loads of closet space\n\nShared laundry facilities with 2 washing machines, designated parking space INCLUDED in rent.\n\nPositioned for convenience, within walking distance of Bald Hills Train Station and local shops, with easy access to major arterial roads and Shopping Centres\n\nBook your inspection today and enjoy low-maintenance, modern living in a highly accessible location.",
+   "description": "Furnished $430 per week, unfurnished $420 per week\n\nDiscover a collection of brand-new, architecturally designed studio apartments located in a very convenient Bald Hills location. Offering a thoughtfully planned layout with open-plan living, modern finishes, and fully fenced courtyard.\n\nPlease note Council and Fire Regulations allow single people ONLY to reside in this unit (ie no couples, no children and the building is not suitable for pets)\n\nOnly a handful remain, different shapes and sizes, your choice of fully furnished or unfurnished. Each with separated living spaces and feature air conditioning, ceiling fans, built-in storage, security screens, kitchenette, bathroom and bedroom with loads of closet space\n\nShared laundry facilities with 2 washing machines, designated parking space INCLUDED in rent.\n\nPositioned for convenience, within walking distance of Bald Hills Train Station and local shops, with easy access to major arterial roads and Shopping Centres\n\nBook your inspection today and enjoy low-maintenance, modern living in a highly accessible location.",
    "flags": {
     "shops": [
      "oned for convenience, within walking distance of Bald Hills Train Station and local shops, with easy access to major arterial",
@@ -5989,7 +5989,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-5962205": {
@@ -6062,7 +6062,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-4770490": {
@@ -6113,7 +6113,7 @@
    },
    "contactPerson": {
     "name": "Dennis Popa",
-    "phone": "0415 822 158",
+    "phone": "+61415822158",
     "phoneAlt": "+611300031261"
    },
    "company": {
@@ -6128,7 +6128,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6553770": {
@@ -6346,7 +6346,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6210683": {
@@ -6418,7 +6418,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6556836": {
@@ -6485,7 +6485,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6558030": {
@@ -6559,7 +6559,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6558229": {
@@ -6628,7 +6628,7 @@
    "feedEmail": "chelsey@wilsonrealtyagents.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6409732": {
@@ -6696,7 +6696,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-5995076": {
@@ -6764,7 +6764,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6561417": {
@@ -6830,7 +6830,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6561538": {
@@ -6857,7 +6857,7 @@
    "available": "11th December 2026",
    "listedAt": "2026-12-01T15:31:17.000+08:00",
    "petsListed": false,
-   "furnished": true,
+   "furnished": false,
    "walkScore": 40,
    "walkCategory": "car_dependent_1",
    "transitScore": 0,
@@ -6898,7 +6898,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6562829": {
@@ -6969,7 +6969,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-5567296": {
@@ -7040,7 +7040,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6240034": {
@@ -7113,7 +7113,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6563288": {
@@ -7182,7 +7182,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-5850994": {
@@ -7250,7 +7250,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  },
  "rent-6565948": {
@@ -7311,7 +7311,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-07T11:51:46+10:00",
+  "lastSeenAt": "2026-12-07T17:56:23+10:00",
   "gone": false
  }
 }

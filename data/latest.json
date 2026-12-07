@@ -1,5 +1,5 @@
 {
- "searchedAt": "2026-12-07T01:51+00:00",
+ "searchedAt": "2026-12-07T07:56+00:00",
  "maxRent": 430,
  "suburbsSearched": 48,
  "count": 35,
@@ -416,7 +416,7 @@
    },
    "contactPerson": {
     "name": "Dennis Popa",
-    "phone": "0415 822 158",
+    "phone": "+61415822158",
     "phoneAlt": "+611300031261"
    },
    "company": {
@@ -483,7 +483,7 @@
    },
    "contactPerson": {
     "name": "Rental Department",
-    "phone": "+61738699999",
+    "phone": "(07) 3869 9999",
     "phoneAlt": "+61738699999"
    },
    "company": {
@@ -848,7 +848,7 @@
    "available": "11th December 2026",
    "listedAt": "2026-12-01T15:31:17.000+08:00",
    "petsListed": false,
-   "furnished": true,
+   "furnished": false,
    "walkScore": 40,
    "walkCategory": "car_dependent_1",
    "transitScore": 0,
@@ -1097,6 +1097,66 @@
   },
   {
    "photos": [
+    "https://cdn.rent.com.au/photos/images/268943449/c3a1a3f1d457ef3b2dfe7bf4-23ac5614c704d2d1482f344df450d5ea1ec22c3e4fc6448da52b15159a9526ab-1794973161-original.jpg?1794973161",
+    "https://cdn.rent.com.au/photos/images/268943556/67b830e97e05bb2c0818a207-6ca4c6b907badb39f3596c52772bb17cfd2c9465113d17523996486617149c52-1794973194-original.jpg?1794973194",
+    "https://cdn.rent.com.au/photos/images/268943560/f34e657bdb6e184eb95adfa7-f6d36456aeac0671a446ff7df7a16439e5d10f5d7e5e46585bcf282c02e7c696-1794973195-original.jpg?1794973195"
+   ],
+   "id": "rent-6547641",
+   "source": "rent.com.au",
+   "url": "https://www.rent.com.au/property/23-mann-ave-northgate-qld-4013-6547641",
+   "area": "Northern suburbs",
+   "address": "23 Mann Avenue",
+   "suburb": "Northgate",
+   "postcode": "4013",
+   "type": "House",
+   "beds": 1,
+   "baths": 1,
+   "cars": 0,
+   "price": 285,
+   "bond": 1140,
+   "available": "now",
+   "listedAt": "2026-11-18T11:38:13.000+08:00",
+   "petsListed": false,
+   "furnished": false,
+   "walkScore": 38,
+   "walkCategory": "car_dependent_1",
+   "transitScore": 48,
+   "transitCategory": "some_transit",
+   "topFeatures": [
+    "Great public transport",
+    "Friendly neighbourhood",
+    "Near shops",
+    "I feel safe here"
+   ],
+   "inspections": [],
+   "lat": "-27.390505",
+   "lng": "153.075821",
+   "byline": "1 bed 1 bath Room only",
+   "description": "PROPERTY ID: 442944 (quote when calling)\n\nAPPLY HERE: https://rentbetter.com.au/apply/d97b9a51 (copy and paste link in your browser)\n\nRoom for rent in a rooming house (4 bedrooms total) in Northgate with an ensuite \n$300 per week plus Wifi and Electricity (not included in rent)\n\nRoom has\n- aircon\n- WIR\n- Study desk\n- ensuite\n- water included\n- unfurnished or furnished \n\nPlease note this is rooming accommodation, but you'll have your own ensuite and bedroom. \n\n5 min from Nundah Village and a 5-min walk to Northgate train station.\n\n12-month lease. Available Now.",
+   "flags": {
+    "shops": [
+     ". 5 min from Nundah Village and a 5-min walk to Northgate train station. 12-month lease. Available Now."
+    ]
+   },
+   "contactPerson": {
+    "name": "RentBetter",
+    "phone": "1800234397",
+    "phoneAlt": "1800234397"
+   },
+   "company": {
+    "name": "RentBetter",
+    "phone": null,
+    "email": null,
+    "address": "New St Bondi, NSW 2026",
+    "profileUrl": "https://www.rent.com.au/agents/13605/rentbetter"
+   },
+   "feedAgentName": null,
+   "feedCompany": null,
+   "feedEmail": null,
+   "emailsInText": []
+  },
+  {
+   "photos": [
     "https://cdn.rent.com.au/photos/images/268324010/60ac410c067b8c202d81fbdf-b4e400ea-58f5-4010-84b5-5374a6ab9a2f-1792037966-original.jpeg?1792037966",
     "https://cdn.rent.com.au/photos/images/268324068/b9dd7b549166b332979d4e10-b4e400e7-0283-4fa9-8cae-9c79ed89c8f7-1792038255-original.jpg?1792038255",
     "https://cdn.rent.com.au/photos/images/268454238/d71fc3098448ddebc3bd1a3a-b4e400ea-5790-4366-a940-1f1f9176a405-1792717850-original.jpg?1792717850"
@@ -1155,66 +1215,6 @@
     "email": null,
     "address": "4/191 Wardell St Enoggera, QLD 4051",
     "profileUrl": "https://www.rent.com.au/agents/9064/pinnacle-properties-"
-   },
-   "feedAgentName": null,
-   "feedCompany": null,
-   "feedEmail": null,
-   "emailsInText": []
-  },
-  {
-   "photos": [
-    "https://cdn.rent.com.au/photos/images/268943449/c3a1a3f1d457ef3b2dfe7bf4-23ac5614c704d2d1482f344df450d5ea1ec22c3e4fc6448da52b15159a9526ab-1794973161-original.jpg?1794973161",
-    "https://cdn.rent.com.au/photos/images/268943556/67b830e97e05bb2c0818a207-6ca4c6b907badb39f3596c52772bb17cfd2c9465113d17523996486617149c52-1794973194-original.jpg?1794973194",
-    "https://cdn.rent.com.au/photos/images/268943560/f34e657bdb6e184eb95adfa7-f6d36456aeac0671a446ff7df7a16439e5d10f5d7e5e46585bcf282c02e7c696-1794973195-original.jpg?1794973195"
-   ],
-   "id": "rent-6547641",
-   "source": "rent.com.au",
-   "url": "https://www.rent.com.au/property/23-mann-ave-northgate-qld-4013-6547641",
-   "area": "Northern suburbs",
-   "address": "23 Mann Avenue",
-   "suburb": "Northgate",
-   "postcode": "4013",
-   "type": "House",
-   "beds": 1,
-   "baths": 1,
-   "cars": 0,
-   "price": 300,
-   "bond": 1200,
-   "available": "now",
-   "listedAt": "2026-11-18T11:38:13.000+08:00",
-   "petsListed": false,
-   "furnished": false,
-   "walkScore": 38,
-   "walkCategory": "car_dependent_1",
-   "transitScore": 48,
-   "transitCategory": "some_transit",
-   "topFeatures": [
-    "Great public transport",
-    "Friendly neighbourhood",
-    "Near shops",
-    "I feel safe here"
-   ],
-   "inspections": [],
-   "lat": "-27.390505",
-   "lng": "153.075821",
-   "byline": "1 bed 1 bath Room only",
-   "description": "PROPERTY ID: 442944 (quote when calling)\n\nAPPLY HERE: https://rentbetter.com.au/apply/d97b9a51 (copy and paste link in your browser)\n\nRoom for rent in a rooming house (4 bedrooms total) in Northgate with an ensuite \n$300 per week plus Wifi and Electricity (not included in rent)\n\nRoom has\n- aircon\n- WIR\n- Study desk\n- ensuite\n- water included\n- unfurnished or furnished \n\nPlease note this is rooming accommodation, but you'll have your own ensuite and bedroom. \n\n5 min from Nundah Village and a 5-min walk to Northgate train station.\n\n12-month lease. Available Now.",
-   "flags": {
-    "shops": [
-     ". 5 min from Nundah Village and a 5-min walk to Northgate train station. 12-month lease. Available Now."
-    ]
-   },
-   "contactPerson": {
-    "name": "RentBetter",
-    "phone": "1800234397",
-    "phoneAlt": "1800234397"
-   },
-   "company": {
-    "name": "RentBetter",
-    "phone": null,
-    "email": null,
-    "address": "New St Bondi, NSW 2026",
-    "profileUrl": "https://www.rent.com.au/agents/13605/rentbetter"
    },
    "feedAgentName": null,
    "feedCompany": null,
@@ -1349,6 +1349,77 @@
   },
   {
    "photos": [
+    "https://cdn.rent.com.au/photos/images/269273371/59b5daa36a8a197475bf1fdf-1-1796624711-original.jpg?1796624711",
+    "https://cdn.rent.com.au/photos/images/269273374/640ad290c683c1a684029d5b-2-1796624712-original.jpg?1796624712",
+    "https://cdn.rent.com.au/photos/images/269273377/945f29abb64f3c090d726101-3-1796624713-original.jpg?1796624713"
+   ],
+   "id": "rent-6532225",
+   "source": "rent.com.au",
+   "url": "https://www.rent.com.au/property/217-lutwyche-rd-windsor-qld-4030-6532225",
+   "area": "Northern suburbs",
+   "address": "217 Lutwyche Road",
+   "suburb": "Windsor",
+   "postcode": "4030",
+   "type": "Studio",
+   "beds": 1,
+   "baths": 1,
+   "cars": 0,
+   "price": 385,
+   "bond": 1540,
+   "available": "now",
+   "listedAt": "2026-11-03T14:10:22.000+08:00",
+   "petsListed": false,
+   "furnished": false,
+   "walkScore": 81,
+   "walkCategory": "very_walkable",
+   "transitScore": 69,
+   "transitCategory": "good_transit",
+   "topFeatures": [
+    "Great public transport",
+    "Close to CBD",
+    "Near shops",
+    "Friendly neighbourhood"
+   ],
+   "inspections": [],
+   "lat": "-27.435867",
+   "lng": "153.032048",
+   "byline": "Available Now-Furnished Studio-Utilities Included- WiFi Included",
+   "description": "To register for an inspection, go here: https://www.theonsitemanager.com.au/inspect/21205147\nTo apply for this listing go here: https://www.theonsitemanager.com.au/apply/21205147\n\nStudio apartment is conveniently located less than 3.5km to the Brisbane CBD and walking distance to Windsor Train station, Home Zone Centre, Schools and Hospital as well as a bus stop directly at the front door of the complex, cafe on ground floor for that convenient\n*Furnished\n*Ducted Air Conditioning and ceiling fan\n*42 inch TV\n*Microwave, Washing machine, Small Fridge\n*Single Bed with mattress, students desk\n*Rooftop relax area\n*CCTV, Secure lifts, Intercom, Secure building with fob access \n*WiFi and Electricity usage: included in rental \n# no pets , no water usage \nPLEASE NOTE if you do not register we cannot notify you of any time changes or cancellations\nApplications are subject to inspection, please do not submit applications before inspecting the property. Please ensure applications are complete when submitting to ensure no delays in processing for you.\nWhile care has been taken in the preparation of these particulars no responsibility is accepted for the accuracy of the whole or any part and interested persons are advised to make their own enquiries and satisfy themselves in all respects.\n\n(Listing ID: 21205147 )",
+   "flags": {
+    "ground": [
+     "bus stop directly at the front door of the complex, cafe on ground floor for that convenient *Furnished *Ducted Air Conditioning and"
+    ],
+    "lift": [
+     "h mattress, students desk *Rooftop relax area *CCTV, Secure lifts, Intercom, Secure building with fob access *WiFi and Elect"
+    ],
+    "pets": [
+     "access *WiFi and Electricity usage: included in rental # no pets , no water usage PLEASE NOTE if you do not register we can"
+    ],
+    "shops": [
+     "n 3.5km to the Brisbane CBD and walking distance to Windsor Train station, Home Zone Centre, Schools and Hospital as well as",
+     "nce to Windsor Train station, Home Zone Centre, Schools and Hospital as well as a bus stop directly at the front door of the com",
+     "tation, Home Zone Centre, Schools and Hospital as well as a bus stop directly at the front door of the complex, cafe on gro"
+    ]
+   },
+   "contactPerson": {
+    "name": "Jeremy Szymanski",
+    "phone": "+61418856487",
+    "phoneAlt": "+61418856487"
+   },
+   "company": {
+    "name": "The Onsite Manager",
+    "phone": null,
+    "email": null,
+    "address": "111 Eagle St Brisbane, QLD 4000",
+    "profileUrl": "https://www.rent.com.au/agents/33/the-onsite-manager"
+   },
+   "feedAgentName": null,
+   "feedCompany": null,
+   "feedEmail": null,
+   "emailsInText": []
+  },
+  {
+   "photos": [
     "https://cdn.rent.com.au/photos/images/269000897/3db9cd0da3f8799f7c86cc69-a9a8293beefe37d939b50f2fff4c4ab7c2021c2b69d9d0066e1ce7db6d542324-1795249864-original.jpg?1795249864",
     "https://cdn.rent.com.au/photos/images/269000898/71112af1722f933e2fc94cfc-40605cf96c3c91dcfac858617c98f0b340945e04ca25dfdc1d72cb0e000a3d31-1795249871-original.jpg?1795249871",
     "https://cdn.rent.com.au/photos/images/269000900/b1c1ae96d9c251af38f96b08-9a688b110af9db3ff106e62cb39a110eed38975e07dda6637eaaa950e60db3fd-1795249872-original.jpg?1795249872"
@@ -1403,77 +1474,6 @@
     "email": null,
     "address": "New St Bondi, NSW 2026",
     "profileUrl": "https://www.rent.com.au/agents/13605/rentbetter"
-   },
-   "feedAgentName": null,
-   "feedCompany": null,
-   "feedEmail": null,
-   "emailsInText": []
-  },
-  {
-   "photos": [
-    "https://cdn.rent.com.au/photos/images/269215927/bc45d3467b451c2e564ef03e-1-1796270116-original.jpg?1796270116",
-    "https://cdn.rent.com.au/photos/images/269215932/ab58b3dd4d0b6db9b6f94403-2-1796270121-original.jpg?1796270121",
-    "https://cdn.rent.com.au/photos/images/269215934/40eec20734a30a71cd95dc27-2-1796270122-original.jpg?1796270122"
-   ],
-   "id": "rent-6532225",
-   "source": "rent.com.au",
-   "url": "https://www.rent.com.au/property/217-lutwyche-rd-windsor-qld-4030-6532225",
-   "area": "Northern suburbs",
-   "address": "217 Lutwyche Road",
-   "suburb": "Windsor",
-   "postcode": "4030",
-   "type": "Studio",
-   "beds": 1,
-   "baths": 1,
-   "cars": 0,
-   "price": 395,
-   "bond": 1580,
-   "available": "now",
-   "listedAt": "2026-11-03T14:10:22.000+08:00",
-   "petsListed": false,
-   "furnished": false,
-   "walkScore": 81,
-   "walkCategory": "very_walkable",
-   "transitScore": 69,
-   "transitCategory": "good_transit",
-   "topFeatures": [
-    "Great public transport",
-    "Close to CBD",
-    "Near shops",
-    "Friendly neighbourhood"
-   ],
-   "inspections": [],
-   "lat": "-27.435867",
-   "lng": "153.032048",
-   "byline": "Available Now-Furnished Studio-Utilities Included- WiFi Included",
-   "description": "To register for an inspection, go here: https://www.theonsitemanager.com.au/inspect/21205147\nTo apply for this listing go here: https://www.theonsitemanager.com.au/apply/21205147\n\nStudio apartment is conveniently located less than 3.5km to the Brisbane CBD and walking distance to Windsor Train station, Home Zone Centre, Schools and Hospital as well as a bus stop directly at the front door of the complex, cafe on ground floor for that convenient\n*Furnished\n*Ducted Air Conditioning and ceiling fan\n*42 inch TV\n*Microwave, Washing machine, Small Fridge\n*Single Bed with mattress, students desk\n*Rooftop relax area\n*CCTV, Secure lifts, Intercom, Secure building with fob access \n*WiFi and Electricity usage: included in rental \n# no pets\nPLEASE NOTE if you do not register we cannot notify you of any time changes or cancellations\nApplications are subject to inspection, please do not submit applications before inspecting the property. Please ensure applications are complete when submitting to ensure no delays in processing for you.\nWhile care has been taken in the preparation of these particulars no responsibility is accepted for the accuracy of the whole or any part and interested persons are advised to make their own enquiries and satisfy themselves in all respects.\n\n(Listing ID: 21205147 )",
-   "flags": {
-    "ground": [
-     "bus stop directly at the front door of the complex, cafe on ground floor for that convenient *Furnished *Ducted Air Conditioning and"
-    ],
-    "lift": [
-     "h mattress, students desk *Rooftop relax area *CCTV, Secure lifts, Intercom, Secure building with fob access *WiFi and Elect"
-    ],
-    "pets": [
-     "access *WiFi and Electricity usage: included in rental # no pets PLEASE NOTE if you do not register we cannot notify you of"
-    ],
-    "shops": [
-     "n 3.5km to the Brisbane CBD and walking distance to Windsor Train station, Home Zone Centre, Schools and Hospital as well as",
-     "nce to Windsor Train station, Home Zone Centre, Schools and Hospital as well as a bus stop directly at the front door of the com",
-     "tation, Home Zone Centre, Schools and Hospital as well as a bus stop directly at the front door of the complex, cafe on gro"
-    ]
-   },
-   "contactPerson": {
-    "name": "Jeremy Szymanski",
-    "phone": "0418 856 487",
-    "phoneAlt": "+61418856487"
-   },
-   "company": {
-    "name": "The Onsite Manager",
-    "phone": null,
-    "email": null,
-    "address": "111 Eagle St Brisbane, QLD 4000",
-    "profileUrl": "https://www.rent.com.au/agents/33/the-onsite-manager"
    },
    "feedAgentName": null,
    "feedCompany": null,
@@ -1803,6 +1803,68 @@
   },
   {
    "photos": [
+    "https://cdn.rent.com.au/photos/images/269060031/61b737a71648b9c305764e00-10057515_21701553_31_1795569965-1795570402-original.jpg?1795570402",
+    "https://cdn.rent.com.au/photos/images/269060081/492af04c83c60401425c4277-10057515_21701553_31_1795569978-1795570433-original.jpg?1795570433",
+    "https://cdn.rent.com.au/photos/images/269060077/4b3c45b12263a6c4d8ed26ea-10057515_21701553_31_1795570003-1795570432-original.jpg?1795570432"
+   ],
+   "id": "rent-6552278",
+   "source": "rent.com.au",
+   "url": "https://www.rent.com.au/property/124-miles-st-bald-hills-qld-4036-6552278",
+   "area": "Northern suburbs",
+   "address": "124 Miles Street",
+   "suburb": "Bald Hills",
+   "postcode": "4036",
+   "type": "Studio",
+   "beds": 1,
+   "baths": 1,
+   "cars": 0,
+   "price": 420,
+   "bond": 1680,
+   "available": "now",
+   "listedAt": "2026-11-23T13:31:42.000+08:00",
+   "petsListed": false,
+   "furnished": true,
+   "walkScore": 38,
+   "walkCategory": "car_dependent_1",
+   "transitScore": 35,
+   "transitCategory": "some_transit",
+   "topFeatures": [
+    "Friendly neighbourhood",
+    "Great public transport",
+    "I feel safe here",
+    "Parks and recreation"
+   ],
+   "inspections": [],
+   "lat": "-27.322558",
+   "lng": "153.011991",
+   "byline": "BRAND NEW BALD HILLS STUDIOS - FURNISHED & UNFURNISHED!",
+   "description": "Furnished $430 per week, unfurnished $420 per week\n\nDiscover a collection of brand-new, architecturally designed studio apartments located in a very convenient Bald Hills location. Offering a thoughtfully planned layout with open-plan living, modern finishes, and fully fenced courtyard.\n\nPlease note Council and Fire Regulations allow single people ONLY to reside in this unit (ie no couples, no children and the building is not suitable for pets)\n\nOnly a handful remain, different shapes and sizes, your choice of fully furnished or unfurnished. Each with separated living spaces and feature air conditioning, ceiling fans, built-in storage, security screens, kitchenette, bathroom and bedroom with loads of closet space\n\nShared laundry facilities with 2 washing machines, designated parking space INCLUDED in rent.\n\nPositioned for convenience, within walking distance of Bald Hills Train Station and local shops, with easy access to major arterial roads and Shopping Centres\n\nBook your inspection today and enjoy low-maintenance, modern living in a highly accessible location.",
+   "flags": {
+    "shops": [
+     "oned for convenience, within walking distance of Bald Hills Train Station and local shops, with easy access to major arterial",
+     "thin walking distance of Bald Hills Train Station and local shops, with easy access to major arterial roads and Shopping Cent",
+     "d local shops, with easy access to major arterial roads and Shopping Centres Book your inspection today and enjoy low-maint"
+    ]
+   },
+   "contactPerson": {
+    "name": "Hero Karalouka",
+    "phone": "+61439673884",
+    "phoneAlt": "+6131712230"
+   },
+   "company": {
+    "name": "QPSR Realty",
+    "phone": null,
+    "email": null,
+    "address": "Ground Floor 67 Lytton Road East Brisbane, QLD 4169",
+    "profileUrl": "https://www.rent.com.au/agents/8823/qpsr-realty"
+   },
+   "feedAgentName": null,
+   "feedCompany": null,
+   "feedEmail": null,
+   "emailsInText": []
+  },
+  {
+   "photos": [
     "https://cdn.rent.com.au/photos/images/259066457/11137f088a006d1e1a81a5ea-d464b470_2Da744_2D8d2c_2Dd2eb_2D2f77c555c5ef-1757562378-original.jpg?1757562378",
     "https://cdn.rent.com.au/photos/images/259066455/7e336bc06d23df098aca2178-83b3b10e_2Dafb6_2Dd54b_2Daa28_2D68b5d9194ed0-1757562360-original.jpg?1757562360",
     "https://cdn.rent.com.au/photos/images/259066459/ff3cd2ef4c31530c89186972-585f7c15_2Dfdb4_2D0c69_2D2522_2Db5e2b0be11f2-1757562387-original.jpg?1757562387"
@@ -2039,68 +2101,6 @@
      "ly located within walking distance to bus stops, Bald Hills train station and Shopping Village. Short drive to Strathpine Pla",
      "walking distance to bus stops, Bald Hills train station and Shopping Village. Short drive to Strathpine Plaza Shopping Plaza",
      "ation and Shopping Village. Short drive to Strathpine Plaza Shopping Plaza and easy access to Sunshine Coast motorway and ot"
-    ]
-   },
-   "contactPerson": {
-    "name": "Hero Karalouka",
-    "phone": "+61439673884",
-    "phoneAlt": "+6131712230"
-   },
-   "company": {
-    "name": "QPSR Realty",
-    "phone": null,
-    "email": null,
-    "address": "Ground Floor 67 Lytton Road East Brisbane, QLD 4169",
-    "profileUrl": "https://www.rent.com.au/agents/8823/qpsr-realty"
-   },
-   "feedAgentName": null,
-   "feedCompany": null,
-   "feedEmail": null,
-   "emailsInText": []
-  },
-  {
-   "photos": [
-    "https://cdn.rent.com.au/photos/images/269060031/61b737a71648b9c305764e00-10057515_21701553_31_1795569965-1795570402-original.jpg?1795570402",
-    "https://cdn.rent.com.au/photos/images/269060081/492af04c83c60401425c4277-10057515_21701553_31_1795569978-1795570433-original.jpg?1795570433",
-    "https://cdn.rent.com.au/photos/images/269060077/4b3c45b12263a6c4d8ed26ea-10057515_21701553_31_1795570003-1795570432-original.jpg?1795570432"
-   ],
-   "id": "rent-6552278",
-   "source": "rent.com.au",
-   "url": "https://www.rent.com.au/property/124-miles-st-bald-hills-qld-4036-6552278",
-   "area": "Northern suburbs",
-   "address": "124 Miles Street",
-   "suburb": "Bald Hills",
-   "postcode": "4036",
-   "type": "Studio",
-   "beds": 1,
-   "baths": 1,
-   "cars": 0,
-   "price": 430,
-   "bond": 1720,
-   "available": "now",
-   "listedAt": "2026-11-23T13:31:42.000+08:00",
-   "petsListed": false,
-   "furnished": true,
-   "walkScore": 38,
-   "walkCategory": "car_dependent_1",
-   "transitScore": 35,
-   "transitCategory": "some_transit",
-   "topFeatures": [
-    "Friendly neighbourhood",
-    "Great public transport",
-    "I feel safe here",
-    "Parks and recreation"
-   ],
-   "inspections": [],
-   "lat": "-27.322558",
-   "lng": "153.011991",
-   "byline": "BRAND NEW BALD HILLS STUDIOS - FURNISHED & UNFURNISHED!",
-   "description": "Furnished $440 per week, unfurnished $430 per week\n\nDiscover a collection of brand-new, architecturally designed studio apartments located in a very convenient Bald Hills location. Offering a thoughtfully planned layout with open-plan living, modern finishes, and fully fenced courtyard.\n\nPlease note Council and Fire Regulations allow single people ONLY to reside in this unit (ie no couples, no children and the building is not suitable for pets)\n\n10 to choose from, all different shapes and sizes, your choice of fully furnished or unfurnished. Each with separated living spaces and feature air conditioning, ceiling fans, built-in storage, security screens, kitchenette, bathroom and bedroom with loads of closet space\n\nShared laundry facilities with 2 washing machines, designated parking space INCLUDED in rent.\n\nPositioned for convenience, within walking distance of Bald Hills Train Station and local shops, with easy access to major arterial roads and Shopping Centres\n\nBook your inspection today and enjoy low-maintenance, modern living in a highly accessible location.",
-   "flags": {
-    "shops": [
-     "oned for convenience, within walking distance of Bald Hills Train Station and local shops, with easy access to major arterial",
-     "thin walking distance of Bald Hills Train Station and local shops, with easy access to major arterial roads and Shopping Cent",
-     "d local shops, with easy access to major arterial roads and Shopping Centres Book your inspection today and enjoy low-maint"
     ]
    },
    "contactPerson": {
