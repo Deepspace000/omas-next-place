@@ -1,8 +1,8 @@
 {
- "searchedAt": "2026-12-07T07:56+00:00",
+ "searchedAt": "2026-12-07T21:48+00:00",
  "maxRent": 430,
  "suburbsSearched": 48,
- "count": 35,
+ "count": 34,
  "problems": [],
  "listings": [
   {
@@ -1735,70 +1735,6 @@
    "feedAgentName": null,
    "feedCompany": null,
    "feedEmail": null,
-   "emailsInText": []
-  },
-  {
-   "photos": [
-    "https://cdn.rent.com.au/photos/images/269117883/840a021f5be8e11bd7c8f6b3-b50f01af-6603-4b3a-8dbf-1a428d4b93d8-1795766203-original.png?1795766203",
-    "https://cdn.rent.com.au/photos/images/269117884/760a11ba60aaa69dca8bfe78-b50f01af-71db-4ebb-a281-cbf1a7bf4460-1795766230-original.png?1795766230",
-    "https://cdn.rent.com.au/photos/images/269117885/cd4ecf9ee687ba24e29f3753-b50f01af-7db7-4c99-a4cf-c5f9a284089c-1795766230-original.png?1795766230"
-   ],
-   "id": "rent-6558229",
-   "source": "rent.com.au",
-   "url": "https://www.rent.com.au/property/45-marshall-st-strathpine-qld-4500-6558229",
-   "area": "Northern suburbs",
-   "address": "45 Marshall Street",
-   "suburb": "Strathpine",
-   "postcode": "4500",
-   "type": "Unit",
-   "beds": 1,
-   "baths": 1,
-   "cars": 0,
-   "price": 410,
-   "bond": 1640,
-   "available": "16th December 2026",
-   "listedAt": "2026-11-27T15:56:31.000+08:00",
-   "petsListed": false,
-   "furnished": true,
-   "walkScore": 63,
-   "walkCategory": "somewhat_walkable",
-   "transitScore": 38,
-   "transitCategory": "some_transit",
-   "topFeatures": [
-    "Near shops",
-    "Great public transport",
-    "Close to schools",
-    "Friendly neighbourhood"
-   ],
-   "inspections": [],
-   "lat": "-27.299862",
-   "lng": "152.99426",
-   "byline": "Modern Unit Available",
-   "description": "1 room available all featuring the following: \n\nKitchenette\n- Fridge, microwave, toaster, kettle and air fryer.\nLounge Room\n- Air-conditioned, ceiling fan, TV, couch and dining table.\nBedroom\n- Ceiling fan, bedframe, mattress, bedside tables and mirrored built-in wardrobes\n- Balcony\n\nCommon areas include: \n- Full-sized communal kitchen\n- Laundry with two 8kg top loader washing machines\n- Two off-street parking spaces plus ample street parking\n- External security camera system for added peace of mind\n\n* BILLS INCLUDED - High-speed internet, water and electricity usage \n\nPlease note: Bedroom linen and kitchenware are not provided and must be supplied by the tenant.\n\nRental Amounts (Refer to floorplan): \nRoom 5 - $410\n\n*Bond is equivalent to 4x weeks worth of rent \n\nLocation Highlights: \n- Walking distance to local train station and bus stops \n- Walking distance to Strathpine Plaza Shopping Centre \n- Many local parks, cafes and shops nearby \n- Easy access to Gympie Road \n- Approx. 5 min drive to Pine Rivers Private Hospital \n- Approx. 8 min drive to UniSC Moreton Bay\n- Approx. 15-20 min drive to Westfield North Lakes & Westfield Chermside \n- Approx. 30 min drive to Brisbane Airport \n- Approx. 35 min drive to Brisbane CBD\n\nImportant Information:\n\nThis accommodation is approved for single occupancy only. Due to council and fire safety requirements, couples, families, pets, and overnight guests are not permitted.\n\nPhotos may be digitally enhanced or not of the exact room that is available at the time of listing. Prospective tenants are encouraged to review the description carefully and attend an inspection to view the property in person.\n\nTo submit your application for this property, click on 'apply now' to be redirected to Ignite, or alternatively, you can use the following link to access Snug: https://app.snug.com/apply/wilsonrealtyagents\n\nTo stay informed about any open inspection cancellations or changes in schedule, kindly make sure to register for the specific open inspection you wish to attend.\n\n*Wilson Realty Agents recommend that the information presented in this advertisement be considered a general guide. Prospective tenants are encouraged to conduct their own thorough investigations and enquiries regarding specific details of the property.*",
-   "flags": {
-    "shops": [
-     "of rent Location Highlights: - Walking distance to local train station and bus stops - Walking distance to Strathpine Pla",
-     "Highlights: - Walking distance to local train station and bus stops - Walking distance to Strathpine Plaza Shopping Cent",
-     "ation and bus stops - Walking distance to Strathpine Plaza Shopping Centre - Many local parks, cafes and shops nearby - E",
-     "thpine Plaza Shopping Centre - Many local parks, cafes and shops nearby - Easy access to Gympie Road - Approx. 5 min drive",
-     "o Gympie Road - Approx. 5 min drive to Pine Rivers Private Hospital - Approx. 8 min drive to UniSC Moreton Bay - Approx. 15-20"
-    ]
-   },
-   "contactPerson": {
-    "name": "Chelsey Wilson",
-    "phone": "+61432300666",
-    "phoneAlt": "+61432300666"
-   },
-   "company": {
-    "name": "Wilson Realty Agents ",
-    "phone": null,
-    "email": null,
-    "address": "Po Box 174 Deception Bay, QLD 4508",
-    "profileUrl": "https://www.rent.com.au/agents/14658/wilson-realty-agents-"
-   },
-   "feedAgentName": "Chelsey Wilson",
-   "feedCompany": "Wilson Realty Agents ",
-   "feedEmail": "chelsey@wilsonrealtyagents.com.au",
    "emailsInText": []
   },
   {
