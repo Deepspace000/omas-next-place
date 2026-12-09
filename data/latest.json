@@ -1,5 +1,5 @@
 {
- "searchedAt": "2026-12-08T10:52+00:00",
+ "searchedAt": "2026-12-09T04:42+00:00",
  "maxRent": 430,
  "suburbsSearched": 48,
  "count": 33,
@@ -254,15 +254,15 @@
   },
   {
    "photos": [
-    "https://cdn.rent.com.au/photos/images/268799106/dd6a2e574d0f03db15731d93-uploads_2F1794281437780-t75spnijvv-d89a0cb4061ebd66530a230b03455545_2FDSCN1246-1794282053-original.JPG?1794282053",
-    "https://cdn.rent.com.au/photos/images/268799138/bd8e680d6b20ac8b1bc55409-uploads_2F1794281448263-6z4cc7x5keg-d89a0cb4061ebd66530a230b03455545_2F1-1794282115-original.jpg?1794282115",
-    "https://cdn.rent.com.au/photos/images/268799137/3cf7ee204c521412c22d896d-uploads_2F1794281459855-umiygrfrej-d89a0cb4061ebd66530a230b03455545_2FKitchen___Meals_-_Overall-1794282115-original.jpg?1794282115"
+    "https://cdn.rent.com.au/photos/images/264767053/fbcbb53c1f4e34a211ea4200-uploads_2F1747634125217-b68tvqd5dmd-938700dcd8168f9b317bad56e33cb072_2FDSCN1246-1775707116-original.jpg?1775707116",
+    "https://cdn.rent.com.au/photos/images/265705424/1287903aa203e0c578fdecec-uploads_2F1778719801573-zjfr647ddl-355946f35464ae7b93de8a80d9f806c1_2Fkitchen_3-1778720150-original.jpg?1778720150",
+    "https://cdn.rent.com.au/photos/images/265705426/d04310fb1908020fadaba98f-uploads_2F1778719801576-pv949w5ej1r-355946f35464ae7b93de8a80d9f806c1_2Fkitchen-1778720150-original.jpg?1778720150"
    ],
-   "id": "rent-6539032",
+   "id": "rent-6344245",
    "source": "rent.com.au",
-   "url": "https://www.rent.com.au/property/1-1456-anzac-ave-kallangur-qld-4503-6539032",
+   "url": "https://www.rent.com.au/property/8-1456-anzac-ave-kallangur-qld-4503-6344245",
    "area": "Deception Bay / North Lakes",
-   "address": "1/1456 Anzac Avenue",
+   "address": "8/1456 Anzac Avenue",
    "suburb": "Kallangur",
    "postcode": "4503",
    "type": "Unit",
@@ -271,8 +271,8 @@
    "cars": 1,
    "price": 380,
    "bond": 1520,
-   "available": "now",
-   "listedAt": "2026-11-10T11:39:49.000+08:00",
+   "available": "13th January 2027",
+   "listedAt": "2026-12-09T07:53:25.000+08:00",
    "petsListed": false,
    "furnished": false,
    "walkScore": 73,
@@ -288,8 +288,8 @@
    "inspections": [],
    "lat": "-27.2495",
    "lng": "152.997137",
-   "byline": "Comfortable & Convenient Living in Kallangur - Fresh Updates Underway!",
-   "description": "Positioned in a convenient Kallangur location, this neat and comfortable 1 bedroom unit offers an excellent opportunity for those seeking low maintenance living with everyday conveniences close at hand.\n\nFeaturing a practical layout, 1 bedroom, central bathroom and a dedicated car space, this property is ideal for singles or couples looking for an easy care home in a well connected location.\n\nProperty Features:\n1 comfortable bedroom\n1 bathroom\n1 allocated car space\nPractical and easy to maintain layout\nConvenient position along Anzac Avenue\nLow maintenance unit living\n\nThe property is currently receiving some fresh updates, including:\n\nFresh new paint throughout before you move in \nNew blinds before you move in \n\n*MORE PHOTOS TO COME*\n\nThis property is Available 4th December 2026!\nCall now for more information | 1300 933 733\nWe are Accepting Applications for Pre-Approval NOW!\nApplication forms can be obtained from our office or by visiting our website:\nhttps://pikeproperty.com.au/tenant-forms",
+   "byline": "1 Bedroom Unit in Kallangur",
+   "description": "Open Plan Living\nSeparate shower + toilet\nSecurity screens + doors\nQuiet complex\nWalking distance to laundromat\nNo laundry\n\nAvailable 13th January 2027!\nCall now for more information | 1300 933 733\nWe are Accepting Applications for Pre-Approval NOW!\nApplication forms can be obtained from our office or by visiting our website:\nhttps://pikeproperty.com.au/tenant-forms",
    "flags": {},
    "contactPerson": {
     "name": "Pike Property Rental Team",
@@ -580,7 +580,7 @@
    "cars": 0,
    "price": 390,
    "bond": 1560,
-   "available": "9th December 2026",
+   "available": "now",
    "listedAt": "2026-11-26T07:40:49.000+08:00",
    "petsListed": false,
    "furnished": true,
@@ -828,9 +828,9 @@
   },
   {
    "photos": [
+    "https://cdn.rent.com.au/photos/images/269174203/8d56c8eaa42dd416a3ea02ca-10057515_21703260_13_1796109475-1796110291-original.jpg?1796110291",
     "https://cdn.rent.com.au/photos/images/269174197/e0520eebc9b5975cd8ce74b5-10057515_21703260_6_1796109548-1796110286-original.jpg?1796110286",
-    "https://cdn.rent.com.au/photos/images/269174201/f8f73472b38557246478f6d8-10057515_21703260_5_1796109546-1796110290-original.jpg?1796110290",
-    "https://cdn.rent.com.au/photos/images/269174203/8d56c8eaa42dd416a3ea02ca-10057515_21703260_13_1796109475-1796110291-original.jpg?1796110291"
+    "https://cdn.rent.com.au/photos/images/269174201/f8f73472b38557246478f6d8-10057515_21703260_5_1796109546-1796110290-original.jpg?1796110290"
    ],
    "id": "rent-6561538",
    "source": "rent.com.au",
