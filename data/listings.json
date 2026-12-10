@@ -601,7 +601,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "goneAt": "2026-09-29T15:39:37+10:00"
  },
  "rent-6394566": {
@@ -743,7 +743,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "goneAt": "2026-10-24T11:31:06+10:00"
  },
  "rent-6488119": {
@@ -1640,7 +1640,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-10T11:30:45+10:00"
+  "lastSeenAt": "2026-12-10T18:49:12+10:00"
  },
  "rent-6490939": {
   "raw": {
@@ -2411,7 +2411,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false,
   "goneAt": "2026-10-27T14:56:51+10:00"
  },
@@ -2479,7 +2479,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-6511808": {
@@ -2812,7 +2812,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-6471985": {
@@ -3526,9 +3526,9 @@
    "beds": 1,
    "baths": 1,
    "cars": 0,
-   "price": 400,
-   "bond": 1600,
-   "available": "now",
+   "price": 390,
+   "bond": 1560,
+   "available": "11th December 2026",
    "listedAt": "2026-10-11T08:31:06.000+08:00",
    "petsListed": false,
    "furnished": true,
@@ -3575,7 +3575,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-5974533": {
@@ -4212,7 +4212,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-6238683": {
@@ -4282,7 +4282,7 @@
    "feedEmail": "rentals@rentmyproperty.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-3465732": {
@@ -4421,7 +4421,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-5590918": {
@@ -4626,7 +4626,7 @@
    "feedEmail": "rentals@rentmyproperty.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-6515037": {
@@ -5091,7 +5091,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-4464501": {
@@ -5648,7 +5648,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-6550236": {
@@ -5716,7 +5716,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-6549886": {
@@ -5857,7 +5857,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-6551602": {
@@ -5991,7 +5991,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-5962205": {
@@ -6065,7 +6065,8 @@
    "emailsInText": []
   },
   "lastSeenAt": "2026-12-10T11:30:45+10:00",
-  "gone": false
+  "gone": true,
+  "goneAt": "2026-12-10T18:49:12+10:00"
  },
  "rent-4770490": {
   "firstSeenAt": "2026-11-24T14:43:29+10:00",
@@ -6130,7 +6131,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-6553770": {
@@ -6348,7 +6349,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-6210683": {
@@ -6420,7 +6421,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-6556836": {
@@ -6487,7 +6488,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-6558030": {
@@ -6561,7 +6562,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-6558229": {
@@ -6699,7 +6700,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-5995076": {
@@ -6767,7 +6768,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-6561417": {
@@ -6833,7 +6834,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-6561538": {
@@ -6901,7 +6902,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-6562829": {
@@ -6972,7 +6973,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-5567296": {
@@ -7043,7 +7044,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-6240034": {
@@ -7116,7 +7117,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-6563288": {
@@ -7185,7 +7186,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-5850994": {
@@ -7254,7 +7255,8 @@
    "emailsInText": []
   },
   "lastSeenAt": "2026-12-10T11:30:45+10:00",
-  "gone": false
+  "gone": true,
+  "goneAt": "2026-12-10T18:49:12+10:00"
  },
  "rent-6565948": {
   "firstSeenAt": "2026-12-04T20:37:52+10:00",
@@ -7314,7 +7316,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  },
  "rent-6344245": {
@@ -7375,7 +7377,77 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-10T11:30:45+10:00",
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
+  "gone": false
+ },
+ "rent-6570910": {
+  "firstSeenAt": "2026-12-10T18:49:12+10:00",
+  "raw": {
+   "photos": [
+    "https://cdn.rent.com.au/photos/images/269330850/a0fd65f80034fc33e08d214a-10057515_21705038_7_1657065521-1796868846-original.jpg?1796868846",
+    "https://cdn.rent.com.au/photos/images/269330916/38ec9bd75790da475dc24f51-10057515_21705038_9_1657065521-1796868914-original.jpg?1796868914",
+    "https://cdn.rent.com.au/photos/images/269330920/fccdc95f848f9f3d373a7be6-10057515_21705038_12_1657065522-1796868916-original.jpg?1796868916"
+   ],
+   "id": "rent-6570910",
+   "source": "rent.com.au",
+   "url": "https://www.rent.com.au/property/3-36-braun-st-deagon-qld-4017-6570910",
+   "area": "Sandgate / Brighton",
+   "address": "3/36 Braun Street",
+   "suburb": "Deagon",
+   "postcode": "4017",
+   "type": "Studio",
+   "beds": 1,
+   "baths": 1,
+   "cars": 0,
+   "price": 390,
+   "bond": 1560,
+   "available": "16th December 2026",
+   "listedAt": "2026-12-10T10:12:09.000+08:00",
+   "petsListed": false,
+   "furnished": true,
+   "walkScore": 63,
+   "walkCategory": "somewhat_walkable",
+   "transitScore": 44,
+   "transitCategory": "some_transit",
+   "topFeatures": [
+    "Great public transport",
+    "Near shops",
+    "Friendly neighbourhood",
+    "I feel safe here"
+   ],
+   "inspections": [],
+   "lat": "-27.328198",
+   "lng": "153.057561",
+   "byline": "CONVENIENT DEAGON LOCATION",
+   "description": "Near new, well designed, furnished, ground floor studio unit, styled and ready for occupancy right in the heart of Deagon\n\nCouncil and Fire Regulations allow single people ONLY (no couples, no children and the property is not suitable for pets) \n\nLocated in the centre of the building, fully furnished studios with an open plan living area and kitchenette, spacious bedroom area and bathroom. Air conditioned, complete with security screens and ceiling fan. \n\nShared laundry with 2 washing machines, street parking only\n\nNo going through the hassle of connecting utilities as power, water, electricity and NBN internet are all included in the rent\n\nConveniently located within Deagon Market Square Shopping strip, buses at your door, short walk to Deagon train station. Easy access to M1, Hornibrook Highway and other major arterial highways.\n\nBe quick book your inspection online now!!",
+   "flags": {
+    "ground": [
+     "Near new, well designed, furnished, ground floor studio unit, styled and ready for occupancy right in the he"
+    ],
+    "shops": [
+     "the rent Conveniently located within Deagon Market Square Shopping strip, buses at your door, short walk to Deagon train s",
+     "niently located within Deagon Market Square Shopping strip, buses at your door, short walk to Deagon train station. Easy acce",
+     "re Shopping strip, buses at your door, short walk to Deagon train station. Easy access to M1, Hornibrook Highway and other ma"
+    ]
+   },
+   "contactPerson": {
+    "name": "Hero Karalouka",
+    "phone": "+61439673884",
+    "phoneAlt": "+6131712230"
+   },
+   "company": {
+    "name": "QPSR Realty",
+    "phone": null,
+    "email": null,
+    "address": "Ground Floor 67 Lytton Road East Brisbane, QLD 4169",
+    "profileUrl": "https://www.rent.com.au/agents/8823/qpsr-realty"
+   },
+   "feedAgentName": null,
+   "feedCompany": null,
+   "feedEmail": null,
+   "emailsInText": []
+  },
+  "lastSeenAt": "2026-12-10T18:49:12+10:00",
   "gone": false
  }
 }
