@@ -601,7 +601,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "goneAt": "2026-09-29T15:39:37+10:00"
  },
  "rent-6394566": {
@@ -743,7 +743,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "goneAt": "2026-10-24T11:31:06+10:00"
  },
  "rent-6488119": {
@@ -1640,7 +1640,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-11T02:48:13+10:00"
+  "lastSeenAt": "2026-12-11T20:08:38+10:00"
  },
  "rent-6490939": {
   "raw": {
@@ -2411,7 +2411,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false,
   "goneAt": "2026-10-27T14:56:51+10:00"
  },
@@ -2479,7 +2479,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-6511808": {
@@ -2812,7 +2812,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-6471985": {
@@ -3528,7 +3528,7 @@
    "cars": 0,
    "price": 390,
    "bond": 1560,
-   "available": "11th December 2026",
+   "available": "now",
    "listedAt": "2026-10-11T08:31:06.000+08:00",
    "petsListed": false,
    "furnished": true,
@@ -3575,7 +3575,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-5974533": {
@@ -4143,9 +4143,9 @@
   "firstSeenAt": "2026-11-03T16:40:03+10:00",
   "raw": {
    "photos": [
-    "https://cdn.rent.com.au/photos/images/269273371/59b5daa36a8a197475bf1fdf-1-1796624711-original.jpg?1796624711",
-    "https://cdn.rent.com.au/photos/images/269273374/640ad290c683c1a684029d5b-2-1796624712-original.jpg?1796624712",
-    "https://cdn.rent.com.au/photos/images/269273377/945f29abb64f3c090d726101-3-1796624713-original.jpg?1796624713"
+    "https://cdn.rent.com.au/photos/images/269344646/72f53401ac733c171df7e27c-1-1796942489-original.jpg?1796942489",
+    "https://cdn.rent.com.au/photos/images/269344677/357222c2f5b2c2859520b838-2-1796942620-original.jpg?1796942620",
+    "https://cdn.rent.com.au/photos/images/269344683/e618624ca0129dbc4027f07d-2-1796942623-original.jpg?1796942623"
    ],
    "id": "rent-6532225",
    "source": "rent.com.au",
@@ -4212,7 +4212,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-6238683": {
@@ -4282,7 +4282,7 @@
    "feedEmail": "rentals@rentmyproperty.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-3465732": {
@@ -4421,7 +4421,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-5590918": {
@@ -4626,7 +4626,7 @@
    "feedEmail": "rentals@rentmyproperty.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-6515037": {
@@ -5076,7 +5076,7 @@
    },
    "contactPerson": {
     "name": "Angelo Karalis",
-    "phone": "0421 242 645",
+    "phone": "+61421242645",
     "phoneAlt": "+61421242645"
    },
    "company": {
@@ -5091,7 +5091,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-4464501": {
@@ -5648,7 +5648,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-6550236": {
@@ -5716,7 +5716,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-6549886": {
@@ -5857,7 +5857,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-6551602": {
@@ -5991,7 +5991,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-5962205": {
@@ -6132,7 +6132,8 @@
    "emailsInText": []
   },
   "lastSeenAt": "2026-12-11T02:48:13+10:00",
-  "gone": false
+  "gone": true,
+  "goneAt": "2026-12-11T20:08:38+10:00"
  },
  "rent-6553770": {
   "firstSeenAt": "2026-11-24T19:46:27+10:00",
@@ -6349,7 +6350,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-6210683": {
@@ -6421,7 +6422,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-6556836": {
@@ -6488,7 +6489,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-6558030": {
@@ -6512,7 +6513,7 @@
    "cars": 1,
    "price": 430,
    "bond": 1720,
-   "available": "11th December 2026",
+   "available": "now",
    "listedAt": "2026-11-27T13:37:43.000+08:00",
    "petsListed": false,
    "furnished": true,
@@ -6562,7 +6563,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-6558229": {
@@ -6700,7 +6701,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-5995076": {
@@ -6768,7 +6769,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-6561417": {
@@ -6834,7 +6835,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-6561538": {
@@ -6858,7 +6859,7 @@
    "cars": 1,
    "price": 425,
    "bond": 1700,
-   "available": "11th December 2026",
+   "available": "now",
    "listedAt": "2026-12-01T15:31:17.000+08:00",
    "petsListed": false,
    "furnished": false,
@@ -6902,7 +6903,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-6562829": {
@@ -6973,7 +6974,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-5567296": {
@@ -7044,7 +7045,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-6240034": {
@@ -7117,7 +7118,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-6563288": {
@@ -7141,7 +7142,7 @@
    "cars": 1,
    "price": 420,
    "bond": 1680,
-   "available": "11th December 2026",
+   "available": "now",
    "listedAt": "2026-12-03T06:59:08.000+08:00",
    "petsListed": false,
    "furnished": true,
@@ -7186,7 +7187,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-5850994": {
@@ -7316,7 +7317,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-6344245": {
@@ -7377,7 +7378,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  },
  "rent-6570910": {
@@ -7447,7 +7448,73 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-11T02:48:13+10:00",
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
+  "gone": false
+ },
+ "rent-6556617": {
+  "firstSeenAt": "2026-12-11T20:08:38+10:00",
+  "raw": {
+   "photos": [
+    "https://cdn.rent.com.au/photos/images/269091271/8fdb32178a6fa921f4a18f8a-uploads_2F1795668188722-0980mixmsrlr-ec7101ceb80bedc2e532626bc2307c0a_2FSCREENSHOT-1795669265-original.jpeg?1795669265",
+    "https://cdn.rent.com.au/photos/images/269091282/270336a9d6828463f6f053c0-uploads_2F1708046455639-pt9hk3coydo-3ce61e689e9871e40b0fa1ee663e2e30_2FPHOTO7-1795669268-original.jpg?1795669268",
+    "https://cdn.rent.com.au/photos/images/269091284/90bf22ed63b73a567f1f3d25-uploads_2F1708046455632-fsywc4rgomt-3ce61e689e9871e40b0fa1ee663e2e30_2FPHOTO6-1795669268-original.jpg?1795669268"
+   ],
+   "id": "rent-6556617",
+   "source": "rent.com.au",
+   "url": "https://www.rent.com.au/property/3-128-shorncliffe-pde-shorncliffe-qld-4017-6556617",
+   "area": "Sandgate / Brighton",
+   "address": "3/128 Shorncliffe Parade",
+   "suburb": "Shorncliffe",
+   "postcode": "4017",
+   "type": "Flat",
+   "beds": 1,
+   "baths": 1,
+   "cars": 1,
+   "price": 430,
+   "bond": 1720,
+   "available": "now",
+   "listedAt": "2026-11-26T13:00:56.000+08:00",
+   "petsListed": false,
+   "furnished": false,
+   "walkScore": 18,
+   "walkCategory": "car_dependent_2",
+   "transitScore": 31,
+   "transitCategory": "some_transit",
+   "topFeatures": [
+    "Friendly neighbourhood",
+    "I feel safe here",
+    "Parks and recreation",
+    "Great public transport"
+   ],
+   "inspections": [],
+   "lat": "-27.32695",
+   "lng": "153.086815",
+   "byline": "BAYSIDE LIVING JUST A STONE'S THROW FROM THE WATERFRONT!",
+   "description": "Enjoy the relaxed Shorncliffe lifestyle in this neat and compact one-bedroom unit, superbly positioned just a stones throw from the waterfront.   Enjoy the waterfront, explore scenic walking and cycling paths, get out on the water, enjoy fishing and boating, plus make the most of the many local cafs and restaurants. With endless opportunities Shorncliffe offers a lifestyle thats hard to beat.\n\nProperty Features:\nOne bedroom featuring built-in wardrobes and air-conditioning.\nOne bathroom with enclosed shower.\nOpen-plan living complemented by an updated kitchen and ceiling fan. \nLock-up car accommodation underneath the unit, complete with laundry.\n\nPositioned to Enjoy the Best of Shorncliffe:\nApprox. 200m to Shorncliffe Foreshore, parks and BBQ facilities.\nApprox. 1km to the iconic Shorncliffe Pier.\nApprox. 450m to scenic walking and cycling tracks.\nApprox. 700m to Shorncliffe State School.\nApprox. 550m to St Patrick's College.\nApprox. 700m to Shorncliffe Railway Station.\nBus stop conveniently located at your doorstep.\nMoments from local cafs, restaurants and shopping amenities.\n\nAn appealing opportunity to secure an easy-care home in a fantastic bayside location, where a relaxed coastal lifestyle comes naturally!\n\nOnline applications are encouraged prior to viewing!",
+   "flags": {
+    "shops": [
+     "ick's College. Approx. 700m to Shorncliffe Railway Station. Bus stop conveniently located at your doorstep. Moments from lo",
+     "at your doorstep. Moments from local cafs, restaurants and shopping amenities. An appealing opportunity to secure an easy-"
+    ]
+   },
+   "contactPerson": {
+    "name": "Brenda Pearson",
+    "phone": "+61455260728",
+    "phoneAlt": "+61732691276"
+   },
+   "company": {
+    "name": "Jim McKeering Real Estate - Sandgate",
+    "phone": null,
+    "email": null,
+    "address": "200 Seymour Street Sandgate, QLD 4017",
+    "profileUrl": "https://www.rent.com.au/agents/10464/jim-mckeering-real-estate-sandgate"
+   },
+   "feedAgentName": null,
+   "feedCompany": null,
+   "feedEmail": null,
+   "emailsInText": []
+  },
+  "lastSeenAt": "2026-12-11T20:08:38+10:00",
   "gone": false
  }
 }
