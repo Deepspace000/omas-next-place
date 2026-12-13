@@ -1,5 +1,13 @@
 [
  {
+  "at": "2026-12-13T23:16:18+10:00",
+  "found": 34,
+  "new": [],
+  "gone": [],
+  "problems": [],
+  "trigger": "schedule"
+ },
+ {
   "at": "2026-12-13T18:29:57+10:00",
   "found": 34,
   "new": [
@@ -567,14 +575,6 @@
    "rent-6510954",
    "rent-6540950"
   ],
-  "problems": [],
-  "trigger": "schedule"
- },
- {
-  "at": "2026-11-19T03:13:30+10:00",
-  "found": 32,
-  "new": [],
-  "gone": [],
   "problems": [],
   "trigger": "schedule"
  }
