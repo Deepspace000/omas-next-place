@@ -1,8 +1,8 @@
 {
- "searchedAt": "2026-12-14T13:56+00:00",
+ "searchedAt": "2026-12-15T19:29+00:00",
  "maxRent": 430,
  "suburbsSearched": 48,
- "count": 34,
+ "count": 37,
  "problems": [],
  "listings": [
   {
@@ -316,6 +316,68 @@
   },
   {
    "photos": [
+    "https://cdn.rent.com.au/photos/images/269390093/6e10424f07e212bd2ecf0883-b520017f-016e-41fc-bbac-be56c784e13b-1797291628-original.png?1797291628",
+    "https://cdn.rent.com.au/photos/images/269390094/38684df1a1ea292ea480f027-b5200180-0b0e-477e-8ea5-d928e33e8136-1797291635-original.png?1797291635",
+    "https://cdn.rent.com.au/photos/images/269390095/736f75b6c547ff1d7d48ec2c-b5200180-0806-48dc-a19b-a47219ff6df9-1797291635-original.png?1797291635"
+   ],
+   "id": "rent-6073671",
+   "source": "rent.com.au",
+   "url": "https://www.rent.com.au/property/84-120-duffield-rd-kallangur-qld-4503-6073671",
+   "area": "Deception Bay / North Lakes",
+   "address": "84/120 Duffield Road",
+   "suburb": "Kallangur",
+   "postcode": "4503",
+   "type": "Studio",
+   "beds": 1,
+   "baths": 1,
+   "cars": 1,
+   "price": 350,
+   "bond": 1400,
+   "available": "20th February 2027",
+   "listedAt": "2026-12-15T07:40:23.000+08:00",
+   "petsListed": false,
+   "furnished": true,
+   "walkScore": 54,
+   "walkCategory": "somewhat_walkable",
+   "transitScore": 35,
+   "transitCategory": "some_transit",
+   "topFeatures": [
+    "Near shops",
+    "Close to schools",
+    "Great public transport",
+    "Friendly neighbourhood"
+   ],
+   "inspections": [],
+   "lat": "-27.246039",
+   "lng": "153.001686",
+   "byline": "Co Living  | Modern Shared Townhous |  Fully Furnished Room Available | Kallangur",
+   "description": "IMPORTANT- This listing is for a single room ONLY in a co-living property.\nIt is not the whole townhouse. Please read the listing in full before enquiring or applying.\n\nExperience the perfect blend of privacy, comfort, and convenience in this stylish and contemporary townhouse in Kallangur. Designed for students and professionals seeking a peaceful, well-maintained home, this property offers modern furnishings, quality amenities, and an unbeatable location.\n\n---\n\nProperty Highlights\n\n* Bright open-plan living and dining area with air-conditioning\n* Fully equipped kitchen with modern appliances and ample storage\n* Furnished lounge with TV, dining area, and outdoor setting\n* Covered patio ideal for relaxing or socialising\n* Access to on-site swimming pool and gym\n* Plenty of visitor parking available\n\n\nAvailable Rooms\n\nRoom 1   Private Room with Private Ensuite Bathroom |   $350 per week \n\n* King-sized bed with quality mattress\n* Built-in robe, bedside table and lamp\n* Private balcony \n* Plenty of natural light\n* Ceiling fan\n\n\n\nWhats Included in the Rent\n\n* All utilities (water, electricity, gas)\n* High-speed internet\n* Fully furnished common areas\n\n\n\n\nLiving Arrangement\n\n* Shared with two friendly, respectful housemates\n* Ideal for someone who values cleanliness, privacy, and a quiet environment\n* Not suitable for children or pets\n* Strictly non-smoking and not a party house\n\n\n\nLocation Highlights\n\n* 10-minute walk to Coles\n* 15-minute walk to Kallangur Train Station\n* 20-minute bus ride to Westfield North Lakes\n* Close to parks, gyms, and cafs\n\n\nInspections\n\nInspections are **by appointment only**. You must apply before being eligible to inspect, to ensure the privacy and harmony of existing residents.",
+   "flags": {
+    "shops": [
+     "t a party house Location Highlights * 10-minute walk to Coles * 15-minute walk to Kallangur Train Station * 20-minute bus",
+     "ts * 10-minute walk to Coles * 15-minute walk to Kallangur Train Station * 20-minute bus ride to Westfield North Lakes * Clo",
+     "les * 15-minute walk to Kallangur Train Station * 20-minute bus ride to Westfield North Lakes * Close to parks, gyms, and c"
+    ]
+   },
+   "contactPerson": {
+    "name": "Leasing Team",
+    "phone": "+61493446309",
+    "phoneAlt": "+61493446309"
+   },
+   "company": {
+    "name": "Upside Ave",
+    "phone": null,
+    "email": null,
+    "address": "27 Stanley Road Camp Hill, QLD 4152",
+    "profileUrl": "https://www.rent.com.au/agents/14723/upside-ave"
+   },
+   "feedAgentName": null,
+   "feedCompany": null,
+   "feedEmail": null,
+   "emailsInText": []
+  },
+  {
+   "photos": [
     "https://cdn.rent.com.au/photos/images/264767053/fbcbb53c1f4e34a211ea4200-uploads_2F1747634125217-b68tvqd5dmd-938700dcd8168f9b317bad56e33cb072_2FDSCN1246-1775707116-original.jpg?1775707116",
     "https://cdn.rent.com.au/photos/images/265705424/1287903aa203e0c578fdecec-uploads_2F1778719801573-zjfr647ddl-355946f35464ae7b93de8a80d9f806c1_2Fkitchen_3-1778720150-original.jpg?1778720150",
     "https://cdn.rent.com.au/photos/images/265705426/d04310fb1908020fadaba98f-uploads_2F1778719801576-pv949w5ej1r-355946f35464ae7b93de8a80d9f806c1_2Fkitchen-1778720150-original.jpg?1778720150"
@@ -434,6 +496,67 @@
   },
   {
    "photos": [
+    "https://cdn.rent.com.au/photos/images/269405366/2d4cfdf96e7188d6f0eda873-agent1583_rental_extra_5371233-1797341265-original.jpg?1797341265",
+    "https://cdn.rent.com.au/photos/images/269405367/b3e6a697acfba078c98c6fca-agent1583_rental_extra_5371234-1797341272-original.jpg?1797341272",
+    "https://cdn.rent.com.au/photos/images/269405368/68ce2bb58854d27822ac3ce2-agent1583_rental_extra_5371235-1797341272-original.jpg?1797341272"
+   ],
+   "id": "rent-6575223",
+   "source": "rent.com.au",
+   "url": "https://www.rent.com.au/property/2-appledore-st-bracken-ridge-qld-4017-6575223",
+   "area": "Sandgate / Brighton",
+   "address": "2 Appledore Street",
+   "suburb": "Bracken Ridge",
+   "postcode": "4017",
+   "type": "House",
+   "beds": 1,
+   "baths": 1,
+   "cars": 1,
+   "price": 220,
+   "bond": 880,
+   "available": "30th December 2026",
+   "listedAt": "2026-12-15T21:27:44.000+08:00",
+   "petsListed": false,
+   "furnished": true,
+   "walkScore": 27,
+   "walkCategory": "car_dependent_1",
+   "transitScore": 30,
+   "transitCategory": "some_transit",
+   "topFeatures": [
+    "Friendly neighbourhood",
+    "Near shops",
+    "Close to schools",
+    "Great public transport"
+   ],
+   "inspections": [],
+   "lat": "-27.331569",
+   "lng": "153.038749",
+   "byline": "Fully Furnished Room - Share Accommodation $220, only single room",
+   "description": "Please contact Agent Ben to arrange your inspection\n\nThis well-designed home is located within the quiet and gracious community of Bracken Ridge in a wonderful street and will certainly not disappoint! A couple of minutes' walk to Emily Seebohm Aquatic Centre, bracken ridge skate plaza and sport court.\n\nYou will feel like you are on holiday every day at this beautiful property. Set in a quiet street just walking distance from TAFE, Schools, parks, shops and just meters from the bus stop you won't beat better convenience than this.\n\nA separate GYM in this property can give your life a rest.\nWhen you enter the property, you will be delighted with the spacious lounge and formal dining area. This wonderful selection of living and dining spaces invites easy and relaxed living.\n\nFeatures of this Property Include -\n* Individually fully furnish lockable room for privacy\n* Large and spacious accommodation\n* Superb brick and tile construction for a low-maintenance lifestyle.\n* Unlimited High-speed NBN internet.\n* A separate GYM in this property can give your life a rest\n* Fully Fenced\n* 6.6 KW Solar power\n\nThese rooms do not become available often so please contact the agent to arrange your private inspection of this amazing property.\n\nPhotos indicative of property available for rent",
+   "flags": {
+    "shops": [
+     "iet street just walking distance from TAFE, Schools, parks, shops and just meters from the bus stop you won't beat better con",
+     "e from TAFE, Schools, parks, shops and just meters from the bus stop you won't beat better convenience than this. A separa"
+    ]
+   },
+   "contactPerson": {
+    "name": "Peng Hu",
+    "phone": "+61416085166",
+    "phoneAlt": "+61416085166"
+   },
+   "company": {
+    "name": "Australian Property Management Alliance",
+    "phone": null,
+    "email": null,
+    "address": "Unit 12 3 Brushwood Court Mango Hill, QLD 4509",
+    "profileUrl": "https://www.rent.com.au/agents/9492/australian-property-management-alliance"
+   },
+   "feedAgentName": null,
+   "feedCompany": null,
+   "feedEmail": null,
+   "emailsInText": []
+  },
+  {
+   "photos": [
     "https://cdn.rent.com.au/photos/images/225851906/2df56ee350442277bc9067aa-1500-1789442864-original.jpeg?1789442864",
     "https://cdn.rent.com.au/photos/images/225851909/0a0cfd36847abe1e3417498c-1500-1789442864-original.jpeg?1789442864",
     "https://cdn.rent.com.au/photos/images/225851919/5109afcca91c65fafbc56f1f-1500-1789442864-original.jpeg?1789442864"
@@ -451,7 +574,7 @@
    "cars": 1,
    "price": 370,
    "bond": 0,
-   "available": "15th December 2026",
+   "available": "now",
    "listedAt": "2026-11-26T09:31:39.000+08:00",
    "petsListed": false,
    "furnished": false,
@@ -556,6 +679,73 @@
     "email": null,
     "address": "200 Seymour Street Sandgate, QLD 4017",
     "profileUrl": "https://www.rent.com.au/agents/10464/jim-mckeering-real-estate-sandgate"
+   },
+   "feedAgentName": null,
+   "feedCompany": null,
+   "feedEmail": null,
+   "emailsInText": []
+  },
+  {
+   "photos": [
+    "https://cdn.rent.com.au/photos/images/262191398/e22516861161476403713e29-2be18dfc_2D455a_2D586a_2D55d6_2Dbe39ece974fe-1768183839-original.jpg?1768183839",
+    "https://cdn.rent.com.au/photos/images/262191395/f39da4ff59d198e03f02e0ae-ac157536_2D392f_2D544d_2D387f_2D57c918a8c379-1768183837-original.jpg?1768183837",
+    "https://cdn.rent.com.au/photos/images/262191397/e604052b314664b67c3a685f-f87fa606_2Dcddd_2Dc707_2D485d_2D01dcae161a60-1768183838-original.jpg?1768183838"
+   ],
+   "id": "rent-6262764",
+   "source": "rent.com.au",
+   "url": "https://www.rent.com.au/property/1-13-craig-st-brighton-qld-4017-6262764",
+   "area": "Sandgate / Brighton",
+   "address": "1/13 Craig Street",
+   "suburb": "Brighton",
+   "postcode": "4017",
+   "type": "Apartment",
+   "beds": 1,
+   "baths": 1,
+   "cars": 0,
+   "price": 390,
+   "bond": 1560,
+   "available": "4th January 2027",
+   "listedAt": "2026-12-15T13:59:04.000+08:00",
+   "petsListed": false,
+   "furnished": true,
+   "walkScore": 15,
+   "walkCategory": "car_dependent_2",
+   "transitScore": 20,
+   "transitCategory": "minimal_transit",
+   "topFeatures": [
+    "Friendly neighbourhood",
+    "Parks and recreation",
+    "I feel safe here",
+    "Close to schools"
+   ],
+   "inspections": [],
+   "lat": "-27.305803",
+   "lng": "153.05057",
+   "byline": "Near New, Fully Furnished 1-Bedroom Apartments - with Utilities Included!",
+   "description": "**RENT INCREASE TO $410 PER WEEK FROM 22/2/2027**\n\nDont miss the opportunity to rent this near new, all inclusive, spacious, 1 Bedroom apartment within building of 5. This property comes fully furnished PLUS includes high-speed internet, electricity and water bills.\nKEY FEATURES:\n- All-inclusive living expenses!\n- Fully furnished with high-quality, modern furniture throughout.\n- Air conditioning.\n- Ceiling fans.\n- Secure electronic door locks for keyless entry.\n- Security System.\n- Equipped kitchenette.\n- Smart TV.\n- Private courtyard.\n\nMICRO APARTMENT: Enjoy the privacy of your own securely accessed bedroom, bathroom, kitchenette, living area, and outdoor space within a property of 5 Micro Apartments. \n\nSOLE OCCUPANCY: Designed for single occupancy only. No couples, children or pets allowed.\n\nALL UTILITIES INCLUDED: Rent includes all basic utilities including electricity, water, and high-speed internet.\n\nFULLY FURNISHED: Your apartment comes equipped with everything you need: a comfy bed, lounge, dining setting, outdoor furniture, smart TV, and kitchenware. \n\nPRIVATE KITCHENETTE: Includes a fridge, microwave, cooktop, cutlery, dinnerware, and more for your convenience.\n\nPREMIUM EXTRAS: Stay comfortable year-round with air conditioning and ceiling fans.\n\nCOMMON FACILITIES: Access to a fully equipped shared kitchen with oven, cooktop, and rangehood. Access to a fully equipped shared laundry. \n\nSAFE AND SECURE: Peace of mind with electronic keyless access and a security surveillance system.\n\nAMENITIES & TRANSPORT NEARBY:\n\n- Bus Stop: 120m! \n- Sandgate-Brighton Foreshore: 2.2km  \n- Brighton Shopping Village: 2.2km  \n- Sandgate on Brighton: 2.2km  \n- Bald Hills Train Station: 5.6km  \nIMPORTANT INFORMATION: \n* No Pets\n* To register for an inspection, click on the \"Book an Inspection\" button below.\n* You must register to inspect this property. \n* An inspection code will be provided after viewing the property, which will be required to submit your application.\n\nBy registering your details, you'll receive instant updates regarding inspection times including any changes or cancellations for your viewing appointment. NOTE: If no one registers for an inspection time, then that inspection MAY NOT PROCEED.\n\nDisclaimer: Whilst every care is taken in the preparation of the information contained in this marketing, YSH Property Management will not be held liable for any errors in typing or information. All interested parties should rely upon their own enquiries in order to determine whether or not this information is in fact accurate.",
+   "flags": {
+    "pets": [
+     "Designed for single occupancy only. No couples, children or pets allowed. ALL UTILITIES INCLUDED: Rent includes all basic utilities",
+     "Bald Hills Train Station: 5.6km IMPORTANT INFORMATION: * No Pets * To register for an inspection, click on the \"Book an Insp"
+    ],
+    "shops": [
+     "ess access and a security surveillance system. AMENITIES & TRANSPORT NEARBY: - Bus Stop: 120m! - Sandgate-Brighton Foreshore:",
+     "rity surveillance system. AMENITIES & TRANSPORT NEARBY: - Bus Stop: 120m! - Sandgate-Brighton Foreshore: 2.2km - Brigh",
+     "p: 120m! - Sandgate-Brighton Foreshore: 2.2km - Brighton Shopping Village: 2.2km - Sandgate on Brighton: 2.2km - Bald",
+     "llage: 2.2km - Sandgate on Brighton: 2.2km - Bald Hills Train Station: 5.6km IMPORTANT INFORMATION: * No Pets * To reg"
+    ]
+   },
+   "contactPerson": {
+    "name": "Indeea Mallett",
+    "phone": "+61497019777",
+    "phoneAlt": "+611300368658"
+   },
+   "company": {
+    "name": "YSH Property",
+    "phone": null,
+    "email": null,
+    "address": "P.O. Box 677 Annerley, QLD 4103",
+    "profileUrl": "https://www.rent.com.au/agents/13234/ysh-property"
    },
    "feedAgentName": null,
    "feedCompany": null,
@@ -679,7 +869,7 @@
    },
    "contactPerson": {
     "name": "Hero Karalouka",
-    "phone": "0439 673 884",
+    "phone": "+61439673884",
     "phoneAlt": "+6131712230"
    },
    "company": {
@@ -745,7 +935,7 @@
    },
    "contactPerson": {
     "name": "Hero Karalouka",
-    "phone": "0439 673 884",
+    "phone": "+61439673884",
     "phoneAlt": "+6131712230"
    },
    "company": {
@@ -940,7 +1130,7 @@
    },
    "contactPerson": {
     "name": "Hero Karalouka",
-    "phone": "0439 673 884",
+    "phone": "+61439673884",
     "phoneAlt": "+6131712230"
    },
    "company": {
@@ -1570,7 +1760,7 @@
    "lat": "-27.385841",
    "lng": "153.036792",
    "byline": "Neat as a Pin - Conveniently Located",
-   "description": "This renovated unit is in a quiet complex, close to Chermside Shopping Centre and the Kedron-Wavell RSL.\n\nNOTE - This is a simple one bedroom apartment, without oven or cooktop.\n\nThe property features - \n- 1 Spacious Bedroom with Built-ins and accessible Ensuite Bathroom (including new vanity)\n- Recently renovated\n- Spacious Kitchenette with Fridge and Microwave included\n- Open Plan Living\n- Air conditioned and Fans\n- New carpets, blinds, and freshly painted.\n- Internal Laundry, including washing machine\n- Security screens\n- Rear Outlook\n- Visitor parking onsite only, heaps of street parking\n\nLink to tour\nhttps://youtu.be/50XxLa3GlDY\n\nThe beauty of this property is that it is literally within minutes walking to the Chermside Shopping Centre, the large Council Library, the Chermside Bus Hub and it is adjacent to the Chermside Swimming Pool complex and the Kedron Wavell Services Club.\n\nContact Go Gecko Real Estate today to arrange an inspection.\n\nPlease note: the complex is designed with residents aged 50 and over in mind. The units' construction is intended for single-person occupancy.\n\nSome photos may be digitally altered.",
+   "description": "This renovated unit is in a quiet complex, close to Chermside Shopping Centre and the Kedron-Wavell RSL.\n\nNOTE - This is a simple one bedroom apartment, without oven or cooktop.\n\nThe property features - \n- 1 Spacious Bedroom with Built-ins and accessible Ensuite Bathroom (including new vanity)\n- Recently renovated\n- Spacious Kitchenette with Fridge and Microwave included\n- Open Plan Living\n- Air conditioned and Fans\n- New carpets, blinds, and freshly painted.\n- Internal Laundry, including washing machine\n- Security screens\n- Rear Outlook\n- Visitor parking onsite only, heaps of street parking\n\nLink to tour\nhttps://youtu.be/50XxLa3GlDY\n\nThe beauty of this property is that it is literally within minutes walking to the Chermside Shopping Centre, the large Council Library, the Chermside Bus Hub and it is adjacent to the Chermside Swimming Pool complex and the Kedron Wavell Services Club.\n\nContact Go Gecko Real Estate today to arrange an inspection.\n\nPlease note: Occupancy is restricted by scheme by-laws to individuals aged 50 years and over, single occupancy only per dwelling; rentals are permitted to eligible 50+ tenants under standard RTA agreements.\n\nSome photos may be digitally altered.",
    "flags": {
     "shops": [
      "is renovated unit is in a quiet complex, close to Chermside Shopping Centre and the Kedron-Wavell RSL. NOTE - This is a sim",
@@ -1838,7 +2028,7 @@
    },
    "contactPerson": {
     "name": "Hero Karalouka",
-    "phone": "0439 673 884",
+    "phone": "+61439673884",
     "phoneAlt": "+6131712230"
    },
    "company": {
@@ -1901,7 +2091,7 @@
    },
    "contactPerson": {
     "name": "Hero Karalouka",
-    "phone": "0439 673 884",
+    "phone": "+61439673884",
     "phoneAlt": "+6131712230"
    },
    "company": {
@@ -1963,7 +2153,7 @@
    },
    "contactPerson": {
     "name": "Hero Karalouka",
-    "phone": "0439 673 884",
+    "phone": "+61439673884",
     "phoneAlt": "+6131712230"
    },
    "company": {
