@@ -1,8 +1,8 @@
 {
- "searchedAt": "2026-12-17T05:43+00:00",
+ "searchedAt": "2026-12-17T12:54+00:00",
  "maxRent": 430,
  "suburbsSearched": 48,
- "count": 35,
+ "count": 36,
  "problems": [],
  "listings": [
   {
@@ -118,7 +118,7 @@
    },
    "contactPerson": {
     "name": "Leasing Team",
-    "phone": "0493 446 309",
+    "phone": "+61493446309",
     "phoneAlt": "+61493446309"
    },
    "company": {
@@ -361,7 +361,7 @@
    },
    "contactPerson": {
     "name": "Leasing Team",
-    "phone": "0493 446 309",
+    "phone": "+61493446309",
     "phoneAlt": "+61493446309"
    },
    "company": {
@@ -417,7 +417,7 @@
    "flags": {},
    "contactPerson": {
     "name": "Pike Property Rental Team",
-    "phone": "+61754955466",
+    "phone": "07 5495 5466",
     "phoneAlt": "+61754955466"
    },
    "company": {
@@ -1134,7 +1134,7 @@
    },
    "contactPerson": {
     "name": "Leasing Team",
-    "phone": "0493 446 309",
+    "phone": "+61493446309",
     "phoneAlt": "+61493446309"
    },
    "company": {
@@ -2219,6 +2219,73 @@
      "y vary. Perfectly located close to Boondall train station, bus stops and local shops. Short drive to Boondall Entertainmen",
      "ocated close to Boondall train station, bus stops and local shops. Short drive to Boondall Entertainment Centre, Toombul and",
      "ive to Boondall Entertainment Centre, Toombul and Chermside Shopping Centres. Easy access to bike ways, Wetlands, Gateway M1"
+    ]
+   },
+   "contactPerson": {
+    "name": "Indeea Mallett",
+    "phone": "+61497019777",
+    "phoneAlt": "+611300368658"
+   },
+   "company": {
+    "name": "YSH Property",
+    "phone": null,
+    "email": null,
+    "address": "P.O. Box 677 Annerley, QLD 4103",
+    "profileUrl": "https://www.rent.com.au/agents/13234/ysh-property"
+   },
+   "feedAgentName": null,
+   "feedCompany": null,
+   "feedEmail": null,
+   "emailsInText": []
+  },
+  {
+   "photos": [
+    "https://cdn.rent.com.au/photos/images/269391990/7b40d9563e53b21f5b5ce2f5-eaf9591a_2Dc771_2D666f_2D0231_2De1d49fb213be-1797295725-original.jpg?1797295725",
+    "https://cdn.rent.com.au/photos/images/269392015/ebc40d4552a13f1fc739ca3c-9d527ba6_2D35eb_2Df8df_2D9a95_2D1e14b72935f6-1797295743-original.jpg?1797295743",
+    "https://cdn.rent.com.au/photos/images/269392017/08901389b3da808a6e31b233-a098b690_2D51b8_2D9307_2D98fb_2D902b4c941df4-1797295750-original.jpg?1797295750"
+   ],
+   "id": "rent-6574423",
+   "source": "rent.com.au",
+   "url": "https://www.rent.com.au/property/1-18-gledson-st-zillmere-qld-4034-6574423",
+   "area": "Northern suburbs",
+   "address": "1/18 Gledson Street",
+   "suburb": "Zillmere",
+   "postcode": "4034",
+   "type": "Apartment",
+   "beds": 1,
+   "baths": 1,
+   "cars": 1,
+   "price": 430,
+   "bond": 1720,
+   "available": "11th January 2027",
+   "listedAt": "2026-12-15T08:48:26.000+08:00",
+   "petsListed": false,
+   "furnished": true,
+   "walkScore": 60,
+   "walkCategory": "somewhat_walkable",
+   "transitScore": 41,
+   "transitCategory": "some_transit",
+   "topFeatures": [
+    "Great public transport",
+    "Near shops",
+    "Parks and recreation",
+    "Friendly neighbourhood"
+   ],
+   "inspections": [],
+   "lat": "-27.357035",
+   "lng": "153.047243",
+   "byline": "Fully furnished one-bedroom apartments with electricity, NBN, water included!",
+   "description": "**Rent increase to $440 from 12/02/2027**\n\nDont miss the opportunity to rent a near brand new, all inclusive, spacious, 1 Bedroom apartment within building of 5. This property comes fully furnished PLUS high-speed internet, electricity and water bills are included!\nSimply pack your bags and settle in.\n\nMICRO APARTMENT: Private bedroom, bathroom, kitchenette, and living room.\n\nSOLE OCCUPANCY: Sole Occupant Only. No Couples or children.\n\nALL SERVICES INCLUDED: Electricity, water and internet all included in your rent.\n\nFULLY FURNISHED: Bed, lounge, dining setting, outdoor setting, smart TV, window furnishings.\n\nPRIVATE KITCHENETTE: Fridge, microwave, plug in cooktop, cutlery, dining ware, etc.\n\nPREMIUM EXTRAS: Air conditioning, ceiling fans.\n\nCOMMON FACILITIES: Full kitchen with oven, cooktop, rangehood. Laundry with 2 washing machines.\n\nSAFE AND SECURE: Electronic keyless access, security surveillance system.\nAMENITIES: Taigum Square Shopping Mall 950m, O'Callaghan Park 800m, Boondall Shopping Centre Sue's Korner2.1km, Westfield Chermside 3.8km.\n\nTRANSPORT: Bus Stop 120m, Zillmere Train Station 1.3km.\n\nSTRICTLY NO PETS\n\n*** TO REGISTER FOR AN INSPECTION, CLICK ON THE BOOK AN INSPECTION BUTTON BELOW IMPORTANT! \n*** YOU MUST REGISTER TO INSPECT THIS PROPERTY\n*** AN INSPECTION CODE WILL BE SENT ONCE THE PROPERTY HAS BEEN VIEWED THIS WILL BE REQUIRED BEFORE YOU WILL BE ABLE TO SUBMIT YOUR APPLICATION\n\nBy registering your details using the method above, you will be INSTANTLY informed of any updates, changes, or cancellations for your property appointment. If no one registers for an inspection time, then that inspection MAY NOT PROCEED.\n\nDisclaimer: Whilst every care is taken in the preparation of the information contained in this marketing, YSH Property Management will not be held liable for any errors in typing or information. All interested parties should rely upon their own enquiries in order to determine whether or not this information is in fact accurate",
+   "flags": {
+    "pets": [
+     ". TRANSPORT: Bus Stop 120m, Zillmere Train Station 1.3km. STRICTLY NO PETS *** TO REGISTER FOR AN INSPECTION, CLICK ON THE BOOK AN IN"
+    ],
+    "shops": [
+     "ess, security surveillance system. AMENITIES: Taigum Square Shopping Mall 950m, O'Callaghan Park 800m, Boondall Shopping Cen",
+     "Square Shopping Mall 950m, O'Callaghan Park 800m, Boondall Shopping Centre Sue's Korner2.1km, Westfield Chermside 3.8km. T",
+     "pping Centre Sue's Korner2.1km, Westfield Chermside 3.8km. TRANSPORT: Bus Stop 120m, Zillmere Train Station 1.3km. STRICTLY NO",
+     "e Sue's Korner2.1km, Westfield Chermside 3.8km. TRANSPORT: Bus Stop 120m, Zillmere Train Station 1.3km. STRICTLY NO PETS",
+     "tfield Chermside 3.8km. TRANSPORT: Bus Stop 120m, Zillmere Train Station 1.3km. STRICTLY NO PETS *** TO REGISTER FOR AN IN"
     ]
    },
    "contactPerson": {
