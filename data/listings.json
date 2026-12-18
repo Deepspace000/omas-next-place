@@ -601,7 +601,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "goneAt": "2026-09-29T15:39:37+10:00"
  },
  "rent-6394566": {
@@ -1640,7 +1640,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-17T22:54:22+10:00"
+  "lastSeenAt": "2026-12-18T15:09:44+10:00"
  },
  "rent-6490939": {
   "raw": {
@@ -2411,7 +2411,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false,
   "goneAt": "2026-10-27T14:56:51+10:00"
  },
@@ -2479,7 +2479,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6511808": {
@@ -2812,7 +2812,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6471985": {
@@ -3575,7 +3575,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-5974533": {
@@ -4143,9 +4143,9 @@
   "firstSeenAt": "2026-11-03T16:40:03+10:00",
   "raw": {
    "photos": [
-    "https://cdn.rent.com.au/photos/images/269344646/72f53401ac733c171df7e27c-1-1796942489-original.jpg?1796942489",
-    "https://cdn.rent.com.au/photos/images/269344677/357222c2f5b2c2859520b838-2-1796942620-original.jpg?1796942620",
-    "https://cdn.rent.com.au/photos/images/269344683/e618624ca0129dbc4027f07d-2-1796942623-original.jpg?1796942623"
+    "https://cdn.rent.com.au/photos/images/269452211/789b04091286c6d7d63cb21d-1-1797569467-original.jpg?1797569467",
+    "https://cdn.rent.com.au/photos/images/269452250/0188eef7810660e60d62b068-2-1797569509-original.jpg?1797569509",
+    "https://cdn.rent.com.au/photos/images/269452254/bf662f386ddcf07a231786ff-2-1797569511-original.jpg?1797569511"
    ],
    "id": "rent-6532225",
    "source": "rent.com.au",
@@ -4212,7 +4212,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6238683": {
@@ -4236,7 +4236,7 @@
    "cars": 0,
    "price": 325,
    "bond": 1300,
-   "available": "18th December 2026",
+   "available": "now",
    "listedAt": "2026-11-04T12:12:16.000+08:00",
    "petsListed": false,
    "furnished": false,
@@ -4282,7 +4282,7 @@
    "feedEmail": "rentals@rentmyproperty.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-3465732": {
@@ -4373,7 +4373,7 @@
    "cars": 0,
    "price": 390,
    "bond": 1560,
-   "available": "18th December 2026",
+   "available": "now",
    "listedAt": "2026-11-04T14:35:18.000+08:00",
    "petsListed": false,
    "furnished": false,
@@ -4421,7 +4421,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-5590918": {
@@ -5092,7 +5092,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-4464501": {
@@ -5650,7 +5650,8 @@
    "emailsInText": []
   },
   "lastSeenAt": "2026-12-17T22:54:22+10:00",
-  "gone": false
+  "gone": true,
+  "goneAt": "2026-12-18T15:09:44+10:00"
  },
  "rent-6550236": {
   "firstSeenAt": "2026-11-20T17:04:01+10:00",
@@ -5717,7 +5718,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6549886": {
@@ -5858,7 +5859,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6551602": {
@@ -5966,8 +5967,8 @@
    "inspections": [],
    "lat": "-27.322462",
    "lng": "153.012017",
-   "byline": "BRAND NEW UNFURNISHED BALD HILLS STUDIOS - 5 TO CHOOSE FROM!",
-   "description": "Discover a collection of brand-new, architecturally designed studio apartments located in a very convenient Bald Hills location. Offering a thoughtfully planned layout with open-plan living, modern finishes, and fully fenced courtyard.\n\nPlease note Council and Fire Regulations allow single people ONLY to reside in this unit (ie no couples, no children and the building is not suitable for pets)\n\nOnly a handful remain, different shapes and sizes. Each with separated living spaces and feature air conditioning, ceiling fans, built-in storage, security screens, kitchenette, bathroom and bedroom with loads of closet space. Plug-in induction cooktop included within studios.\n\nShared laundry facilities with 2 washing machines provided, designated parking space INCLUDED in rent.\n\nPositioned for convenience, within walking distance of Bald Hills Train Station and local shops, with easy access to major arterial roads and Shopping Centres\n\nBook your inspection today and enjoy low-maintenance, modern living in a highly accessible location.",
+   "byline": "BRAND NEW UNFURNISHED BALD HILLS STUDIOS - 4 TO CHOOSE FROM!",
+   "description": "Discover a collection of brand-new, architecturally designed studio apartments located in a very convenient Bald Hills location. Offering a thoughtfully planned layout with open-plan living, modern finishes, and fully fenced courtyard.\n\nONLY 4 REMAIN!\n\nPlease note Council and Fire Regulations allow single people ONLY to reside in this unit (ie no couples, no children and the building is not suitable for pets)\n\nThoughtful layouts, each with separated living spaces and feature air conditioning, ceiling fans, built-in storage, security screens, kitchenette, bathroom and bedroom with loads of closet space. Plug-in induction cooktop included within studios.\n\nShared laundry facilities with 2 washing machines provided, designated parking space INCLUDED in rent.\n\nPositioned for convenience, within walking distance of Bald Hills Train Station and local shops, with easy access to major arterial roads and Shopping Centres\n\nBook your inspection today and enjoy low-maintenance, modern living in a highly accessible location.",
    "flags": {
     "shops": [
      "oned for convenience, within walking distance of Bald Hills Train Station and local shops, with easy access to major arterial",
@@ -5992,7 +5993,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-5962205": {
@@ -6351,7 +6352,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6210683": {
@@ -6491,7 +6492,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6558030": {
@@ -6565,7 +6566,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6558229": {
@@ -6703,7 +6704,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-5995076": {
@@ -6838,7 +6839,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6561538": {
@@ -6906,7 +6907,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6562829": {
@@ -6978,7 +6979,8 @@
    "emailsInText": []
   },
   "lastSeenAt": "2026-12-17T22:54:22+10:00",
-  "gone": false
+  "gone": true,
+  "goneAt": "2026-12-18T15:09:44+10:00"
  },
  "rent-5567296": {
   "firstSeenAt": "2026-12-03T02:03:02+10:00",
@@ -7048,7 +7050,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6240034": {
@@ -7072,7 +7074,7 @@
    "cars": 0,
    "price": 410,
    "bond": 1640,
-   "available": "18th December 2026",
+   "available": "now",
    "listedAt": "2026-12-03T08:23:40.000+08:00",
    "petsListed": false,
    "furnished": true,
@@ -7121,7 +7123,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6563288": {
@@ -7190,7 +7192,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-5850994": {
@@ -7320,7 +7322,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6344245": {
@@ -7366,7 +7368,7 @@
    "flags": {},
    "contactPerson": {
     "name": "Pike Property Rental Team",
-    "phone": "07 5495 5466",
+    "phone": "+61754955466",
     "phoneAlt": "+61754955466"
    },
    "company": {
@@ -7381,7 +7383,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6570910": {
@@ -7452,7 +7454,8 @@
    "emailsInText": []
   },
   "lastSeenAt": "2026-12-17T22:54:22+10:00",
-  "gone": false
+  "gone": true,
+  "goneAt": "2026-12-18T15:09:44+10:00"
  },
  "rent-6556617": {
   "firstSeenAt": "2026-12-11T20:08:38+10:00",
@@ -7517,7 +7520,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6534624": {
@@ -7584,7 +7587,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-5958474": {
@@ -7637,7 +7640,7 @@
    },
    "contactPerson": {
     "name": "For Rent",
-    "phone": "+61488839724",
+    "phone": "0488 839 724",
     "phoneAlt": "+61488839724"
    },
    "company": {
@@ -7652,7 +7655,7 @@
    "feedEmail": "rentals@forsalebyagent.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-5575056": {
@@ -7718,7 +7721,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6073671": {
@@ -7785,7 +7788,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6575223": {
@@ -7851,7 +7854,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6262764": {
@@ -7923,7 +7926,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6081376": {
@@ -7995,7 +7998,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  },
  "rent-6574423": {
@@ -8067,7 +8070,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-17T22:54:22+10:00",
+  "lastSeenAt": "2026-12-18T15:09:44+10:00",
   "gone": false
  }
 }
