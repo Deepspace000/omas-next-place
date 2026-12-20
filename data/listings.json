@@ -599,10 +599,10 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "gone": false,
+  "gone": true,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
   "lastSeenAt": "2026-12-21T02:06:37+10:00",
-  "goneAt": "2026-09-29T15:39:37+10:00"
+  "goneAt": "2026-12-21T09:22:46+10:00"
  },
  "rent-6394566": {
   "raw": {
@@ -1640,7 +1640,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-21T02:06:37+10:00"
+  "lastSeenAt": "2026-12-21T09:22:46+10:00"
  },
  "rent-6490939": {
   "raw": {
@@ -2411,7 +2411,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false,
   "goneAt": "2026-10-27T14:56:51+10:00"
  },
@@ -2479,7 +2479,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-6511808": {
@@ -2812,7 +2812,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-6471985": {
@@ -3575,7 +3575,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-5974533": {
@@ -4212,7 +4212,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-6238683": {
@@ -4282,7 +4282,7 @@
    "feedEmail": "rentals@rentmyproperty.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-3465732": {
@@ -4421,7 +4421,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-5590918": {
@@ -5092,7 +5092,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-4464501": {
@@ -5718,7 +5718,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-6549886": {
@@ -5859,7 +5859,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-6551602": {
@@ -5993,7 +5993,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-5962205": {
@@ -6352,7 +6352,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-6210683": {
@@ -6493,7 +6493,8 @@
    "emailsInText": []
   },
   "lastSeenAt": "2026-12-21T02:06:37+10:00",
-  "gone": false
+  "gone": true,
+  "goneAt": "2026-12-21T09:22:46+10:00"
  },
  "rent-6558030": {
   "firstSeenAt": "2026-11-28T04:55:04+10:00",
@@ -6566,7 +6567,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-6558229": {
@@ -6704,7 +6705,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-5995076": {
@@ -6839,7 +6840,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-6561538": {
@@ -6907,7 +6908,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-6562829": {
@@ -7050,7 +7051,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-6240034": {
@@ -7123,7 +7124,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-6563288": {
@@ -7192,7 +7193,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-5850994": {
@@ -7322,7 +7323,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-6344245": {
@@ -7368,7 +7369,7 @@
    "flags": {},
    "contactPerson": {
     "name": "Pike Property Rental Team",
-    "phone": "+61754955466",
+    "phone": "07 5495 5466",
     "phoneAlt": "+61754955466"
    },
    "company": {
@@ -7383,7 +7384,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-6570910": {
@@ -7588,7 +7589,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-5958474": {
@@ -7656,7 +7657,7 @@
    "feedEmail": "rentals@forsalebyagent.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-5575056": {
@@ -7722,7 +7723,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-6073671": {
@@ -7789,7 +7790,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-6575223": {
@@ -7855,7 +7856,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-6262764": {
@@ -7927,7 +7928,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-6081376": {
@@ -7999,7 +8000,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  },
  "rent-6574423": {
@@ -8071,7 +8072,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-21T02:06:37+10:00",
+  "lastSeenAt": "2026-12-21T09:22:46+10:00",
   "gone": false
  }
 }
