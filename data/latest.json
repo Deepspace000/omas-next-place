@@ -1,5 +1,5 @@
 {
- "searchedAt": "2026-12-22T02:05+00:00",
+ "searchedAt": "2026-12-22T06:37+00:00",
  "maxRent": 430,
  "suburbsSearched": 48,
  "count": 28,
@@ -822,70 +822,6 @@
   },
   {
    "photos": [
-    "https://cdn.rent.com.au/photos/images/269203956/72aadb1149e53381de17dcb1-b5140493-7143-430e-a12b-2d78504244df-1796252362-original.jpg?1796252362",
-    "https://cdn.rent.com.au/photos/images/269203958/10aa0e7c56afa237b20dc3c5-b5140493-71fb-4545-82ee-908f428f10d9-1796252388-original.jpg?1796252388",
-    "https://cdn.rent.com.au/photos/images/269203959/242b40e7ff87916e2368f2bb-b5140493-7089-4e3b-b2e8-153d0a8370c3-1796252388-original.jpg?1796252388"
-   ],
-   "id": "rent-6563288",
-   "source": "rent.com.au",
-   "url": "https://www.rent.com.au/property/2-85-high-st-brighton-qld-4017-6563288",
-   "area": "Sandgate / Brighton",
-   "address": "2/85 High Street",
-   "suburb": "Brighton",
-   "postcode": "4017",
-   "type": "Unit",
-   "beds": 1,
-   "baths": 1,
-   "cars": 1,
-   "price": 420,
-   "bond": 1680,
-   "available": "now",
-   "listedAt": "2026-12-03T06:59:08.000+08:00",
-   "petsListed": false,
-   "furnished": true,
-   "walkScore": 38,
-   "walkCategory": "car_dependent_1",
-   "transitScore": 0,
-   "transitCategory": "minimal_transit",
-   "topFeatures": [
-    "Friendly neighbourhood",
-    "Parks and recreation",
-    "I feel safe here",
-    "Close to schools"
-   ],
-   "inspections": [],
-   "lat": "-27.295589",
-   "lng": "153.05774",
-   "byline": "Fully Furnished Spacious, Ground Floor Unit- All Bills Included!",
-   "description": "Welcome to your very own spacious 1 bedroom oasis, situated in a quiet street just minutes from the beautiful Brighton Beach Foreshore!\nThis near- new 1 bedroom unit boast impeccable finishes, a functional layout and presents unmissable value for the single working professional.\n\n*IMPORTANT*\n\n- SINGLE OCCUPANCY ONLY\nNo couples, families or overnight guests are permitted due to Brisbane City Council and Fire Safety Regulations.\n\n- Rent increasing to $435 per week in January\n\n\nMain Features Include:\n\n- Spacious One-Bedroom Layout: Enjoy a thoughtfully designed floor plan featuring a completely separate, enclosed bedroom and a dedicated living and dining area, offering greater privacy, comfort and functionality.\n\n- Private Kitchenette: Enjoy the convenience of your own well-appointed kitchenette for everyday meal preparation.\n\n- Fully Furnished: Move straight in and enjoy quality furniture and appliances without the additional expense of furnishing your new home.\n\n- All-Inclusive Living: Enjoy simplified living expenses and additional savings, with water, electricity and Wi-Fi all included in your weekly rent.\n\n- Secure Living: Experience the convenience of keyless entry with secure digital door locks.\n\n- Private Bathroom: Enjoy the privacy and convenience of your own modern, well-appointed bathroom.\n\n- Year-Round Comfort: Reverse-cycle air conditioning and ceiling fans provide comfortable living throughout every season.\n\n- Communal Convenience: Access additional shared kitchen and laundry facilities for your everyday needs.\n\n\nLocation Benefits\n\n- Convenient access to local bus services\n- Close to Brighton's beautiful waterfront, foreshore parks and scenic walking and cycling paths\n- Minutes from local shops, cafs and dining options\n- Short drive to Sandgate Village, supermarkets and specialty retailers\n- Easy access to Sandgate Train Station, with direct services to Brisbane CBD\n- Convenient access to Bracken Ridge shopping precincts\n- Short drive to Brisbane Entertainment Centre\n- Easy access to the Gateway Motorway, Deagon Deviation and Hornibrook Highway\n- Convenient connections to Brisbane Airport, Brisbane CBD and the Redcliffe Peninsula\n\n\nEnjoy the perfect balance of relaxed bayside living, modern comfort and everyday convenience, with everything you need within easy reach.\n\n\n**TO REGISTER FOR AN INSPECTION**\n\nClick on the BOOK AN INSPECTION button below.\n\nYou must register to inspect this property. By registering your details, youll be instantly informed of any updates, changes or cancellations affecting your scheduled inspection.",
-   "flags": {
-    "shops": [
-     "ay needs. Location Benefits - Convenient access to local bus services - Close to Brighton's beautiful waterfront, foresh",
-     "s and scenic walking and cycling paths - Minutes from local shops, cafs and dining options - Short drive to Sandgate Village,",
-     "cafs and dining options - Short drive to Sandgate Village, supermarkets and specialty retailers - Easy access to Sandgate Train St",
-     "ermarkets and specialty retailers - Easy access to Sandgate Train Station, with direct services to Brisbane CBD - Convenient",
-     "rvices to Brisbane CBD - Convenient access to Bracken Ridge shopping precincts - Short drive to Brisbane Entertainment Centr"
-    ]
-   },
-   "contactPerson": {
-    "name": "Leasing Team",
-    "phone": "+61493446309",
-    "phoneAlt": "+61493446309"
-   },
-   "company": {
-    "name": "Upside Ave",
-    "phone": null,
-    "email": null,
-    "address": "27 Stanley Road Camp Hill, QLD 4152",
-    "profileUrl": "https://www.rent.com.au/agents/14723/upside-ave"
-   },
-   "feedAgentName": null,
-   "feedCompany": null,
-   "feedEmail": null,
-   "emailsInText": []
-  },
-  {
-   "photos": [
     "https://cdn.rent.com.au/photos/images/269174203/8d56c8eaa42dd416a3ea02ca-10057515_21703260_13_1796109475-1796110291-original.jpg?1796110291",
     "https://cdn.rent.com.au/photos/images/269174197/e0520eebc9b5975cd8ce74b5-10057515_21703260_6_1796109548-1796110286-original.jpg?1796110286",
     "https://cdn.rent.com.au/photos/images/269174201/f8f73472b38557246478f6d8-10057515_21703260_5_1796109546-1796110290-original.jpg?1796110290"
@@ -1462,6 +1398,70 @@
     "email": null,
     "address": "Ground Floor 67 Lytton Road East Brisbane, QLD 4169",
     "profileUrl": "https://www.rent.com.au/agents/8823/qpsr-realty"
+   },
+   "feedAgentName": null,
+   "feedCompany": null,
+   "feedEmail": null,
+   "emailsInText": []
+  },
+  {
+   "photos": [
+    "https://cdn.rent.com.au/photos/images/256236918/c919f549b4c5324a8006c6fc-8411621c_2Dc2fb_2D3a4e_2D226e_2D8cef3704ede7-1744066261-original.jpg?1744066261",
+    "https://cdn.rent.com.au/photos/images/256236921/5b5fb8be1e4b5e43bc392943-13a4b8e4_2Dca2c_2D65bb_2D00ad_2Da223479b11c0-1744066271-original.jpg?1744066271",
+    "https://cdn.rent.com.au/photos/images/256236923/8bf4689650378b6ce9255447-950379bc_2D3ed1_2Df43f_2Db20a_2Dfae9a834bf6d-1744066272-original.jpg?1744066272"
+   ],
+   "id": "rent-6002902",
+   "source": "rent.com.au",
+   "url": "https://www.rent.com.au/property/3-43-pioneer-st-zillmere-qld-4034-6002902",
+   "area": "Northern suburbs",
+   "address": "3/43 Pioneer Street",
+   "suburb": "Zillmere",
+   "postcode": "4034",
+   "type": "Apartment",
+   "beds": 1,
+   "baths": 1,
+   "cars": 0,
+   "price": 410,
+   "bond": 1640,
+   "available": "18th January 2027",
+   "listedAt": "2026-12-22T14:17:49.000+08:00",
+   "petsListed": false,
+   "furnished": true,
+   "walkScore": 72,
+   "walkCategory": "very_walkable",
+   "transitScore": 42,
+   "transitCategory": "some_transit",
+   "topFeatures": [
+    "Great public transport",
+    "Near shops",
+    "Parks and recreation",
+    "Friendly neighbourhood"
+   ],
+   "inspections": [],
+   "lat": "-27.358023",
+   "lng": "153.040775",
+   "byline": "Fully furnished one-bedroom apartments with electricity, NBN, water included!",
+   "description": "SPACIOUS ONE BEDROOM APARTMENTS. Simply pack your bags and settle in.\n\nROOM 3: Including private courtyard\n\nMICRO APARTMENT: Private bedroom, bathroom, kitchenette, living room and outdoor space.\n\nSOLE OCCUPANCY: Sole Occupant Only. No Couples or children.\n\nALL SERVICES INCLUDED: Electricity, water and internet all included in your rent.\n\nFULLY FURNISHED: Bed, lounge, dining setting, outdoor setting, smart TV, window furnishings.\n\nPRIVATE KITCHENETTE: Fridge, microwave, plug in cooktop, cutlery, dining ware, etc.\n\nPREMIUM EXTRAS: Air conditioning, ceiling fans.\n\nCOMMON FACILITIES: Full kitchen with oven, cooktop, rangehood. Laundry with 2 washing machines.\n\nSAFE AND SECURE: Electronic keyless access.\n\nAMENITIES: Westfield Chermside 3km, Boondall Shopping Centre Sue's Korner 2.7km, Aspley Central Shopping Centre 3.4km\n\nTRANSPORT: Bus Stop 350m, Zillmere Train Station 800m.\n\n*** TO REGISTER FOR AN INSPECTION, CLICK ON THE BOOK AN INSPECTION BUTTON BELOW IMPORTANT! \n*** YOU MUST REGISTER TO INSPECT THIS PROPERTY\n*** AN INSPECTION CODE WILL BE SENT ONCE THE PROPERTY HAS BEEN VIEWED THIS WILL BE REQUIRED BEFORE YOU WILL BE ABLE TO SUBMIT YOUR APPLICATION\n\nBy registering your details using the method above, you will be INSTANTLY informed of any updates, changes, or cancellations for your property appointment. If no one registers for an inspection time, then that inspection MAY NOT PROCEED.\n\nDisclaimer: Whilst every care is taken in the preparation of the information contained in this marketing, YSH Property Management will not be held liable for any errors in typing or information. All interested parties should rely upon their own enquiries in order to determine whether or not this information is in fact accurate.",
+   "flags": {
+    "shops": [
+     "yless access. AMENITIES: Westfield Chermside 3km, Boondall Shopping Centre Sue's Korner 2.7km, Aspley Central Shopping Cent",
+     "Boondall Shopping Centre Sue's Korner 2.7km, Aspley Central Shopping Centre 3.4km TRANSPORT: Bus Stop 350m, Zillmere Train",
+     "e Sue's Korner 2.7km, Aspley Central Shopping Centre 3.4km TRANSPORT: Bus Stop 350m, Zillmere Train Station 800m. *** TO REGIST",
+     "ner 2.7km, Aspley Central Shopping Centre 3.4km TRANSPORT: Bus Stop 350m, Zillmere Train Station 800m. *** TO REGISTER FO",
+     "l Shopping Centre 3.4km TRANSPORT: Bus Stop 350m, Zillmere Train Station 800m. *** TO REGISTER FOR AN INSPECTION, CLICK ON"
+    ]
+   },
+   "contactPerson": {
+    "name": "Indeea Mallett",
+    "phone": "+61497019777",
+    "phoneAlt": "+611300368658"
+   },
+   "company": {
+    "name": "YSH Property",
+    "phone": null,
+    "email": null,
+    "address": "P.O. Box 677 Annerley, QLD 4103",
+    "profileUrl": "https://www.rent.com.au/agents/13234/ysh-property"
    },
    "feedAgentName": null,
    "feedCompany": null,
