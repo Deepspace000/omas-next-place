@@ -668,7 +668,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "goneAt": "2026-09-30T22:29:24+10:00"
  },
  "rent-6447565": {
@@ -1640,7 +1640,7 @@
   },
   "gone": false,
   "firstSeenAt": "2026-09-29T06:36:00+10:00",
-  "lastSeenAt": "2026-12-23T10:21:46+10:00"
+  "lastSeenAt": "2026-12-23T15:52:59+10:00"
  },
  "rent-6490939": {
   "raw": {
@@ -1852,7 +1852,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false,
   "goneAt": "2026-10-09T16:02:12+10:00"
  },
@@ -2411,7 +2411,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false,
   "goneAt": "2026-10-27T14:56:51+10:00"
  },
@@ -2464,7 +2464,7 @@
    },
    "contactPerson": {
     "name": "Rob  Claridge",
-    "phone": "0448 191 826",
+    "phone": "+61448191826",
     "phoneAlt": "+61448191826"
    },
    "company": {
@@ -2479,7 +2479,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-6511808": {
@@ -2812,7 +2812,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-6471985": {
@@ -4213,7 +4213,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-6238683": {
@@ -4283,7 +4283,7 @@
    "feedEmail": "rentals@rentmyproperty.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-3465732": {
@@ -4422,7 +4422,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-5590918": {
@@ -5093,7 +5093,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-4464501": {
@@ -5719,7 +5719,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-6549886": {
@@ -5860,7 +5860,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-6551602": {
@@ -5994,7 +5994,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-5962205": {
@@ -6708,7 +6708,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-5995076": {
@@ -6912,7 +6912,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-6562829": {
@@ -7055,7 +7055,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-6240034": {
@@ -7128,7 +7128,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-6563288": {
@@ -7328,7 +7328,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-6344245": {
@@ -7389,7 +7389,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-6570910": {
@@ -7594,7 +7594,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-5958474": {
@@ -7647,7 +7647,7 @@
    },
    "contactPerson": {
     "name": "For Rent",
-    "phone": "+61488839724",
+    "phone": "0488 839 724",
     "phoneAlt": "+61488839724"
    },
    "company": {
@@ -7662,7 +7662,7 @@
    "feedEmail": "rentals@forsalebyagent.com.au",
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-5575056": {
@@ -7728,7 +7728,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-6073671": {
@@ -7795,7 +7795,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-6575223": {
@@ -7861,7 +7861,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-6262764": {
@@ -7933,7 +7933,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-6081376": {
@@ -8005,7 +8005,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-6574423": {
@@ -8147,7 +8147,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  },
  "rent-6580195": {
@@ -8189,18 +8189,18 @@
    "lat": "-27.357472",
    "lng": "153.045726",
    "byline": "Brand-New Furnished 1-Bedroom Suites | Private Outdoor Areas Available | All Bills Included!",
-   "description": "Looking for somewhere you can truly call your own, without the expense of furnishing an entire property or the hassle of managing multiple household bills?\n\nWelcome to 22 and 22A Charlie Street, Zillmere  a brand-new boutique development offering beautifully appointed, fully furnished one-bedroom suites in a well-connected Brisbane northside location.\n\nDesigned with independent living in mind, these residences are ideal for working professionals, healthcare workers, airport staff, contractors and anyone seeking a comfortable, modern and low-maintenance home.\n\nEach suite features a separate bedroom, private bathroom, kitchenette and living area, with selected suites also offering their own patio or balcony  the perfect spot to enjoy your morning coffee or unwind after a busy day.\n\nImportant Information\n\n- Single occupancy only  strictly one resident per suite- no couples, families or pets permitted\n- Photos, floorplans and virtual tours depict a near-identical property and are provided for indicative purposes only. Minor variations in layouts, finishes, furnishings and outdoor areas may apply.\n\nAvailable Suites  22 Charlie St\n\nUnit 1  $440 per week | Ground floor with private patio\nUnit 2  $450 per week | Ground floor with private patio\nUnit 3  $440 per week | First floor with front-facing balcony\nUnit 4  $430 per week | First floor, no balcony\nUnit 5  $430 per week | First floor, no balcony\n\nAvailable Suites  22A Charlie St\n\nUnit 1  $440 per week | Ground floor with private patio\nUnit 2  $450 per week | Ground floor with private patio\nUnit 3  $450 per week | First floor with front-facing balcony\nUnit 4  $435 per week | First floor with rear-facing balcony\nUnit 5  $435 per week | First floor with rear-facing balcony\n\n\nOptional off-street parking available at an additional $10 per week  limited spaces available!\n\n\nA Space Designed Around You\n\n- Brand-new accommodation  be the first to call it home!\n- Fully furnished with contemporary furniture and appliances\n- Separate private bedroom and living area\n- Stylish private bathroom\n- Modern kitchenette with refrigerator and cooking essentials\n- Air conditioning and ceiling fans for year-round comfort\n- Smart TV\n- Built-in wardrobes\n- Secure keyless digital entry\n- Contemporary finishes throughout\n- Private patios or balconies to selected suites\n- Low-maintenance living\n\nAll the Essentials. One Simple Weekly Payment.\n\nYour weekly rent includes:\n- Electricity\n- Water\n- Wi-Fi\n- Common area cleaning\n- Fully furnished accommodation\n\nNo separate utility accounts to establish, no furniture to purchase and no juggling multiple household bills. Just convenient, comfortable living with predictable weekly expenses.\n\n\nAdditional Shared Facilities\n\n- Full-size communal kitchen with oven and additional cooking facilities\n- Shared laundry facilities\n- Professionally maintained communal spaces\n\n\n\nWhy You'll Love Living in Zillmere\n\n\n- Leave the car at home: Zillmere Train Station provides convenient rail connections towards Brisbane CBD and the northern suburbs, complemented by local bus services.\n\n- Ideal for healthcare professionals: Convenient access to The Prince Charles Hospital and St Vincent's Private Hospital Northside in Chermside.\n\n- Shopping, dining and entertainment: Westfield Chermside offers an extensive selection of retailers, restaurants, cafs and cinemas, while Taigum Square and local Zillmere shops cater to your everyday essentials.\n\n- Well connected for work: Convenient access to employment precincts across Geebung, Virginia, Northgate and Banyo, as well as Brisbane Airport.\n\n- Easy road connections: Access to major arterial roads and the Gateway Motorway makes travelling across Brisbane's northside convenient.\n\n- Enjoy your downtime: Explore nearby O'Callaghan Park, local sporting facilities, gyms and recreational spaces, or head towards the Sandgate and Shorncliffe waterfronts on your days off.\n\n\n\n\n\nReady to Find Your New Home?\n\nExplore the indicative 3D virtual tour to get a feel for the layout and style of accommodation on offer, then click the \"BOOK AN INSPECTION\" button to register for an upcoming viewing.\n\nRegistration is essential to ensure you receive notifications of any changes or cancellations to your scheduled inspection.\n\nWith just ten brand-new suites across two boutique residences, don't miss your opportunity to secure your own space in this exciting new development.",
+   "description": "Looking for somewhere you can truly call your own, without the expense of furnishing an entire property or the hassle of managing multiple household bills?\n\nWelcome to 22 and 22A Charlie Street, Zillmere  a brand-new boutique development offering beautifully appointed, fully furnished one-bedroom suites in a well-connected Brisbane northside location.\n\nDesigned with independent living in mind, these residences are ideal for working professionals, healthcare workers, airport staff, contractors and anyone seeking a comfortable, modern and low-maintenance home.\n\nEach suite features a separate bedroom, private bathroom, kitchenette and living area, with selected suites also offering their own patio or balcony  the perfect spot to enjoy your morning coffee or unwind after a busy day.\n\nImportant Information\n\n- Single occupancy only  strictly one resident per suite- no couples, families or pets permitted\n- Photos, floorplans and virtual tours depict a near-identical property and are provided for indicative purposes only. Minor variations in layouts, finishes, furnishings and outdoor areas may apply.\n\nAvailable Suites  22 Charlie St\n\nUnit 1  $440 per week | Ground floor with private patio\nUnit 2  $450 per week | Ground floor with private patio\nUnit 3  $450 per week | First floor with front-facing balcony\nUnit 4  $435 per week | First floor, no balcony\nUnit 5  $435 per week | First floor, no balcony\n\nAvailable Suites  22A Charlie St\n\nUnit 1  $440 per week | Ground floor with private patio\nUnit 2  $450 per week | Ground floor with private patio\nUnit 3  $450 per week | First floor with front-facing balcony\nUnit 4  $435 per week | First floor with rear-facing balcony\nUnit 5  $435 per week | First floor with rear-facing balcony\n\n\nOptional off-street parking available at an additional $10 per week  limited spaces available!\n\n\nA Space Designed Around You\n\n- Brand-new accommodation  be the first to call it home!\n- Fully furnished with contemporary furniture and appliances\n- Separate private bedroom and living area\n- Stylish private bathroom\n- Modern kitchenette with refrigerator and cooking essentials\n- Air conditioning and ceiling fans for year-round comfort\n- Smart TV\n- Built-in wardrobes\n- Secure keyless digital entry\n- Contemporary finishes throughout\n- Private patios or balconies to selected suites\n- Low-maintenance living\n\nAll the Essentials. One Simple Weekly Payment.\n\nYour weekly rent includes:\n- Electricity\n- Water\n- Wi-Fi\n- Common area cleaning\n- Fully furnished accommodation\n\nNo separate utility accounts to establish, no furniture to purchase and no juggling multiple household bills. Just convenient, comfortable living with predictable weekly expenses.\n\n\nAdditional Shared Facilities\n\n- Full-size communal kitchen with oven and additional cooking facilities\n- Shared laundry facilities\n- Professionally maintained communal spaces\n\n\n\nWhy You'll Love Living in Zillmere\n\n\n- Leave the car at home: Zillmere Train Station provides convenient rail connections towards Brisbane CBD and the northern suburbs, complemented by local bus services.\n\n- Ideal for healthcare professionals: Convenient access to The Prince Charles Hospital and St Vincent's Private Hospital Northside in Chermside.\n\n- Shopping, dining and entertainment: Westfield Chermside offers an extensive selection of retailers, restaurants, cafs and cinemas, while Taigum Square and local Zillmere shops cater to your everyday essentials.\n\n- Well connected for work: Convenient access to employment precincts across Geebung, Virginia, Northgate and Banyo, as well as Brisbane Airport.\n\n- Easy road connections: Access to major arterial roads and the Gateway Motorway makes travelling across Brisbane's northside convenient.\n\n- Enjoy your downtime: Explore nearby O'Callaghan Park, local sporting facilities, gyms and recreational spaces, or head towards the Sandgate and Shorncliffe waterfronts on your days off.\n\n\n\n\n\nReady to Find Your New Home?\n\nExplore the indicative 3D virtual tour to get a feel for the layout and style of accommodation on offer, then click the \"BOOK AN INSPECTION\" button to register for an upcoming viewing.\n\nRegistration is essential to ensure you receive notifications of any changes or cancellations to your scheduled inspection.\n\nWith just ten brand-new suites across two boutique residences, don't miss your opportunity to secure your own space in this exciting new development.",
    "flags": {
     "ground": [
      ". Available Suites 22 Charlie St Unit 1 $440 per week | Ground floor with private patio Unit 2 $450 per week | Ground floor wit",
-     "k | Ground floor with private patio Unit 2 $450 per week | Ground floor with private patio Unit 3 $440 per week | First floor with",
+     "k | Ground floor with private patio Unit 2 $450 per week | Ground floor with private patio Unit 3 $450 per week | First floor with",
      "Available Suites 22A Charlie St Unit 1 $440 per week | Ground floor with private patio Unit 2 $450 per week | Ground floor wit",
      "k | Ground floor with private patio Unit 2 $450 per week | Ground floor with private patio Unit 3 $450 per week | First floor with"
     ],
     "stairs": [
-     "k | Ground floor with private patio Unit 3 $440 per week | First floor with front-facing balcony Unit 4 $430 per week | First flo",
-     "rst floor with front-facing balcony Unit 4 $430 per week | First floor, no balcony Unit 5 $430 per week | First floor, no balcony",
-     "per week | First floor, no balcony Unit 5 $430 per week | First floor, no balcony Available Suites 22A Charlie St Unit 1 $440",
+     "k | Ground floor with private patio Unit 3 $450 per week | First floor with front-facing balcony Unit 4 $435 per week | First flo",
+     "rst floor with front-facing balcony Unit 4 $435 per week | First floor, no balcony Unit 5 $435 per week | First floor, no balcony",
+     "per week | First floor, no balcony Unit 5 $435 per week | First floor, no balcony Available Suites 22A Charlie St Unit 1 $440",
      "k | Ground floor with private patio Unit 3 $450 per week | First floor with front-facing balcony Unit 4 $435 per week | First flo",
      "rst floor with front-facing balcony Unit 4 $435 per week | First floor with rear-facing balcony Unit 5 $435 per week | First floo",
      "irst floor with rear-facing balcony Unit 5 $435 per week | First floor with rear-facing balcony Optional off-street parking avai"
@@ -8231,7 +8231,7 @@
    "feedEmail": null,
    "emailsInText": []
   },
-  "lastSeenAt": "2026-12-23T10:21:46+10:00",
+  "lastSeenAt": "2026-12-23T15:52:59+10:00",
   "gone": false
  }
 }
