@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-23T15:52:59+10:00",
+ "generatedAt": "2026-12-23T23:38:16+10:00",
  "lastSearch": {
-  "at": "2026-12-23T15:52:59+10:00",
+  "at": "2026-12-23T23:38:16+10:00",
   "found": 28,
   "new": [],
   "gone": [],
@@ -9,6 +9,14 @@
   "trigger": "schedule"
  },
  "runs": [
+  {
+   "at": "2026-12-23T23:38:16+10:00",
+   "found": 28,
+   "new": [],
+   "gone": [],
+   "problems": [],
+   "trigger": "schedule"
+  },
   {
    "at": "2026-12-23T15:52:59+10:00",
    "found": 28,
@@ -97,14 +105,6 @@
    "gone": [],
    "problems": [],
    "trigger": "schedule"
-  },
-  {
-   "at": "2026-12-20T14:50:47+10:00",
-   "found": 32,
-   "new": [],
-   "gone": [],
-   "problems": [],
-   "trigger": "schedule"
   }
  ],
  "requests": {
@@ -133,7 +133,7 @@
     "https://cdn.rent.com.au/photos/images/261947237/c51c31430ad14b3be1a32f7a-114713823__1728458400-191676-GetFile1-1767750429-original.jfif?1767750429"
    ],
    "firstSeenAt": "2026-09-29T11:23:10+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "goneAt": "2026-10-09T16:02:12+10:00",
    "reviewed": false,
@@ -529,7 +529,7 @@
     "https://cdn.rent.com.au/photos/images/258349742/b76677d385a8fb1194f2d960-b32c018d-f77b-403f-a1e5-01a6b088acc9-1793774521-original.jpg?1793774521"
    ],
    "firstSeenAt": "2026-11-05T00:27:56+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": true,
    "verdict": "no",
@@ -695,7 +695,7 @@
     "https://cdn.rent.com.au/photos/images/266603559/95a467e7a3ffb9e20c97feb4-183255988__1768864613-24668-image3-1781842005-original.jpeg?1781842005"
    ],
    "firstSeenAt": "2026-11-30T11:55:18+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": true,
    "verdict": "maybe",
@@ -752,7 +752,7 @@
     "https://cdn.rent.com.au/photos/images/268722941/2baf165c846085fbf571c08b-cceaccdabe0d8c36f8af319c03268735f580b48ebebf9e643a276a22cd5533d5-1793850437-original.jpg?1793850437"
    ],
    "firstSeenAt": "2026-12-12T00:57:28+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": false,
    "verdict": "maybe",
@@ -877,7 +877,7 @@
     "https://cdn.rent.com.au/photos/images/269246199/24a4cde5c219d69c52a1a454-301a7d2d_2Dfc54_2D895b_2Dc5ee_2D73055b0eccfa-1796375337-original.jpg?1796375337"
    ],
    "firstSeenAt": "2026-12-04T20:37:52+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": false,
    "verdict": "no",
@@ -966,7 +966,7 @@
     "https://cdn.rent.com.au/photos/images/269390095/736f75b6c547ff1d7d48ec2c-b5200180-0806-48dc-a19b-a47219ff6df9-1797291635-original.png?1797291635"
    ],
    "firstSeenAt": "2026-12-16T05:29:42+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": false,
    "verdict": "no",
@@ -1072,7 +1072,7 @@
     "https://cdn.rent.com.au/photos/images/265705426/d04310fb1908020fadaba98f-uploads_2F1778719801576-pv949w5ej1r-355946f35464ae7b93de8a80d9f806c1_2Fkitchen-1778720150-original.jpg?1778720150"
    ],
    "firstSeenAt": "2026-12-09T14:42:29+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": false,
    "verdict": "maybe",
@@ -1228,7 +1228,7 @@
     "https://cdn.rent.com.au/photos/images/268303998/c26a6df1bf8f2b6bb391bd14-4de2097d_2D554b_2Dfe2c_2D1401_2D0de87f1cbd98-1793151636-original.jpg?1793151636"
    ],
    "firstSeenAt": "2026-10-12T15:50:11+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": true,
    "verdict": "no",
@@ -1368,7 +1368,7 @@
     "https://cdn.rent.com.au/photos/images/269405368/68ce2bb58854d27822ac3ce2-agent1583_rental_extra_5371235-1797341272-original.jpg?1797341272"
    ],
    "firstSeenAt": "2026-12-16T05:29:42+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": false,
    "verdict": "maybe",
@@ -1588,7 +1588,7 @@
     "https://cdn.rent.com.au/photos/images/268986866/eab3c170194e05294e1bbf53-uploads_2F1768362642134-xhhmftkfd4e-80333f8aa27803afa7b658bb3811d654_2F2-1795143416-original.jpg?1795143416"
    ],
    "firstSeenAt": "2026-11-20T17:04:01+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": true,
    "verdict": "maybe",
@@ -1644,7 +1644,7 @@
     "https://cdn.rent.com.au/photos/images/266259048/caad318f16d65f6ad1dd0076-1500-1780453442-original.jpeg?1780453442"
    ],
    "firstSeenAt": "2026-09-29T06:36:00+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "goneAt": "2026-09-30T22:29:24+10:00",
    "reviewed": true,
@@ -1923,7 +1923,7 @@
     "https://cdn.rent.com.au/photos/images/262191397/e604052b314664b67c3a685f-f87fa606_2Dcddd_2Dc707_2D485d_2D01dcae161a60-1768183838-original.jpg?1768183838"
    ],
    "firstSeenAt": "2026-12-16T05:29:42+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": false,
    "verdict": "no",
@@ -2070,7 +2070,7 @@
     "https://cdn.rent.com.au/photos/images/261285220/d19741fe82899347b4271c7c-f3bb1081_2D4165_2Da659_2D150d_2Da81c2839a4c0-1765329447-original.jpg?1765329447"
    ],
    "firstSeenAt": "2026-12-04T06:32:43+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": false,
    "verdict": "no",
@@ -2118,7 +2118,7 @@
     "https://cdn.rent.com.au/photos/images/257686084/6933e621a079ff2dbd7266f9-2ff30959_2D3e67_2D157e_2D310f_2Da60dba3ffad7-1751001560-original.jpg?1751001560"
    ],
    "firstSeenAt": "2026-12-17T15:43:15+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": false,
    "verdict": "no",
@@ -2325,7 +2325,7 @@
     "https://cdn.rent.com.au/photos/images/269174201/f8f73472b38557246478f6d8-10057515_21703260_5_1796109546-1796110290-original.jpg?1796110290"
    ],
    "firstSeenAt": "2026-12-01T19:22:48+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": false,
    "verdict": "no",
@@ -2793,7 +2793,7 @@
     "https://cdn.rent.com.au/photos/images/267281966/551da1d9168465d7639597ff-fe26fbc0-71ee-45e1-8879-cc707e3f62da-1785976796-original.jpg?1785976796"
    ],
    "firstSeenAt": "2026-12-14T18:59:31+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": false,
    "verdict": "no",
@@ -2841,7 +2841,7 @@
     "https://cdn.rent.com.au/photos/images/268865003/e0fe1d13b5b740ed36a824f4-7-cox-road-windsor-q_04bf-1f76-409d-5eae-8d34-186d-4367-4f93_20261105083151-1794538188-original.jpg?1794538188"
    ],
    "firstSeenAt": "2026-11-13T16:32:30+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": true,
    "verdict": "no",
@@ -3179,7 +3179,7 @@
     "https://cdn.rent.com.au/photos/images/261243774/bbf1e4ab680caf3671a22060-178952903__1765244943-63656-DSC8160-2NOV-1765245978-original.jpg?1765245978"
    ],
    "firstSeenAt": "2026-11-04T16:07:30+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": true,
    "verdict": "maybe",
@@ -3598,7 +3598,7 @@
     "https://cdn.rent.com.au/photos/images/269452254/bf662f386ddcf07a231786ff-2-1797569511-original.jpg?1797569511"
    ],
    "firstSeenAt": "2026-11-03T16:40:03+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": true,
    "verdict": "no",
@@ -3714,7 +3714,7 @@
     "https://cdn.rent.com.au/photos/images/269000900/b1c1ae96d9c251af38f96b08-9a688b110af9db3ff106e62cb39a110eed38975e07dda6637eaaa950e60db3fd-1795249872-original.jpg?1795249872"
    ],
    "firstSeenAt": "2026-10-14T20:07:50+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": true,
    "verdict": "no",
@@ -4315,7 +4315,7 @@
     "https://cdn.rent.com.au/photos/images/259163370/6c2eaaf7a0e99f6f75421eb5-681918ec01fadaae2a7aaf84f7ba06b7-1758077301-original.?1758077301"
    ],
    "firstSeenAt": "2026-12-13T18:29:57+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": false,
    "verdict": "maybe",
@@ -4438,7 +4438,7 @@
     "https://cdn.rent.com.au/photos/images/269238482/5100b1aaf4d773d7c03722a7-10057515_21683745_10_1796357180-1796358169-original.jpg?1796358169"
    ],
    "firstSeenAt": "2026-10-09T23:10:16+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "goneAt": "2026-10-27T14:56:51+10:00",
    "reviewed": false,
@@ -4801,7 +4801,7 @@
     "https://cdn.rent.com.au/photos/images/256236923/8bf4689650378b6ce9255447-950379bc_2D3ed1_2Df43f_2Db20a_2Dfae9a834bf6d-1744066272-original.jpg?1744066272"
    ],
    "firstSeenAt": "2026-12-22T16:37:52+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": false,
    "verdict": "maybe",
@@ -4948,7 +4948,7 @@
     "https://cdn.rent.com.au/photos/images/259549305/937848b2698a06e5a2f507d8-agent923_rental_extra_4640337-1760056649-original.jpg?1760056649"
    ],
    "firstSeenAt": "2026-09-29T06:36:00+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": true,
    "verdict": "no",
@@ -5169,7 +5169,7 @@
     "https://cdn.rent.com.au/photos/images/259066459/ff3cd2ef4c31530c89186972-585f7c15_2Dfdb4_2D0c69_2D2522_2Db5e2b0be11f2-1757562387-original.jpg?1757562387"
    ],
    "firstSeenAt": "2026-11-23T10:46:13+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": true,
    "verdict": "no",
@@ -5217,7 +5217,7 @@
     "https://cdn.rent.com.au/photos/images/248012936/f1a7faf329e1516b285e18cc-89828b3f_2Db609_2D554e_2D96a2_2D2c9b710a92d0-1707181979-original.jpg?1707181979"
    ],
    "firstSeenAt": "2026-12-03T02:03:02+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": false,
    "verdict": "no",
@@ -5848,7 +5848,7 @@
     "https://cdn.rent.com.au/photos/images/269021422/5fc5b0be86ac69f4d4db6531-10057515_21701553_25_1795411196-1795412289-original.jpg?1795412289"
    ],
    "firstSeenAt": "2026-11-23T17:26:35+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": true,
    "verdict": "no",
@@ -6027,7 +6027,7 @@
     "https://cdn.rent.com.au/photos/images/269489649/bb18de095462715130cf726d-b5280191-fb39-409a-88ff-84bf3ec75e0b-1797924987-original.jpg?1797924987"
    ],
    "firstSeenAt": "2026-12-23T00:57:56+10:00",
-   "lastSeenAt": "2026-12-23T15:52:59+10:00",
+   "lastSeenAt": "2026-12-23T23:38:16+10:00",
    "gone": false,
    "reviewed": false,
    "verdict": "no",
