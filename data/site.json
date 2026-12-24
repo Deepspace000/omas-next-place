@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T23:43:42+10:00",
+ "generatedAt": "2026-12-25T09:40:34+10:00",
  "lastSearch": {
   "at": "2026-12-24T23:43:42+10:00",
   "found": 28,
@@ -105,7 +105,7 @@
   "searchButtonAt": "2026-10-19T14:02:59+10:00"
  },
  "claude": {
-  "lastReviewAt": "2026-12-01T07:02:11+10:00",
+  "lastReviewAt": "2026-12-25T09:40:08+10:00",
   "emailRetryAt": "2026-11-22T10:10:30+10:00"
  },
  "listings": [
@@ -130,18 +130,9 @@
    "lastSeenAt": "2026-12-24T23:43:42+10:00",
    "gone": false,
    "goneAt": "2026-10-09T16:02:12+10:00",
-   "reviewed": false,
-   "verdict": "maybe",
-   "summary": "Claude hasn't read this ad yet. The ad's headline: \"Secure Storage Shed - Flexible Access & Affordable Price\"",
-   "kind": "1-bedroom unit",
-   "cat": {
-    "state": "ask",
-    "note": "The ad doesn't say. Ask about her cat."
-   },
-   "stairs": {
-    "state": "ask",
-    "note": "The ad doesn't say. Ask."
-   },
+   "reviewed": true,
+   "verdict": "no",
+   "reason": "A storage shed, not a place to live.",
    "shops": {
     "state": "far",
     "note": "Not walkable: most errands need a car or bus."
@@ -748,18 +739,9 @@
    "firstSeenAt": "2026-12-12T00:57:28+10:00",
    "lastSeenAt": "2026-12-24T23:43:42+10:00",
    "gone": false,
-   "reviewed": false,
-   "verdict": "maybe",
-   "summary": "Claude hasn't read this ad yet. The ad's headline: \"Coastal Living - Brand New Studio/1 bed Apartment in Margate (All Bills Included)\"",
-   "kind": "1-bedroom place",
-   "cat": {
-    "state": "ask",
-    "note": "The ad doesn't say. Ask about her cat."
-   },
-   "stairs": {
-    "state": "ask",
-    "note": "The ad doesn't say. Ask."
-   },
+   "reviewed": true,
+   "verdict": "no",
+   "reason": "A room in rooming house accommodation with a shared kitchen and laundry.",
    "shops": {
     "state": "close",
     "note": "Walkable."
@@ -873,9 +855,9 @@
    "firstSeenAt": "2026-12-04T20:37:52+10:00",
    "lastSeenAt": "2026-12-24T23:43:42+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "no",
-   "reason": "A room in a shared house (not checked by Claude yet)",
+   "reason": "A room in a shared house.",
    "shops": {
     "state": "close",
     "note": "Walkable."
@@ -962,9 +944,9 @@
    "firstSeenAt": "2026-12-16T05:29:42+10:00",
    "lastSeenAt": "2026-12-24T23:43:42+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "no",
-   "reason": "A room in a shared house (not checked by Claude yet)",
+   "reason": "A room in a shared townhouse. The ad says not suitable for pets.",
    "shops": {
     "state": "close",
     "note": "Walkable."
@@ -1068,9 +1050,9 @@
    "firstSeenAt": "2026-12-09T14:42:29+10:00",
    "lastSeenAt": "2026-12-24T23:43:42+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "maybe",
-   "summary": "Claude hasn't read this ad yet. The ad's headline: \"1 Bedroom Unit in Kallangur\"",
+   "summary": "1-bedroom unit in a quiet complex on Anzac Avenue, with one car space and security screens. There is no laundry in the unit; the ad says a laundromat is within walking distance. Available 13 January.",
    "kind": "1-bedroom unit",
    "cat": {
     "state": "ask",
@@ -1078,28 +1060,36 @@
    },
    "stairs": {
     "state": "ask",
-    "note": "The ad doesn't say. Ask."
+    "note": "The ad doesn't say which floor. Ask."
    },
    "shops": {
     "state": "close",
-    "note": "Walkable."
+    "note": "Walkable. On Anzac Avenue."
    },
    "agency": "Pike Property",
    "contacts": [
     {
+     "name": "Eliza McInerney",
+     "role": "Rentals reception, Pike Property",
+     "email": "eliza@pikeproperty.com.au",
+     "phone": "(07) 5495 5466",
+     "source": "https://pikeproperty.com.au/staff/",
+     "team": false
+    },
+    {
      "name": "Pike Property Rental Team",
      "role": "Agent on the ad",
-     "email": null,
+     "email": "",
      "phone": "(07) 5495 5466",
-     "source": "rent.com.au ad",
+     "source": "https://www.rent.com.au/property/8-1456-anzac-ave-kallangur-qld-4503-6344245",
      "team": true
     },
     {
-     "name": "Pike Property",
-     "role": "Agency rentals email (found earlier)",
+     "name": "Pike Property office",
+     "role": "General office email",
      "email": "sales@pikeproperty.com.au",
-     "phone": "(07) 5495 5466",
-     "source": "https://pikeproperty.com.au/staff/",
+     "phone": "(07) 5495 7777",
+     "source": "https://pikeproperty.com.au/",
      "team": true
     }
    ],
@@ -1364,18 +1354,9 @@
    "firstSeenAt": "2026-12-16T05:29:42+10:00",
    "lastSeenAt": "2026-12-24T23:43:42+10:00",
    "gone": false,
-   "reviewed": false,
-   "verdict": "maybe",
-   "summary": "Claude hasn't read this ad yet. The ad's headline: \"Fully Furnished Room - Share Accommodation $220, only single room\"",
-   "kind": "1-bedroom place",
-   "cat": {
-    "state": "ask",
-    "note": "The ad doesn't say. Ask about her cat."
-   },
-   "stairs": {
-    "state": "ask",
-    "note": "The ad doesn't say. Ask."
-   },
+   "reviewed": true,
+   "verdict": "no",
+   "reason": "A room in a shared house.",
    "shops": {
     "state": "far",
     "note": "Not walkable: most errands need a car or bus."
@@ -1919,9 +1900,9 @@
    "firstSeenAt": "2026-12-16T05:29:42+10:00",
    "lastSeenAt": "2026-12-24T23:43:42+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "no",
-   "reason": "The ad says no pets (not checked by Claude yet)",
+   "reason": "Single occupancy micro apartment. The ad says no pets.",
    "shops": {
     "state": "far",
     "note": "Not walkable: most errands need a car or bus."
@@ -2066,9 +2047,9 @@
    "firstSeenAt": "2026-12-04T06:32:43+10:00",
    "lastSeenAt": "2026-12-24T23:43:42+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "no",
-   "reason": "The ad says no pets (not checked by Claude yet)",
+   "reason": "Single occupancy micro apartment. The ad says no pets.",
    "shops": {
     "state": "close",
     "note": "Walkable."
@@ -2114,9 +2095,9 @@
    "firstSeenAt": "2026-12-17T15:43:15+10:00",
    "lastSeenAt": "2026-12-24T23:43:42+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "no",
-   "reason": "The ad says no pets (not checked by Claude yet)",
+   "reason": "Single occupancy micro apartment. The ad says no pets.",
    "shops": {
     "state": "far",
     "note": "Not walkable: most errands need a car or bus."
@@ -2321,9 +2302,9 @@
    "firstSeenAt": "2026-12-01T19:22:48+10:00",
    "lastSeenAt": "2026-12-24T23:43:42+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "no",
-   "reason": "The ad says no pets (not checked by Claude yet)",
+   "reason": "Single occupancy studio. The ad says the property is not suitable for pets.",
    "shops": {
     "state": "far",
     "note": "Not walkable: most errands need a car or bus."
@@ -2789,9 +2770,9 @@
    "firstSeenAt": "2026-12-14T18:59:31+10:00",
    "lastSeenAt": "2026-12-24T23:43:42+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "no",
-   "reason": "A room in a shared house (not checked by Claude yet)",
+   "reason": "A room in a shared house.",
    "shops": {
     "state": "far",
     "note": "Not walkable: most errands need a car or bus."
@@ -4311,42 +4292,44 @@
    "firstSeenAt": "2026-12-13T18:29:57+10:00",
    "lastSeenAt": "2026-12-24T23:43:42+10:00",
    "gone": false,
-   "reviewed": false,
-   "verdict": "maybe",
-   "summary": "Claude hasn't read this ad yet. The ad's headline: \"Furnished Studio Unit for single (All bills incl)\"",
+   "reviewed": true,
+   "verdict": "longshot",
+   "summary": "Furnished studio for one person, with all bills included. No car space.",
    "kind": "studio",
    "cat": {
     "state": "ask",
-    "note": "The ad doesn't say. Ask about her cat."
+    "note": "Probably not: another ad in the same building says no pets. Ask."
    },
    "stairs": {
-    "state": "ask",
-    "note": "The ad doesn't say. Ask."
+    "state": "lift",
+    "note": "This ad doesn't say, but another ad in the same building lists lifts."
    },
    "shops": {
     "state": "close",
-    "note": "Walkable."
+    "note": "Walkable. The ad says shops, cafes, Windsor train station and buses are within walking distance."
    },
+   "smsCode": "96808",
    "agency": "Property Listings",
    "contacts": [
     {
-     "name": "For Rent",
-     "role": "Agent on the ad",
-     "email": null,
+     "name": "Private advertiser (phone-code line)",
+     "role": "Reached by phone or text with phone code 96808",
+     "email": "",
      "phone": "0488 839 724",
-     "source": "rent.com.au ad",
-     "team": true
-    },
-    {
-     "name": "Property Listings (For Sale By Agent), the listing service used by the private landlord of 1/25 Prince Edward Parade",
-     "role": "Agency rentals email (found earlier)",
-     "email": null,
-     "phone": "1300 831 940",
-     "source": "https://www.rent.com.au/property/1-25-prince-edward-pde-redcliffe-qld-4020-6499010 (the address is only inside the page's 1Form 'apply' link, not shown as contact text; forsalebyagent.com.au itself publishes no email)",
-     "team": true
+     "source": "https://www.homely.com.au/homes/217-lutwyche-road-windsor-qld-4030/11895993",
+     "team": false
     }
    ],
-   "otherAds": []
+   "otherAds": [
+    {
+     "site": "homely.com.au",
+     "url": "https://www.homely.com.au/homes/217-lutwyche-road-windsor-qld-4030/11895993"
+    },
+    {
+     "site": "homely.com.au (another studio in the building, $385, no pets)",
+     "url": "https://www.homely.com.au/homes/217-lutwyche-road-windsor-qld-4030/13660480"
+    }
+   ]
   },
   {
    "id": "rent-5981014",
@@ -4435,9 +4418,9 @@
    "lastSeenAt": "2026-12-24T23:43:42+10:00",
    "gone": false,
    "goneAt": "2026-10-27T14:56:51+10:00",
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "no",
-   "reason": "The ad says no pets (not checked by Claude yet)",
+   "reason": "Single occupancy studio. The ad says the building is not suitable for pets.",
    "shops": {
     "state": "close",
     "note": "Walkable."
@@ -4797,42 +4780,55 @@
    "firstSeenAt": "2026-12-22T16:37:52+10:00",
    "lastSeenAt": "2026-12-24T23:43:42+10:00",
    "gone": false,
-   "reviewed": false,
-   "verdict": "maybe",
-   "summary": "Claude hasn't read this ad yet. The ad's headline: \"Fully furnished one-bedroom apartments with electricity, NBN, water included!\"",
+   "reviewed": true,
+   "verdict": "longshot",
+   "summary": "Furnished micro apartment with its own bathroom, kitchenette and courtyard. Shared laundry. Power, water and internet included. One person only. Available 18 January.",
    "kind": "1-bedroom apartment",
    "cat": {
     "state": "ask",
-    "note": "The ad doesn't say. Ask about her cat."
+    "note": "Probably not: this ad doesn't say, but another ad in the same building says no pets. Ask."
    },
    "stairs": {
     "state": "ask",
-    "note": "The ad doesn't say. Ask."
+    "note": "It has a courtyard, so probably ground level. Ask."
    },
    "shops": {
     "state": "close",
-    "note": "Walkable."
+    "note": "Walkable. Bus stop 350 m, Zillmere train 800 m."
    },
    "agency": "YSH Property",
    "contacts": [
     {
-     "name": "Indeea Mallett",
-     "role": "Agent on the ad",
-     "email": null,
+     "name": "YSH Property leasing team",
+     "role": "Leasing",
+     "email": "leasing@ysh.com.au",
      "phone": "0497 019 777",
-     "source": "rent.com.au ad",
+     "source": "https://ysh.com.au/team/",
+     "team": true
+    },
+    {
+     "name": "Indeea Mallett",
+     "role": "Agent named on the ad",
+     "email": "",
+     "phone": "0497 019 777",
+     "source": "https://www.rent.com.au/property/3-43-pioneer-st-zillmere-qld-4034-6002902",
      "team": false
     },
     {
-     "name": "YSH Property",
-     "role": "Agency rentals email (found earlier)",
+     "name": "YSH Property rentals",
+     "role": "Agency rentals email",
      "email": "rentals@ysh.com.au",
      "phone": "1300 368 658",
      "source": "https://ysh.com.au/contact/",
      "team": true
     }
    ],
-   "otherAds": []
+   "otherAds": [
+    {
+     "site": "onthehouse.com.au (2/43, same building)",
+     "url": "https://www.onthehouse.com.au/property-for-rent/qld/zillmere-4034/2-43-pioneer-st-zillmere-qld-4034-18707745"
+    }
+   ]
   },
   {
    "id": "rent-5995076",
@@ -5213,9 +5209,9 @@
    "firstSeenAt": "2026-12-03T02:03:02+10:00",
    "lastSeenAt": "2026-12-24T23:43:42+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "no",
-   "reason": "The ad says no pets (not checked by Claude yet)",
+   "reason": "Single occupancy micro apartment. The ad says no pets.",
    "shops": {
     "state": "close",
     "note": "Walkable."
@@ -6023,9 +6019,9 @@
    "firstSeenAt": "2026-12-23T00:57:56+10:00",
    "lastSeenAt": "2026-12-24T23:43:42+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "no",
-   "reason": "The ad says no pets (not checked by Claude yet)",
+   "reason": "Single occupancy suites. The ad says no pets.",
    "shops": {
     "state": "close",
     "note": "Walkable."
