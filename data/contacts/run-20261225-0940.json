@@ -1,0 +1,95 @@
+{
+  "agencies": [],
+  "listings": [
+    {
+      "id": "rent-6344245",
+      "contacts": [
+        {
+          "name": "Eliza McInerney",
+          "role": "Rentals reception, Pike Property",
+          "email": "eliza@pikeproperty.com.au",
+          "phone": "(07) 5495 5466",
+          "source": "https://pikeproperty.com.au/staff/"
+        },
+        {
+          "name": "Pike Property Rental Team",
+          "role": "Agent on the ad",
+          "email": "",
+          "phone": "(07) 5495 5466",
+          "source": "https://www.rent.com.au/property/8-1456-anzac-ave-kallangur-qld-4503-6344245"
+        },
+        {
+          "name": "Pike Property office",
+          "role": "General office email",
+          "email": "sales@pikeproperty.com.au",
+          "phone": "(07) 5495 7777",
+          "source": "https://pikeproperty.com.au/"
+        }
+      ],
+      "enquiryForm": "",
+      "otherAds": [],
+      "extraDetails": "",
+      "notes": "Emails are from the November find for 1/1456 Anzac Avenue. The agency's website did not load on 25 December, so they were not checked again. The ad also gives 1300 933 733."
+    },
+    {
+      "id": "rent-6002902",
+      "contacts": [
+        {
+          "name": "YSH Property leasing team",
+          "role": "Leasing",
+          "email": "leasing@ysh.com.au",
+          "phone": "0497 019 777",
+          "source": "https://ysh.com.au/team/"
+        },
+        {
+          "name": "Indeea Mallett",
+          "role": "Agent named on the ad",
+          "email": "",
+          "phone": "0497 019 777",
+          "source": "https://www.rent.com.au/property/3-43-pioneer-st-zillmere-qld-4034-6002902"
+        },
+        {
+          "name": "YSH Property rentals",
+          "role": "Agency rentals email",
+          "email": "rentals@ysh.com.au",
+          "phone": "1300 368 658",
+          "source": "https://ysh.com.au/contact/"
+        }
+      ],
+      "enquiryForm": "",
+      "otherAds": [
+        {
+          "site": "onthehouse.com.au (2/43, same building)",
+          "url": "https://www.onthehouse.com.au/property-for-rent/qld/zillmere-4034/2-43-pioneer-st-zillmere-qld-4034-18707745"
+        }
+      ],
+      "extraDetails": "",
+      "notes": "An ad for 2/43 Pioneer Street, in the same building, says pets are not permitted."
+    },
+    {
+      "id": "rent-5958474",
+      "contacts": [
+        {
+          "name": "Private advertiser (phone-code line)",
+          "role": "Reached by phone or text with phone code 96808",
+          "email": "",
+          "phone": "0488 839 724",
+          "source": "https://www.homely.com.au/homes/217-lutwyche-road-windsor-qld-4030/11895993"
+        }
+      ],
+      "enquiryForm": "",
+      "otherAds": [
+        {
+          "site": "homely.com.au",
+          "url": "https://www.homely.com.au/homes/217-lutwyche-road-windsor-qld-4030/11895993"
+        },
+        {
+          "site": "homely.com.au (another studio in the building, $385, no pets)",
+          "url": "https://www.homely.com.au/homes/217-lutwyche-road-windsor-qld-4030/13660480"
+        }
+      ],
+      "extraDetails": "",
+      "notes": "No email is published for the advertiser. A different agent (Jeremy Szymanski, TheOnsiteManager, 0418 856 487) advertises another furnished studio in this building for $385. That ad says no pets and lists lifts."
+    }
+  ]
+}

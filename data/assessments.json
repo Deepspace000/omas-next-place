@@ -594,5 +594,109 @@
    "state": "close",
    "note": "Walkable. Chermside Shopping Centre, the library and the bus hub are a few minutes' walk."
   }
+ },
+ "rent-6258001": {
+  "verdict": "no",
+  "reason": "A storage shed, not a place to live."
+ },
+ "rent-6534624": {
+  "verdict": "no",
+  "reason": "A room in rooming house accommodation with a shared kitchen and laundry."
+ },
+ "rent-6565948": {
+  "verdict": "no",
+  "reason": "A room in a shared house."
+ },
+ "rent-6073671": {
+  "verdict": "no",
+  "reason": "A room in a shared townhouse. The ad says not suitable for pets."
+ },
+ "rent-6575223": {
+  "verdict": "no",
+  "reason": "A room in a shared house."
+ },
+ "rent-6262764": {
+  "verdict": "no",
+  "reason": "Single occupancy micro apartment. The ad says no pets."
+ },
+ "rent-6240034": {
+  "verdict": "no",
+  "reason": "Single occupancy micro apartment. The ad says no pets."
+ },
+ "rent-6081376": {
+  "verdict": "no",
+  "reason": "Single occupancy micro apartment. The ad says no pets."
+ },
+ "rent-5567296": {
+  "verdict": "no",
+  "reason": "Single occupancy micro apartment. The ad says no pets."
+ },
+ "rent-6561538": {
+  "verdict": "no",
+  "reason": "Single occupancy studio. The ad says the property is not suitable for pets."
+ },
+ "rent-5575056": {
+  "verdict": "no",
+  "reason": "A room in a shared house."
+ },
+ "rent-6510953": {
+  "verdict": "no",
+  "reason": "Single occupancy studio. The ad says the building is not suitable for pets."
+ },
+ "rent-6580195": {
+  "verdict": "no",
+  "reason": "Single occupancy suites. The ad says no pets."
+ },
+ "rent-6344245": {
+  "verdict": "maybe",
+  "kind": "1-bedroom unit",
+  "summary": "1-bedroom unit in a quiet complex on Anzac Avenue, with one car space and security screens. There is no laundry in the unit; the ad says a laundromat is within walking distance. Available 13 January.",
+  "cat": {
+   "state": "ask",
+   "note": "The ad doesn't say. Ask about her cat."
+  },
+  "stairs": {
+   "state": "ask",
+   "note": "The ad doesn't say which floor. Ask."
+  },
+  "shops": {
+   "state": "close",
+   "note": "Walkable. On Anzac Avenue."
+  }
+ },
+ "rent-6002902": {
+  "verdict": "longshot",
+  "kind": "1-bedroom apartment",
+  "summary": "Furnished micro apartment with its own bathroom, kitchenette and courtyard. Shared laundry. Power, water and internet included. One person only. Available 18 January.",
+  "cat": {
+   "state": "ask",
+   "note": "Probably not: this ad doesn't say, but another ad in the same building says no pets. Ask."
+  },
+  "stairs": {
+   "state": "ask",
+   "note": "It has a courtyard, so probably ground level. Ask."
+  },
+  "shops": {
+   "state": "close",
+   "note": "Walkable. Bus stop 350 m, Zillmere train 800 m."
+  }
+ },
+ "rent-5958474": {
+  "verdict": "longshot",
+  "kind": "studio",
+  "summary": "Furnished studio for one person, with all bills included. No car space.",
+  "cat": {
+   "state": "ask",
+   "note": "Probably not: another ad in the same building says no pets. Ask."
+  },
+  "stairs": {
+   "state": "lift",
+   "note": "This ad doesn't say, but another ad in the same building lists lifts."
+  },
+  "shops": {
+   "state": "close",
+   "note": "Walkable. The ad says shops, cafes, Windsor train station and buses are within walking distance."
+  },
+  "smsCode": "96808"
  }
 }
