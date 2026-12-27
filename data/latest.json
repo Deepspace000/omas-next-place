@@ -1,5 +1,5 @@
 {
- "searchedAt": "2026-12-26T23:33+00:00",
+ "searchedAt": "2026-12-27T05:33+00:00",
  "maxRent": 430,
  "suburbsSearched": 48,
  "count": 28,
@@ -259,13 +259,13 @@
   },
   {
    "photos": [
-    "https://cdn.rent.com.au/photos/images/269246175/5a571f4c4bf26eb9c2be19e8-3ae3e577_2Dd037_2Dad9b_2D61e4_2D3cb81892e97b-1796375236-original.jpg?1796375236",
-    "https://cdn.rent.com.au/photos/images/269246198/02ce5e8f2fa14997bd9fff6e-1f18e350_2Dc361_2D6e10_2Dd799_2D642ebf25d347-1796375337-original.jpg?1796375337",
-    "https://cdn.rent.com.au/photos/images/269246199/24a4cde5c219d69c52a1a454-301a7d2d_2Dfc54_2D895b_2Dc5ee_2D73055b0eccfa-1796375337-original.jpg?1796375337"
+    "https://cdn.rent.com.au/photos/images/269513593/03e40213de21d0fd1eadc0b1-jykgvpjvru1hpiopfrrdl46n0kon-1798338628-original.?1798338628",
+    "https://cdn.rent.com.au/photos/images/269513594/c85f1c2de42ac92c638dadc0-j5ikixo0qbd0q37hujd2rk3wsnhg-1798338648-original.?1798338648",
+    "https://cdn.rent.com.au/photos/images/269513595/770654395c354243dc186ada-cbsc3urrgil2lul8irvmdxh0on2m-1798338648-original.?1798338648"
    ],
-   "id": "rent-6565948",
+   "id": "rent-6581698",
    "source": "rent.com.au",
-   "url": "https://www.rent.com.au/property/119-beaufort-pl-deception-bay-qld-4508-6565948",
+   "url": "https://www.rent.com.au/property/119-beaufort-pl-deception-bay-qld-4508-6581698",
    "area": "Deception Bay / North Lakes",
    "address": "119 Beaufort Place",
    "suburb": "Deception Bay",
@@ -277,7 +277,7 @@
    "price": 270,
    "bond": 1080,
    "available": "now",
-   "listedAt": "2026-12-04T17:06:53.000+08:00",
+   "listedAt": "2026-12-27T10:30:25.000+08:00",
    "petsListed": false,
    "furnished": true,
    "walkScore": 74,
@@ -298,8 +298,8 @@
    "flags": {},
    "contactPerson": {
     "name": "Certainty Property QLD",
-    "phone": "+611300577298",
-    "phoneAlt": "+611300577298"
+    "phone": "+61427182909",
+    "phoneAlt": "+61427182909"
    },
    "company": {
     "name": "Certainty Property",
