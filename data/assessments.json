@@ -698,5 +698,9 @@
    "note": "Walkable. The ad says shops, cafes, Windsor train station and buses are within walking distance."
   },
   "smsCode": "96808"
+ },
+ "rent-6581698": {
+  "verdict": "no",
+  "reason": "A room in a shared house. The ad calls it co-living and rooming accommodation for 4 people."
  }
 }
