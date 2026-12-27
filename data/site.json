@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T15:33:44+10:00",
+ "generatedAt": "2026-12-27T17:43:33+10:00",
  "lastSearch": {
   "at": "2026-12-27T15:33:44+10:00",
   "found": 28,
@@ -102,7 +102,7 @@
   "searchButtonAt": "2026-10-19T14:02:59+10:00"
  },
  "claude": {
-  "lastReviewAt": "2026-12-25T09:40:08+10:00",
+  "lastReviewAt": "2026-12-27T17:43:11+10:00",
   "emailRetryAt": "2026-11-22T10:10:30+10:00"
  },
  "listings": [
@@ -893,9 +893,9 @@
    "firstSeenAt": "2026-12-27T15:33:44+10:00",
    "lastSeenAt": "2026-12-27T15:33:44+10:00",
    "gone": false,
-   "reviewed": false,
+   "reviewed": true,
    "verdict": "no",
-   "reason": "A room in a shared house (not checked by Claude yet)",
+   "reason": "A room in a shared house. The ad calls it co-living and rooming accommodation for 4 people.",
    "shops": {
     "state": "close",
     "note": "Walkable."
