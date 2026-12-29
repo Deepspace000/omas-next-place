@@ -1,8 +1,8 @@
 {
- "searchedAt": "2026-12-28T16:29+00:00",
+ "searchedAt": "2026-12-29T02:54+00:00",
  "maxRent": 430,
  "suburbsSearched": 48,
- "count": 28,
+ "count": 27,
  "problems": [],
  "listings": [
   {
@@ -117,7 +117,7 @@
    },
    "contactPerson": {
     "name": "Leasing Team",
-    "phone": "0493 446 309",
+    "phone": "+61493446309",
     "phoneAlt": "+61493446309"
    },
    "company": {
@@ -126,69 +126,6 @@
     "email": null,
     "address": "27 Stanley Road Camp Hill, QLD 4152",
     "profileUrl": "https://www.rent.com.au/agents/14723/upside-ave"
-   },
-   "feedAgentName": null,
-   "feedCompany": null,
-   "feedEmail": null,
-   "emailsInText": []
-  },
-  {
-   "photos": [
-    "https://cdn.rent.com.au/photos/images/269133105/9eeb2e8e63ba6c6580e64400-182502602__1795153872-Outside-1796002189-original.jpg?1796002189",
-    "https://cdn.rent.com.au/photos/images/266603563/2b974634090bf9bcd46383d8-183255978__1768864607-37407-image6-1781842006-original.jpeg?1781842006",
-    "https://cdn.rent.com.au/photos/images/266603559/95a467e7a3ffb9e20c97feb4-183255988__1768864613-24668-image3-1781842005-original.jpeg?1781842005"
-   ],
-   "id": "rent-6409732",
-   "source": "rent.com.au",
-   "url": "https://www.rent.com.au/property/3-122-king-st-woody-point-qld-4019-6409732",
-   "area": "Redcliffe Peninsula",
-   "address": "3/122 King Street",
-   "suburb": "Woody Point",
-   "postcode": "4019",
-   "type": "Unit",
-   "beds": 1,
-   "baths": 1,
-   "cars": 1,
-   "price": 400,
-   "bond": 1600,
-   "available": "now",
-   "listedAt": "2026-11-30T09:29:36.000+08:00",
-   "petsListed": false,
-   "furnished": false,
-   "walkScore": 40,
-   "walkCategory": "car_dependent_1",
-   "transitScore": 21,
-   "transitCategory": "minimal_transit",
-   "topFeatures": [
-    "Friendly neighbourhood",
-    "Parks and recreation",
-    "I feel safe here",
-    "Cafes and restaurants"
-   ],
-   "inspections": [],
-   "lat": "-27.24918",
-   "lng": "153.097508",
-   "byline": "1-Bedroom Unit in Prime Location",
-   "description": "*** You must register in order to view this property ***\n\nNeat and low-maintenance, this well-located one-bedroom unit offers comfortable coastal living just moments from the waterfront, cafs, and public transport.\n\nProperty features:\n 1 spacious bedroom\n Open-plan living and dining area\n Air Conditioning\n Functional kitchen with ample storage\n Shared laundry facilities\n Short stroll to Woody Point waterfront\n Close to local cafs, restaurants, and shops\n Easy access to public transport\n 1 undercover carport\n Quiet complex in a convenient location\n\nEnjoy an easy lifestyle in the heart of Woody Point, close to shops, parks, and the foreshore.\n\nDon't miss out - schedule your inspection today!\n\nYou will receive an application code at the inspection to apply for the property. If you are not able to attend an inspection but want to apply for this property, please contact our office to find out further information.\n\nDisclaimer: While we have marketed this property to the best of our ability and knowledge, please note that the description and photos may vary. Prospective tenants are encouraged to inspect the property in person or contact our office for clarification before applying.",
-   "flags": {
-    "shops": [
-     "l living just moments from the waterfront, cafs, and public transport. Property features: 1 spacious bedroom Open-plan living",
-     "ody Point waterfront Close to local cafs, restaurants, and shops Easy access to public transport 1 undercover carport Qui",
-     "o local cafs, restaurants, and shops Easy access to public transport 1 undercover carport Quiet complex in a convenient locati",
-     "joy an easy lifestyle in the heart of Woody Point, close to shops, parks, and the foreshore. Don't miss out - schedule your"
-    ]
-   },
-   "contactPerson": {
-    "name": "Burpengary East Leasing Team",
-    "phone": "+61734823501",
-    "phoneAlt": "+61734823501"
-   },
-   "company": {
-    "name": "Ray White - North Lakes",
-    "phone": null,
-    "email": null,
-    "address": "3/13 Discovery Drive North Lakes, QLD 4509",
-    "profileUrl": "https://www.rent.com.au/agents/8942/ray-white-north-lakes"
    },
    "feedAgentName": null,
    "feedCompany": null,
@@ -360,7 +297,7 @@
    },
    "contactPerson": {
     "name": "Leasing Team",
-    "phone": "0493 446 309",
+    "phone": "+61493446309",
     "phoneAlt": "+61493446309"
    },
    "company": {
@@ -1779,7 +1716,7 @@
    },
    "contactPerson": {
     "name": "Leasing Team",
-    "phone": "0493 446 309",
+    "phone": "+61493446309",
     "phoneAlt": "+61493446309"
    },
    "company": {
