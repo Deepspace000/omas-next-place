@@ -1,8 +1,8 @@
 {
- "searchedAt": "2026-12-30T14:11+00:00",
+ "searchedAt": "2026-12-31T01:00+00:00",
  "maxRent": 430,
  "suburbsSearched": 48,
- "count": 24,
+ "count": 25,
  "problems": [],
  "listings": [
   {
@@ -1005,6 +1005,70 @@
    "feedAgentName": "Rent My Property",
    "feedCompany": "Rent my Property Redcliffe",
    "feedEmail": "rentals@rentmyproperty.com.au",
+   "emailsInText": []
+  },
+  {
+   "photos": [
+    "https://cdn.rent.com.au/photos/images/269532176/802d305d406838053058f043-196707cb_2D603e_2D7bfa_2D5b06_2D08167ebf1f51-1798672918-original.jpg?1798672918",
+    "https://cdn.rent.com.au/photos/images/269532177/16fb5e89646309969c08927d-d7f098b7_2D218f_2D884e_2D9c2d_2Dfdb76392e7f7-1798672925-original.jpg?1798672925",
+    "https://cdn.rent.com.au/photos/images/269532179/00fc927d931062972e9f0e14-9add1561_2D30ee_2D3497_2D6807_2D290f857d5803-1798672928-original.jpg?1798672928"
+   ],
+   "id": "rent-6582636",
+   "source": "rent.com.au",
+   "url": "https://www.rent.com.au/property/4-37-london-st-nundah-qld-4012-6582636",
+   "area": "Northern suburbs",
+   "address": "4/37 London Street",
+   "suburb": "Nundah",
+   "postcode": "4012",
+   "type": "Unit",
+   "beds": 1,
+   "baths": 1,
+   "cars": 1,
+   "price": 350,
+   "bond": 1400,
+   "available": "18th January 2027",
+   "listedAt": "2026-12-31T07:21:56.000+08:00",
+   "petsListed": false,
+   "furnished": false,
+   "walkScore": 80,
+   "walkCategory": "very_walkable",
+   "transitScore": 55,
+   "transitCategory": "good_transit",
+   "topFeatures": [
+    "Great public transport",
+    "Near shops",
+    "Cafes and restaurants",
+    "Friendly neighbourhood"
+   ],
+   "inspections": [],
+   "lat": "-27.396285",
+   "lng": "153.0607",
+   "byline": "Private Apartment Living in the Heart of Nundah",
+   "description": "Perfect for those looking to escape share house living and enjoy their own space, this well-positioned one-bedroom apartment offers comfort, convenience and low-maintenance living. With a private balcony, secure parking and a fantastic location close to everything Nundah has to offer, this property is ideal for singles or professionals.\n\nProperty Features:\n -  Open plan living, dining and kitchen area\n -  One bedroom with built-in wardrobe and carpet\n -  Second entrance providing added convenience and accessibility\n -  Private north-west facing balcony\n -  Secure lock-up garage\n -  Rent includes excess water usage\n\nLocated within walking distance of the vibrant Nundah Village precinct, residents can enjoy an excellent selection of cafs, restaurants, shops and everyday conveniences. Nundah train station is also just a short walk away, providing easy access to the Brisbane CBD and surrounding suburbs.\n\n****\nPlease register for inspection prior to applying. To apply online copy and paste this link into your browser: https://www.tenantapp.com.au/Rentals/Agency/JohnsonRE\n\nBefore applying, it is the tenants responsibility to ensure that the property can accommodate any services they require (e.g. phone, internet, pay TV). \nDISCLAIMER: Johnson Real Estate Property Management has taken all reasonable steps to ensure that the information contained in this advertisement is true and correct but accept no responsibility and disclaim all liability in respect to any errors, omissions or inaccuracies. Prospective applicants should make their own inquiries to verify the information contained in this advertisement\n****",
+   "flags": {
+    "stairs": [
+     "on Real Estate Property Management has taken all reasonable steps to ensure that the information contained in this advertisem"
+    ],
+    "shops": [
+     "ents can enjoy an excellent selection of cafs, restaurants, shops and everyday conveniences. Nundah train station is also jus",
+     "cafs, restaurants, shops and everyday conveniences. Nundah train station is also just a short walk away, providing easy acce"
+    ]
+   },
+   "contactPerson": {
+    "name": "Johnson Property Management",
+    "phone": "+61400998728",
+    "phoneAlt": "+61730077777"
+   },
+   "company": {
+    "name": "Johnson Real Estate Property Management Pty Ltd",
+    "phone": null,
+    "email": null,
+    "address": "5 G, 1 Miles Platting Rd Eight Mile Plains, QLD 4113",
+    "profileUrl": "https://www.rent.com.au/agents/8617/johnson-real-estate-property-management-pty-ltd"
+   },
+   "feedAgentName": null,
+   "feedCompany": null,
+   "feedEmail": null,
    "emailsInText": []
   },
   {
